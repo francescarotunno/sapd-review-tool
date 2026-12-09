@@ -1,0 +1,29 @@
+TY  - JOUR
+TI  - Real-time obstacle detection for blind people on Jetson Nano
+AU  - Rossi, M.
+AU  - Bianchi, A.
+PY  - 2023
+DO  - https://doi.org/10.1000/abc1
+T2  - Proceedings of the International Conference on Assistive Technologies
+AB  - We run a light detector on a Jetson Nano
+  and measure 25 FPS.
+ER  - 
+
+TY  - JOUR
+TI  - Monocular Depth Estimation for Visually Impaired Users
+AU  - Verdi, Luca
+PY  - 2021
+DO  - 10.1000/def2
+JO  - IEEE Transactions on Assistive Systems
+AB  - Depth from one image for blind users.
+ER  - 
+
+TY  - JOUR
+TI  - Lightweight walkable-area segmentation on edge devices
+AU  - Chen, Wei
+AU  - Zhao, Li
+PY  - 2025
+DO  - 10.1000/ghi3
+JO  - Pattern Recognition Letters
+AB  - Published version of the preprint.
+ER  - 
