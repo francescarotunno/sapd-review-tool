@@ -1,0 +1,51 @@
+[
+  {
+    "file": "scopus.csv",
+    "records": 912,
+    "sha256": "09d4412f3080e5081f603842401c2a026096b4ed3dbaa570396e1a989826288e",
+    "source": "scopus"
+  },
+  {
+    "file": "ieee_1.ris",
+    "records": 100,
+    "sha256": "24e28c0d9285c0867e7e84e8d69ee60b0c12ed4a1b908b29274d4bb80d0f8f7c",
+    "source": "ieee"
+  },
+  {
+    "file": "ieee_2.ris",
+    "records": 100,
+    "sha256": "f0a95b6a33f0e48503c8c2fead3b7d67d87774253c8db4100646a0fa546550b9",
+    "source": "ieee"
+  },
+  {
+    "file": "ieee_3.ris",
+    "records": 100,
+    "sha256": "58c6b4751c5856f04fba9a46e479170e8fee534117c5afa96c2a3b2589c0aed7",
+    "source": "ieee"
+  },
+  {
+    "file": "ieee_4.ris",
+    "records": 100,
+    "sha256": "542c3ee8f895438bf9b092a1472b8ebbfd72961caf2a48fd439dc0ad5d1e5870",
+    "source": "ieee"
+  },
+  {
+    "file": "ieee_5.ris",
+    "records": 41,
+    "sha256": "7b016e0ca1af868f570f4f1e63aea19c02f28335cc71e1fa25c205ede6c77210",
+    "source": "ieee"
+  },
+  {
+    "file": "acm.ris",
+    "records": 63,
+    "sha256": "0c6b0fb6d4b1b76631cff5e53ca0abc0df06af07059d47bcab5c071eb1e7ed6b",
+    "source": "acm"
+  },
+  {
+    "file": "arxiv_0.xml",
+    "query_total": 73,
+    "records": 73,
+    "sha256": "7d79361888e331bdec71dc17274a2add5a7849666729e924149e104e106cd907",
+    "source": "arxiv"
+  }
+]

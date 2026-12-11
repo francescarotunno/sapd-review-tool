@@ -1,0 +1,2798 @@
+[
+  {
+    "criterion": "doi",
+    "kept_id": "R00825",
+    "removed_id": "R01062",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00430",
+    "removed_id": "R01199",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00092",
+    "removed_id": "R00949",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00837",
+    "removed_id": "R01058",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00698",
+    "removed_id": "R01345",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00601",
+    "removed_id": "R01143",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00601",
+    "removed_id": "R01443",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00559",
+    "removed_id": "R00985",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00800",
+    "removed_id": "R01077",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00558",
+    "removed_id": "R00953",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00685",
+    "removed_id": "R01083",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00435",
+    "removed_id": "R01071",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00417",
+    "removed_id": "R01102",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00608",
+    "removed_id": "R00979",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00501",
+    "removed_id": "R01140",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00905",
+    "removed_id": "R00917",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00123",
+    "removed_id": "R01127",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00282",
+    "removed_id": "R01265",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00168",
+    "removed_id": "R01324",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00168",
+    "removed_id": "R01465",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00272",
+    "removed_id": "R01014",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00464",
+    "removed_id": "R01174",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00160",
+    "removed_id": "R01299",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00275",
+    "removed_id": "R01226",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00842",
+    "removed_id": "R00966",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00250",
+    "removed_id": "R01212",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00011",
+    "removed_id": "R00924",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00182",
+    "removed_id": "R01273",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00697",
+    "removed_id": "R00950",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00392",
+    "removed_id": "R00982",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00580",
+    "removed_id": "R01151",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00518",
+    "removed_id": "R01049",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00602",
+    "removed_id": "R01101",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00146",
+    "removed_id": "R01339",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00142",
+    "removed_id": "R01135",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00740",
+    "removed_id": "R01075",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00242",
+    "removed_id": "R01217",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00343",
+    "removed_id": "R01297",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00605",
+    "removed_id": "R01204",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00290",
+    "removed_id": "R00986",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00795",
+    "removed_id": "R01099",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00723",
+    "removed_id": "R01194",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00824",
+    "removed_id": "R01191",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00719",
+    "removed_id": "R00918",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00894",
+    "removed_id": "R01040",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00537",
+    "removed_id": "R01256",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00006",
+    "removed_id": "R01238",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00855",
+    "removed_id": "R01152",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00324",
+    "removed_id": "R01232",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00561",
+    "removed_id": "R01309",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00802",
+    "removed_id": "R01184",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00802",
+    "removed_id": "R01457",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00254",
+    "removed_id": "R01241",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00699",
+    "removed_id": "R01298",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00174",
+    "removed_id": "R01224",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00065",
+    "removed_id": "R01048",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00493",
+    "removed_id": "R01054",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00400",
+    "removed_id": "R00929",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00296",
+    "removed_id": "R01031",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00489",
+    "removed_id": "R01177",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00066",
+    "removed_id": "R01306",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00322",
+    "removed_id": "R01340",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00391",
+    "removed_id": "R00993",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00338",
+    "removed_id": "R01110",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00850",
+    "removed_id": "R01185",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00600",
+    "removed_id": "R01251",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00380",
+    "removed_id": "R01344",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00023",
+    "removed_id": "R01336",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00568",
+    "removed_id": "R01334",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00241",
+    "removed_id": "R01076",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00304",
+    "removed_id": "R01035",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00201",
+    "removed_id": "R01081",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00647",
+    "removed_id": "R01010",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00271",
+    "removed_id": "R00963",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00256",
+    "removed_id": "R01312",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00789",
+    "removed_id": "R01052",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00808",
+    "removed_id": "R01201",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00022",
+    "removed_id": "R01293",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00547",
+    "removed_id": "R01279",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00555",
+    "removed_id": "R01274",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00598",
+    "removed_id": "R01145",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00424",
+    "removed_id": "R01318",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00684",
+    "removed_id": "R00992",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00175",
+    "removed_id": "R01286",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00300",
+    "removed_id": "R01072",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00060",
+    "removed_id": "R01047",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00084",
+    "removed_id": "R01176",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00756",
+    "removed_id": "R00968",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00416",
+    "removed_id": "R00970",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00592",
+    "removed_id": "R01255",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00903",
+    "removed_id": "R01301",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00654",
+    "removed_id": "R00997",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00238",
+    "removed_id": "R01136",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00110",
+    "removed_id": "R01164",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00264",
+    "removed_id": "R01114",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00177",
+    "removed_id": "R01225",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00326",
+    "removed_id": "R00961",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00389",
+    "removed_id": "R01042",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00545",
+    "removed_id": "R01320",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00052",
+    "removed_id": "R01092",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00830",
+    "removed_id": "R01237",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00046",
+    "removed_id": "R01172",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00584",
+    "removed_id": "R01261",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00186",
+    "removed_id": "R00996",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00548",
+    "removed_id": "R01230",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00807",
+    "removed_id": "R01186",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00283",
+    "removed_id": "R01267",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00441",
+    "removed_id": "R01202",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00467",
+    "removed_id": "R01067",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00439",
+    "removed_id": "R00987",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00687",
+    "removed_id": "R01292",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00053",
+    "removed_id": "R01144",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00089",
+    "removed_id": "R00988",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00784",
+    "removed_id": "R01162",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00640",
+    "removed_id": "R01130",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00411",
+    "removed_id": "R01000",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00153",
+    "removed_id": "R01149",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00517",
+    "removed_id": "R01045",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00720",
+    "removed_id": "R01305",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00497",
+    "removed_id": "R01064",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00071",
+    "removed_id": "R00946",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00075",
+    "removed_id": "R01160",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00668",
+    "removed_id": "R00921",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00130",
+    "removed_id": "R00978",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00588",
+    "removed_id": "R01026",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00133",
+    "removed_id": "R01218",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00364",
+    "removed_id": "R01216",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00236",
+    "removed_id": "R01287",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00634",
+    "removed_id": "R01308",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00291",
+    "removed_id": "R01163",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00790",
+    "removed_id": "R01348",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00773",
+    "removed_id": "R01198",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00778",
+    "removed_id": "R01104",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00841",
+    "removed_id": "R01121",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00187",
+    "removed_id": "R01098",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00306",
+    "removed_id": "R01278",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00828",
+    "removed_id": "R01050",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00519",
+    "removed_id": "R00983",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00872",
+    "removed_id": "R01007",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00896",
+    "removed_id": "R01190",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00888",
+    "removed_id": "R01030",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00661",
+    "removed_id": "R00990",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00746",
+    "removed_id": "R01193",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00465",
+    "removed_id": "R01123",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00761",
+    "removed_id": "R00962",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00449",
+    "removed_id": "R00916",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00154",
+    "removed_id": "R01138",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00058",
+    "removed_id": "R00971",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00463",
+    "removed_id": "R01317",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00063",
+    "removed_id": "R01153",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00884",
+    "removed_id": "R01246",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00496",
+    "removed_id": "R01032",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00499",
+    "removed_id": "R01195",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00371",
+    "removed_id": "R00965",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00890",
+    "removed_id": "R01196",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00143",
+    "removed_id": "R01003",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00268",
+    "removed_id": "R01223",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00014",
+    "removed_id": "R01070",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00386",
+    "removed_id": "R01156",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00350",
+    "removed_id": "R01227",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00751",
+    "removed_id": "R01250",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00542",
+    "removed_id": "R01259",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00717",
+    "removed_id": "R01100",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00255",
+    "removed_id": "R00981",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00814",
+    "removed_id": "R01233",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00516",
+    "removed_id": "R01328",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00897",
+    "removed_id": "R01329",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00724",
+    "removed_id": "R01231",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00854",
+    "removed_id": "R01170",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00080",
+    "removed_id": "R01189",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00481",
+    "removed_id": "R00969",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00079",
+    "removed_id": "R01013",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00770",
+    "removed_id": "R01294",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00868",
+    "removed_id": "R01096",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00059",
+    "removed_id": "R01175",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00743",
+    "removed_id": "R01332",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00251",
+    "removed_id": "R01082",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00188",
+    "removed_id": "R01008",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00404",
+    "removed_id": "R01221",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00126",
+    "removed_id": "R01333",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00366",
+    "removed_id": "R01034",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00106",
+    "removed_id": "R01016",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00196",
+    "removed_id": "R01325",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00431",
+    "removed_id": "R01272",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00893",
+    "removed_id": "R01087",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00747",
+    "removed_id": "R01321",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00644",
+    "removed_id": "R01088",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00845",
+    "removed_id": "R01112",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00701",
+    "removed_id": "R01129",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00879",
+    "removed_id": "R01086",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00040",
+    "removed_id": "R01111",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00491",
+    "removed_id": "R00931",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00226",
+    "removed_id": "R01028",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00565",
+    "removed_id": "R01351",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00819",
+    "removed_id": "R01125",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00444",
+    "removed_id": "R01335",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00124",
+    "removed_id": "R01155",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00414",
+    "removed_id": "R01091",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00036",
+    "removed_id": "R01011",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00895",
+    "removed_id": "R01349",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00086",
+    "removed_id": "R01228",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00399",
+    "removed_id": "R01005",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00356",
+    "removed_id": "R01150",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00695",
+    "removed_id": "R01023",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00082",
+    "removed_id": "R01188",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00752",
+    "removed_id": "R01322",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00531",
+    "removed_id": "R01236",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00799",
+    "removed_id": "R01352",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00409",
+    "removed_id": "R01307",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00843",
+    "removed_id": "R01316",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00486",
+    "removed_id": "R01122",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00427",
+    "removed_id": "R01141",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00260",
+    "removed_id": "R01252",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00744",
+    "removed_id": "R01282",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00243",
+    "removed_id": "R01234",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00180",
+    "removed_id": "R01303",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00198",
+    "removed_id": "R00932",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00759",
+    "removed_id": "R01266",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00891",
+    "removed_id": "R01268",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00029",
+    "removed_id": "R00939",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00035",
+    "removed_id": "R01327",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00195",
+    "removed_id": "R01061",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00651",
+    "removed_id": "R01161",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00078",
+    "removed_id": "R01078",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00546",
+    "removed_id": "R01207",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00240",
+    "removed_id": "R01009",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00448",
+    "removed_id": "R01063",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00871",
+    "removed_id": "R01053",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00202",
+    "removed_id": "R01108",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00214",
+    "removed_id": "R00938",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00652",
+    "removed_id": "R00937",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00776",
+    "removed_id": "R01004",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00351",
+    "removed_id": "R00914",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00472",
+    "removed_id": "R01126",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00791",
+    "removed_id": "R00951",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00468",
+    "removed_id": "R00944",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00835",
+    "removed_id": "R01275",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00020",
+    "removed_id": "R01043",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00741",
+    "removed_id": "R01347",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00316",
+    "removed_id": "R01182",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00298",
+    "removed_id": "R01020",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00616",
+    "removed_id": "R00957",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00150",
+    "removed_id": "R01254",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00330",
+    "removed_id": "R01269",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00245",
+    "removed_id": "R00956",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00007",
+    "removed_id": "R01015",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00212",
+    "removed_id": "R01134",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00072",
+    "removed_id": "R01181",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00445",
+    "removed_id": "R01245",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00520",
+    "removed_id": "R01229",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00292",
+    "removed_id": "R01025",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00528",
+    "removed_id": "R01220",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00817",
+    "removed_id": "R01235",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00367",
+    "removed_id": "R00925",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00393",
+    "removed_id": "R00945",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00125",
+    "removed_id": "R01197",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00339",
+    "removed_id": "R01247",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00662",
+    "removed_id": "R01242",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00038",
+    "removed_id": "R01271",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00185",
+    "removed_id": "R01222",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00613",
+    "removed_id": "R01192",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00748",
+    "removed_id": "R01021",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00191",
+    "removed_id": "R01165",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00213",
+    "removed_id": "R01248",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00749",
+    "removed_id": "R01187",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00725",
+    "removed_id": "R01353",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00420",
+    "removed_id": "R01262",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00001",
+    "removed_id": "R00959",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00184",
+    "removed_id": "R01341",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00223",
+    "removed_id": "R00989",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00197",
+    "removed_id": "R01116",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00108",
+    "removed_id": "R01128",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00904",
+    "removed_id": "R01158",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00274",
+    "removed_id": "R00958",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00631",
+    "removed_id": "R01296",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00342",
+    "removed_id": "R01180",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00863",
+    "removed_id": "R01131",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00235",
+    "removed_id": "R01002",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00121",
+    "removed_id": "R01012",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00583",
+    "removed_id": "R01059",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00670",
+    "removed_id": "R01270",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00362",
+    "removed_id": "R01006",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00244",
+    "removed_id": "R01260",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00027",
+    "removed_id": "R01132",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00310",
+    "removed_id": "R01119",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00585",
+    "removed_id": "R01113",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00615",
+    "removed_id": "R01263",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00299",
+    "removed_id": "R01288",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00642",
+    "removed_id": "R01205",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00301",
+    "removed_id": "R01313",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00570",
+    "removed_id": "R01240",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00347",
+    "removed_id": "R01146",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00008",
+    "removed_id": "R00927",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00524",
+    "removed_id": "R01208",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00589",
+    "removed_id": "R01200",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00834",
+    "removed_id": "R01315",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00765",
+    "removed_id": "R01118",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00279",
+    "removed_id": "R01056",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00293",
+    "removed_id": "R01057",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00658",
+    "removed_id": "R01166",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00902",
+    "removed_id": "R01022",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00469",
+    "removed_id": "R01171",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00061",
+    "removed_id": "R01178",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00899",
+    "removed_id": "R01169",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00657",
+    "removed_id": "R00954",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00844",
+    "removed_id": "R01068",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00617",
+    "removed_id": "R01210",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00257",
+    "removed_id": "R01203",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00704",
+    "removed_id": "R01115",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00355",
+    "removed_id": "R01124",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00378",
+    "removed_id": "R01095",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00137",
+    "removed_id": "R01044",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00230",
+    "removed_id": "R01017",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00457",
+    "removed_id": "R00913",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00737",
+    "removed_id": "R01249",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00735",
+    "removed_id": "R01137",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00714",
+    "removed_id": "R01243",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00820",
+    "removed_id": "R01029",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00327",
+    "removed_id": "R01069",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00862",
+    "removed_id": "R01094",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00887",
+    "removed_id": "R01038",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00192",
+    "removed_id": "R00915",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00452",
+    "removed_id": "R00974",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00102",
+    "removed_id": "R01277",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00788",
+    "removed_id": "R01314",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00365",
+    "removed_id": "R01311",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00215",
+    "removed_id": "R00920",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00402",
+    "removed_id": "R01300",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00135",
+    "removed_id": "R01295",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00541",
+    "removed_id": "R01167",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00456",
+    "removed_id": "R00967",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00767",
+    "removed_id": "R00947",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00122",
+    "removed_id": "R01159",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00131",
+    "removed_id": "R01037",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00638",
+    "removed_id": "R01290",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00607",
+    "removed_id": "R01350",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00484",
+    "removed_id": "R01093",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00222",
+    "removed_id": "R00940",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00438",
+    "removed_id": "R01027",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00581",
+    "removed_id": "R00922",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00728",
+    "removed_id": "R01219",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00085",
+    "removed_id": "R01024",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00276",
+    "removed_id": "R00919",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00208",
+    "removed_id": "R01080",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00169",
+    "removed_id": "R01117",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00883",
+    "removed_id": "R01055",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00504",
+    "removed_id": "R01206",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00852",
+    "removed_id": "R00975",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00031",
+    "removed_id": "R01085",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00655",
+    "removed_id": "R01302",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00671",
+    "removed_id": "R00994",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00277",
+    "removed_id": "R00936",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00823",
+    "removed_id": "R01319",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00693",
+    "removed_id": "R00942",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00754",
+    "removed_id": "R01106",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00509",
+    "removed_id": "R01264",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00869",
+    "removed_id": "R01284",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00231",
+    "removed_id": "R01036",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00434",
+    "removed_id": "R01089",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00045",
+    "removed_id": "R01179",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00833",
+    "removed_id": "R01107",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00334",
+    "removed_id": "R01097",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00358",
+    "removed_id": "R01258",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00659",
+    "removed_id": "R00930",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00265",
+    "removed_id": "R00998",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00087",
+    "removed_id": "R00935",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00535",
+    "removed_id": "R00980",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00145",
+    "removed_id": "R01147",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00722",
+    "removed_id": "R00964",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00815",
+    "removed_id": "R01066",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00341",
+    "removed_id": "R00991",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00567",
+    "removed_id": "R01342",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00340",
+    "removed_id": "R01289",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00314",
+    "removed_id": "R01142",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00755",
+    "removed_id": "R00926",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00246",
+    "removed_id": "R01215",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00797",
+    "removed_id": "R01084",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00675",
+    "removed_id": "R01326",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00515",
+    "removed_id": "R00984",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00406",
+    "removed_id": "R01060",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00361",
+    "removed_id": "R01157",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00384",
+    "removed_id": "R00972",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00030",
+    "removed_id": "R01079",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00261",
+    "removed_id": "R01346",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00809",
+    "removed_id": "R01323",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00874",
+    "removed_id": "R01337",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00308",
+    "removed_id": "R01214",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00149",
+    "removed_id": "R01331",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00586",
+    "removed_id": "R01073",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00041",
+    "removed_id": "R01139",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00368",
+    "removed_id": "R01253",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00379",
+    "removed_id": "R01033",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00388",
+    "removed_id": "R00943",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00136",
+    "removed_id": "R01105",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00068",
+    "removed_id": "R00973",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00702",
+    "removed_id": "R01065",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00641",
+    "removed_id": "R00955",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00229",
+    "removed_id": "R01018",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00099",
+    "removed_id": "R01285",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00859",
+    "removed_id": "R01244",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00683",
+    "removed_id": "R00977",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00074",
+    "removed_id": "R01001",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00415",
+    "removed_id": "R01183",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00405",
+    "removed_id": "R00948",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00898",
+    "removed_id": "R01090",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00812",
+    "removed_id": "R01304",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00733",
+    "removed_id": "R00923",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00810",
+    "removed_id": "R01310",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00619",
+    "removed_id": "R01046",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00666",
+    "removed_id": "R01120",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00502",
+    "removed_id": "R01330",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00502",
+    "removed_id": "R01488",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00694",
+    "removed_id": "R00934",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00487",
+    "removed_id": "R01276",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00680",
+    "removed_id": "R01209",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00536",
+    "removed_id": "R01154",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00646",
+    "removed_id": "R01168",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00422",
+    "removed_id": "R01283",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00062",
+    "removed_id": "R01148",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00739",
+    "removed_id": "R01399",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00510",
+    "removed_id": "R01367",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00690",
+    "removed_id": "R01381",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00713",
+    "removed_id": "R01392",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00556",
+    "removed_id": "R01371",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00832",
+    "removed_id": "R01370",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00861",
+    "removed_id": "R01384",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00769",
+    "removed_id": "R01378",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00313",
+    "removed_id": "R01369",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00637",
+    "removed_id": "R01354",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R01407",
+    "removed_id": "R01486",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00805",
+    "removed_id": "R01383",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00686",
+    "removed_id": "R01379",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00234",
+    "removed_id": "R01357",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00332",
+    "removed_id": "R01374",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R01393",
+    "removed_id": "R01394",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00148",
+    "removed_id": "R01355",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00460",
+    "removed_id": "R01362",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00401",
+    "removed_id": "R01364",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00305",
+    "removed_id": "R01363",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00252",
+    "removed_id": "R01356",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00348",
+    "removed_id": "R01365",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00067",
+    "removed_id": "R01358",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00354",
+    "removed_id": "R01291",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00054",
+    "removed_id": "R01109",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00782",
+    "removed_id": "R00952",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00625",
+    "removed_id": "R01103",
+    "score": 1.0
+  },
+  {
+    "criterion": "doi",
+    "kept_id": "R00266",
+    "removed_id": "R01439",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00077",
+    "removed_id": "R01434",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00249",
+    "removed_id": "R01420",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00280",
+    "removed_id": "R01462",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00288",
+    "removed_id": "R01425",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00360",
+    "removed_id": "R01461",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00361",
+    "removed_id": "R01452",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00460",
+    "removed_id": "R01435",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00509",
+    "removed_id": "R01477",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00520",
+    "removed_id": "R01479",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00526",
+    "removed_id": "R01426",
+    "score": 0.8911
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00529",
+    "removed_id": "R01469",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00567",
+    "removed_id": "R01482",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00586",
+    "removed_id": "R01424",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00637",
+    "removed_id": "R01417",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00738",
+    "removed_id": "R01449",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00753",
+    "removed_id": "R01464",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00809",
+    "removed_id": "R01459",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R00874",
+    "removed_id": "R01458",
+    "score": 1.0
+  },
+  {
+    "criterion": "title",
+    "kept_id": "R01385",
+    "removed_id": "R01455",
+    "score": 1.0
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "title_threshold": 0.9,
+  "dedup_strategies": ["doi", "title"],
+  "reviewers": ["R1", "R2"],
+  "exclusion_reasons": {
+    "TOPIC": "Topic outside the criteria (whole-image classification, medical, satellite...)",
+    "NO_RESULTS": "No quantitative results on a declared dataset (proposal without experiments)",
+    "SOURCE_TYPE": "Thesis, blog or commercial documentation",
+    "PERIOD_LANGUAGE": "Outside 2020-2026 or not in English or Italian",
+    "NOT_RETRIEVED": "Full text not retrieved (full-text stage only)"
+  },
+  "not_retrieved_reason": "NOT_RETRIEVED",
+  "csv_mappings": {
+    "scopus": {
+      "title": "Title",
+      "authors": "Authors",
+      "year": "Year",
+      "doi": "DOI",
+      "venue": "Source title",
+      "abstract": "Abstract"
+    },
+    "ieee": {
+      "title": "Document Title",
+      "authors": "Authors",
+      "year": "Publication Year",
+      "doi": "DOI",
+      "venue": "Publication Title",
+      "abstract": "Abstract"
+    }
+  },
+  "csv_author_separator": ";",
+  "extraction_fields": [
+    "id",
+    "authors_year",
+    "venue",
+    "doi",
+    "type",
+    "task",
+    "network",
+    "device",
+    "speed",
+    "speed_conditions",
+    "power_or_battery",
+    "dataset_name_version",
+    "viewpoint",
+    "obstacle_types",
+    "dataset_licence_link",
+    "metrics",
+    "user_tests",
+    "q_hardware_declared",
+    "q_baseline",
+    "q_public_dataset",
+    "q_code_available"
+  ]
+}
