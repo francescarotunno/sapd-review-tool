@@ -1,14 +1,17 @@
-"""Low-level parsers for BibTeX and RIS (the adaptees of the Adapter pattern).
+"""Low-level parsers for BibTeX, RIS and the arXiv Atom feed (the adaptees
+of the Adapter pattern).
 
 They know only their file format and return its raw entries, with the
 format's own keys (for example 'title' and 'author' in BibTeX, 'TI' and 'AU'
-in RIS). They know nothing about Record. We wrote them with the standard
-library only, so the tool has no external dependencies.
+in RIS, 'summary' and 'journal_ref' in arXiv). They know nothing about
+Record. We wrote them with the standard library only, so the tool has no
+external dependencies.
 """
 
 from __future__ import annotations
 
 import re
+import xml.etree.ElementTree as ET
 
 from ..errors import ImportFormatError
 
@@ -246,3 +249,55 @@ class RisParser:
             raise ImportFormatError(
                 f"{filename}: the record at line {start_line} is not closed with ER")
         return records
+
+
+# --------------------------------------------------------------------------
+# arXiv API (Atom 1.0 feed)
+# --------------------------------------------------------------------------
+
+_ATOM = "{http://www.w3.org/2005/Atom}"
+_ARXIV = "{http://arxiv.org/schemas/atom}"
+_OPENSEARCH = "{http://a9.com/-/spec/opensearch/1.1/}"
+
+
+class ArxivAtomParser:
+    """Reads the Atom feed returned by the arXiv API (export.arxiv.org/api/query).
+
+    Returns one dict per <entry> with the keys 'id', 'title', 'summary',
+    'published', 'authors', 'doi' and 'journal_ref' ('doi' and 'journal_ref'
+    are present only when the authors gave them to arXiv). After parse(),
+    total_results holds the value of <opensearch:totalResults>: the number of
+    results of the whole query, not only of this page.
+    """
+
+    def __init__(self) -> None:
+        self.total_results: int | None = None
+
+    def parse(self, text: str, filename: str = "<text>") -> list[dict]:
+        try:
+            root = ET.fromstring(text)
+        except ET.ParseError as exc:
+            raise ImportFormatError(f"{filename}: not valid XML ({exc})") from None
+        if root.tag != f"{_ATOM}feed":
+            raise ImportFormatError(f"{filename}: not an Atom feed from the arXiv API")
+        total = root.findtext(f"{_OPENSEARCH}totalResults")
+        self.total_results = int(total) if total and total.strip().isdigit() else None
+
+        entries = []
+        for number, entry in enumerate(root.findall(f"{_ATOM}entry"), start=1):
+            entry_id = (entry.findtext(f"{_ATOM}id") or "").strip()
+            if "/api/errors" in entry_id:
+                message = " ".join((entry.findtext(f"{_ATOM}summary") or "").split())
+                raise ImportFormatError(f"{filename}: the arXiv API returned an error: {message}")
+            entries.append({
+                "id": entry_id,
+                "title": entry.findtext(f"{_ATOM}title") or "",
+                "summary": entry.findtext(f"{_ATOM}summary") or "",
+                "published": entry.findtext(f"{_ATOM}published") or "",
+                "authors": [(a.findtext(f"{_ATOM}name") or "").strip()
+                            for a in entry.findall(f"{_ATOM}author")],
+                "doi": (entry.findtext(f"{_ARXIV}doi") or "").strip() or None,
+                "journal_ref": " ".join((entry.findtext(f"{_ARXIV}journal_ref") or "").split()),
+                "position": number,
+            })
+        return entries

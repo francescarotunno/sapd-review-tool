@@ -5,8 +5,8 @@ from pathlib import Path
 import pytest
 
 from sapd_review.errors import ImportFormatError
-from sapd_review.importing import (BibtexAdapter, BibtexParser, CsvAdapter, Importer,
-                                   RisAdapter, RisParser)
+from sapd_review.importing import (ArxivAdapter, ArxivAtomParser, BibtexAdapter, BibtexParser,
+                                   CsvAdapter, Importer, RisAdapter, RisParser)
 
 
 # -- parsers (adaptees) ---------------------------------------------------------
@@ -110,3 +110,60 @@ def test_importer_rejects_unknown_format_and_unknown_csv_source(settings):
         importer.adapter_for(Path("a.txt"), "acm")
     with pytest.raises(ImportFormatError, match="no CSV mapping"):
         importer.adapter_for(Path("a.csv"), "acm")
+
+
+# -- arXiv API feed ---------------------------------------------------------------
+
+def test_arxiv_parser_reads_entries_and_total(data_dir):
+    parser = ArxivAtomParser()
+    entries = parser.parse((data_dir / "arxiv.xml").read_text(encoding="utf-8"))
+    assert parser.total_results == 3
+    assert [e["id"] for e in entries] == ["http://arxiv.org/abs/2401.00001v2",
+                                          "http://arxiv.org/abs/2103.01234v1",
+                                          "http://arxiv.org/abs/2312.05555v1"]
+    assert entries[1]["doi"] == "10.1000/DEF2"
+    assert entries[0]["doi"] is None
+
+
+def test_arxiv_adapter_preprints_and_published_papers(data_dir):
+    adapter = ArxivAdapter("arxiv")
+    first, second, third = adapter.read(data_dir / "arxiv.xml")
+    assert adapter.reported_total == 3
+    # no DOI from the authors: a preprint with the arXiv DOI
+    assert first.title == "Lightweight Walkable Area Segmentation on Edge Devices"
+    assert first.doi == "10.48550/arxiv.2401.00001" and first.is_preprint
+    assert first.venue == "arXiv" and first.year == 2024
+    assert first.abstract == "We segment the walkable area on a Jetson board."
+    assert first.origin == "arxiv.xml#arXiv:2401.00001"
+    # DOI of the published version declared: not a preprint
+    assert second.doi == "10.1000/def2" and not second.is_preprint
+    assert second.venue == "IEEE Transactions on Assistive Systems 5 (2021) 1-10"
+    assert third.authors == ["Sara Neri", "Paolo Gialli"]
+
+
+def test_arxiv_api_error_is_reported(tmp_path):
+    path = tmp_path / "err.xml"
+    path.write_text(
+        '<feed xmlns="http://www.w3.org/2005/Atom"><entry>'
+        '<id>http://arxiv.org/api/errors#incorrect_id_format</id>'
+        '<title>Error</title><summary>incorrect id format</summary></entry></feed>',
+        encoding="utf-8")
+    with pytest.raises(ImportFormatError, match="arXiv API returned an error: incorrect id format"):
+        ArxivAdapter("arxiv").read(path)
+
+
+def test_xml_that_is_not_an_atom_feed_is_rejected(tmp_path):
+    path = tmp_path / "x.xml"
+    path.write_text("<html><body>Rate exceeded</body></html>", encoding="utf-8")
+    with pytest.raises(ImportFormatError, match="not an Atom feed"):
+        ArxivAdapter("arxiv").read(path)
+    path.write_text("<feed><broken>", encoding="utf-8")
+    with pytest.raises(ImportFormatError, match="not valid XML"):
+        ArxivAdapter("arxiv").read(path)
+
+
+def test_importer_uses_the_arxiv_adapter_for_xml(settings, data_dir):
+    importer = Importer(settings)
+    assert isinstance(importer.adapter_for(Path("page0.xml"), "arxiv"), ArxivAdapter)
+    importer.import_file(data_dir / "arxiv.xml", "arxiv", 1)
+    assert importer.last_reported_total == 3

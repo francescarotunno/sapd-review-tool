@@ -17,7 +17,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from .counts import PrismaCounter
+from .counts import PrismaCounter, incomplete_queries
 from .dedup import Deduplicator
 from .errors import ReviewError
 from .exporters import (BibliographyExporter, ExtractionSheetExporter, PrismaCountsExporter,
@@ -77,11 +77,17 @@ class Cli:
                                   f"{known_hashes[digest]})")
             records = importer.import_file(path, source, len(imported) + 1)
             imported.extend(records)
-            imports.append({"file": path.name, "source": source,
-                            "records": len(records), "sha256": digest})
+            entry = {"file": path.name, "source": source,
+                     "records": len(records), "sha256": digest}
+            if importer.last_reported_total is not None:
+                entry["query_total"] = importer.last_reported_total
+            imports.append(entry)
             known_hashes[digest] = path.name
             lines.append(f"{path.name}: {len(records)} records from {source} "
                          f"({records[0].id}-{records[-1].id})")
+            if importer.last_reported_total is not None:
+                lines.append(f"  the query has {importer.last_reported_total} results in total: "
+                             f"import every page of it")
         # saved only after every file was read: an error leaves nothing half done
         self.store.save_imported(imported)
         self.store.save_imports(imports)
@@ -192,7 +198,8 @@ class Cli:
         settings = self._settings()
         data = self._data(settings)
         c = PrismaCounter().count(data.imports, data.imported_ids, data.duplicates, data.selection)
-        lines = ["Identification"]
+        lines = [f"warning: {text}" for text in incomplete_queries(data.imports)]
+        lines += ["Identification"]
         lines += [f"  records from {s}: {n}" for s, n in c.identified_by_source.items()]
         lines += [f"  duplicates removed: {c.duplicates_removed}",
                   "Screening (title and abstract)",

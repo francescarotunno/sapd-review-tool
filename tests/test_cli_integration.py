@@ -145,3 +145,35 @@ def test_settings_file_can_change_the_threshold(tmp_path, data_dir):
     cli.import_files([data_dir / "acm.bib", tmp_path / "ieee.csv"], "ieee")
     # threshold 1.0: titles still equal after normalisation are merged
     assert "duplicates removed: 1" in cli.dedup()
+
+
+def test_arxiv_feed_joins_the_other_sources(tmp_path, data_dir):
+    cli = Cli(tmp_path / "review")
+    cli.init()
+    cli.import_files([data_dir / "acm.bib"], "acm")
+    cli.import_files([data_dir / "scopus.ris"], "scopus")
+    cli.import_files([data_dir / "ieee.csv"], "ieee")
+    message = cli.import_files([data_dir / "arxiv.xml"], "arxiv")
+    assert "the query has 3 results in total" in message
+    summary = cli.dedup()
+    # 12 imported; by DOI: scopus copy of R00001, arXiv copies of R00003 and R00005;
+    # by title: the ieee copy of R00002 and the acm preprint replaced by the published R00006
+    assert "imported: 12" in summary
+    assert "duplicates removed: 5 (doi: 3, title: 2)" in summary
+    assert "unique records: 7" in summary
+    unique = {r.id: r for r in cli.store.load_records()}
+    assert "R00012" in unique and unique["R00012"].is_preprint      # the new arXiv preprint
+    assert "R00010" not in unique and "R00011" not in unique
+    assert "warning" not in cli.counts()
+
+
+def test_counts_warn_when_arxiv_pages_are_missing(tmp_path, data_dir):
+    cli = Cli(tmp_path / "review")
+    cli.init()
+    page = tmp_path / "arxiv_page0.xml"
+    text = (data_dir / "arxiv.xml").read_text(encoding="utf-8")
+    page.write_text(text.replace(">3</opensearch:totalResults>", ">2500</opensearch:totalResults>"),
+                    encoding="utf-8")
+    cli.import_files([page], "arxiv")
+    cli.dedup()
+    assert "warning: arxiv: 3 records imported, but the query has 2500 results" in cli.counts()

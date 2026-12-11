@@ -1,0 +1,5 @@
+source,query_file,run_date,results,exported_files,notes
+scopus,queries/scopus.txt,,,,
+ieee,queries/ieee.txt,,,,
+acm,queries/acm.txt,,,,
+arxiv,queries/arxiv.txt,,,,

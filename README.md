@@ -4,7 +4,7 @@ Progetto SAPD, Gruppo 10 (Francesca Rotunno, Annalaura Ascatigno), Politecnico d
 
 Uno strumento a riga di comando in Python, senza servizi esterni, che:
 
-1. importa i risultati esportati dalle banche dati in BibTeX, RIS e CSV (RF1);
+1. importa i risultati esportati dalle banche dati in BibTeX, RIS e CSV, e il file XML dell'API di arXiv (RF1);
 2. elimina i duplicati per DOI e, in sua assenza, per titolo normalizzato con soglia configurabile (RF2);
 3. registra per ogni record, revisore e fase lo stato di selezione: da valutare, incluso, escluso con motivo (RF3);
 4. elenca i disaccordi tra i revisori e calcola il kappa di Cohen (RF4);
@@ -34,6 +34,36 @@ docker run --rm -v "$PWD/lavoro:/data" sapd-review --project review init
 docker run --rm --entrypoint python sapd-review -m pytest /app/tests
 ```
 
+## Prima della revisione: eseguire le ricerche
+
+Le quattro stringhe del protocollo sono nella cartella `queries/`, una per fonte. Per ogni ricerca
+scrivete in `queries/search_log.csv` la data, il numero di risultati e i file esportati, e salvate
+i file esportati nella cartella `exports/` del repository.
+
+| Fonte | Dove si incolla la stringa | Come si esportano i risultati |
+|---|---|---|
+| Scopus | *Advanced document search* | CSV, con autori, titolo, anno, fonte, DOI e abstract |
+| IEEE Xplore | *Command Search*, filtro anni 2020–2026 | *Export → Search Results → CSV* |
+| ACM Digital Library | *Advanced Search*, filtro date 2020–2026 | *Export Citations → BibTeX*, pagina per pagina |
+| arXiv | URL dell'API in `queries/arxiv_api_urls.txt` | Il file XML restituito dall'API |
+
+**arXiv** non ha un'esportazione dei risultati in BibTeX, RIS o CSV: i risultati si scaricano
+dall'API come file XML. Ogni URL restituisce al massimo 2000 risultati; il primo file dice quanti
+risultati ha in tutto la ricerca (`<opensearch:totalResults>`), e servono tante pagine quante ne
+servono per arrivarci. Tra una richiesta e l'altra aspettate almeno 3 secondi. Da PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force exports | Out-Null
+$urls = Get-Content queries\arxiv_api_urls.txt | Where-Object { $_ -like "https*" }
+Invoke-WebRequest -Uri $urls[0] -OutFile exports\arxiv_0.xml
+Start-Sleep -Seconds 3
+Invoke-WebRequest -Uri $urls[1] -OutFile exports\arxiv_2000.xml   # solo se servono più di 2000 risultati
+```
+
+In alternativa aprite l'URL nel browser e salvate la pagina con `Ctrl+S` come file `.xml`.
+Quando importate un file di arXiv lo strumento stampa il totale della ricerca, e `counts` avvisa
+se mancano delle pagine.
+
 ## Uso: una revisione dall'inizio alla fine
 
 Ogni comando accetta `--project CARTELLA` (predefinita: `./review`).
@@ -43,10 +73,10 @@ Ogni comando accetta `--project CARTELLA` (predefinita: `./review`).
 sapd-review init
 
 # 2. importare TUTTI i file esportati, indicando la fonte
-sapd-review import export/scopus.csv --source scopus
-sapd-review import export/ieee.csv   --source ieee
-sapd-review import export/acm.bib    --source acm
-sapd-review import export/arxiv.bib  --source arxiv
+sapd-review import exports/scopus.csv --source scopus
+sapd-review import exports/ieee.csv   --source ieee
+sapd-review import exports/acm_1.bib exports/acm_2.bib --source acm
+sapd-review import exports/arxiv_0.xml --source arxiv
 
 # 3. eliminare i duplicati (dopo questo comando non si importa più)
 sapd-review dedup
@@ -94,7 +124,7 @@ Per rigenerarli basta rilanciare il passo 7: gli stessi file danno sempre gli st
 | File del progetto | Contenuto |
 |---|---|
 | `settings.json` | soglia dei titoli (0,9), ordine delle strategie, revisori, motivi di esclusione, colonne dei CSV di Scopus e IEEE, campi del modulo di estrazione |
-| `imports.json` | ogni file importato: nome, fonte, numero di record, SHA-256 |
+| `imports.json` | ogni file importato: nome, fonte, numero di record, SHA-256 e, per arXiv, il totale della ricerca |
 | `imported.json` | tutti i record importati, con id `R00001`... (gli identificati del diagramma PRISMA) |
 | `records.json` | i record unici dopo la deduplicazione (i selezionati) |
 | `duplicates.json` | ogni record tolto, con il record tenuto, il criterio (`doi` o `title`) e il punteggio |
@@ -109,6 +139,7 @@ python -m pytest
 Ci sono test unitari per importazione, deduplicazione, stati di selezione, kappa, conteggi ed esportazione,
 e test di integrazione che eseguono l'intera catena su tre piccoli file scritti a mano (`tests/data`),
 con conteggi verificati a mano: 9 record identificati, 3 duplicati, 6 selezionati, kappa = 0,3333, 1 incluso.
+Un altro test aggiunge un file XML di arXiv (`tests/data/arxiv.xml`): 12 identificati, 5 duplicati, 7 unici.
 
 ## Struttura delle cartelle
 
@@ -116,8 +147,8 @@ con conteggi verificati a mano: 9 record identificati, 3 duplicati, 6 selezionat
 sapd_review/
   cli.py                 Cli: la facciata (Facade) e il parser della riga di comando
   importing/
-    parsers.py           lettori BibTeX e RIS (gli adaptee)
-    adapters.py          RecordAdapter, BibtexAdapter, RisAdapter, CsvAdapter (Adapter)
+    parsers.py           lettori BibTeX, RIS e XML di arXiv (gli adaptee)
+    adapters.py          RecordAdapter, BibtexAdapter, RisAdapter, CsvAdapter, ArxivAdapter (Adapter)
     importer.py          Importer: sceglie l'adapter e dà gli id
   dedup.py               DuplicateStrategy, DoiStrategy, TitleStrategy, Deduplicator (Strategy)
   selection/
@@ -133,6 +164,7 @@ sapd_review/
   record.py              Record, il modello comune
   errors.py              gli errori dello strumento
 tests/                   test pytest e file di esempio
+queries/                 le quattro stringhe di ricerca, gli URL dell'API di arXiv e il registro delle ricerche
 ```
 
 ## Note e limiti
@@ -141,7 +173,9 @@ tests/                   test pytest e file di esempio
 - Due record con due DOI editoriali diversi non vengono mai uniti, anche con lo stesso titolo.
   Un preprint arXiv e la sua versione pubblicata vengono uniti per titolo, tenendo la versione pubblicata.
 - I CSV di Scopus e IEEE Xplore sono letti con le colonne indicate in `settings.json`; per un'altra
-  esportazione CSV basta aggiungere una voce a `csv_mappings`. ACM e arXiv si importano in BibTeX.
+  esportazione CSV basta aggiungere una voce a `csv_mappings`. ACM si importa in BibTeX, arXiv con il file XML della sua API.
+- Un record di arXiv per cui gli autori hanno indicato il DOI della versione pubblicata prende quel DOI
+  e non è marcato come preprint; gli altri sono preprint con il DOI di arXiv (`10.48550/arXiv.<id>`).
 
 ## Licenza
 

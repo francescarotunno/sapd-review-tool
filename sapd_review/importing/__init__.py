@@ -1,6 +1,6 @@
-from .adapters import BibtexAdapter, CsvAdapter, RecordAdapter, RisAdapter
+from .adapters import ArxivAdapter, BibtexAdapter, CsvAdapter, RecordAdapter, RisAdapter
 from .importer import Importer
-from .parsers import BibtexParser, RisParser
+from .parsers import ArxivAtomParser, BibtexParser, RisParser
 
-__all__ = ["RecordAdapter", "BibtexAdapter", "RisAdapter", "CsvAdapter",
-           "Importer", "BibtexParser", "RisParser"]
+__all__ = ["RecordAdapter", "BibtexAdapter", "RisAdapter", "CsvAdapter", "ArxivAdapter",
+           "Importer", "BibtexParser", "RisParser", "ArxivAtomParser"]

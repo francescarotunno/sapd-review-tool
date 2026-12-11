@@ -1,8 +1,9 @@
 """Adapter pattern: one adapter for each export format.
 
 Target:  RecordAdapter.read(path) -> list[Record]
-Adapters: BibtexAdapter, RisAdapter, CsvAdapter
-Adaptees: BibtexParser, RisParser (our parsers), csv.DictReader (standard library)
+Adapters: BibtexAdapter, RisAdapter, CsvAdapter, ArxivAdapter
+Adaptees: BibtexParser, RisParser, ArxivAtomParser (our parsers),
+          csv.DictReader (standard library)
 Client:  Importer
 """
 
@@ -10,12 +11,13 @@ from __future__ import annotations
 
 import csv
 import io
+import re
 from abc import ABC, abstractmethod
 from pathlib import Path
 
 from ..errors import ImportFormatError
 from ..record import Record, clean_doi, parse_year
-from .parsers import BibtexParser, RisParser
+from .parsers import ArxivAtomParser, BibtexParser, RisParser
 
 
 def _read_text(path: Path) -> str:
@@ -39,6 +41,8 @@ class RecordAdapter(ABC):
 
     def __init__(self, source: str):
         self.source = source
+        # number of results of the whole query, when the format says it (arXiv only)
+        self.reported_total: int | None = None
 
     @abstractmethod
     def read(self, path: Path) -> list[Record]:
@@ -169,4 +173,48 @@ class CsvAdapter(RecordAdapter):
                 preprint_hint=False,
                 origin=f"{path.name}#line{index}",
             ))
+        return records
+
+
+class ArxivAdapter(RecordAdapter):
+    """Adapts the entries of the arXiv API feed ('summary', 'journal_ref'...) to Record.
+
+    arXiv has no export of search results in BibTeX, RIS or CSV: the results
+    are downloaded from the API as an Atom XML file and read here.
+
+    - If the authors declared the DOI of the published version (<arxiv:doi>),
+      the record takes that DOI and the journal reference as venue, and it is
+      not marked as a preprint: the paper has been published. The DOI strategy
+      then joins it with the same paper found in the other databases.
+    - Otherwise the record is a preprint, with the DOI that arXiv gives to
+      every paper (10.48550/arXiv.<id>) and venue 'arXiv'.
+    """
+
+    _VERSION = re.compile(r"v\d+$")
+
+    def __init__(self, source: str, parser: ArxivAtomParser | None = None):
+        super().__init__(source)
+        self.parser = parser or ArxivAtomParser()
+
+    def read(self, path: Path) -> list[Record]:
+        entries = self.parser.parse(_read_text(path), path.name)
+        self.reported_total = self.parser.total_results
+        records = []
+        for entry in entries:
+            arxiv_id = self._VERSION.sub("", entry["id"].split("/abs/")[-1])
+            if not arxiv_id:
+                raise ImportFormatError(f"{path.name}#{entry['position']}: entry without an arXiv id")
+            published = entry["doi"] is not None
+            record = self._make_record(
+                title=entry["title"],
+                authors=[a for a in entry["authors"] if a],
+                year=entry["published"],
+                doi=entry["doi"] if published else f"10.48550/arXiv.{arxiv_id}",
+                venue=entry["journal_ref"] if published else "arXiv",
+                abstract=entry["summary"],
+                preprint_hint=not published,
+                origin=f"{path.name}#arXiv:{arxiv_id}",
+            )
+            record.is_preprint = not published
+            records.append(record)
         return records

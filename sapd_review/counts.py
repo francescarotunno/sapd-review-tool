@@ -55,6 +55,21 @@ class PrismaCounts:
         return self.pending_title_abstract == 0 and self.pending_full_text == 0
 
 
+def incomplete_queries(imports: list[dict]) -> list[str]:
+    """Sources whose files declare a query total (arXiv) but hold fewer records.
+
+    arXiv returns at most 2000 results per page: every page must be imported,
+    otherwise the records identified are fewer than the query found.
+    """
+    imported: dict[tuple[str, int], int] = {}
+    for entry in imports:
+        if "query_total" in entry:
+            key = (entry["source"], entry["query_total"])
+            imported[key] = imported.get(key, 0) + entry["records"]
+    return [f"{source}: {n} records imported, but the query has {total} results"
+            for (source, total), n in sorted(imported.items()) if n != total]
+
+
 class PrismaCounter:
     def count(self, imports: list[dict], imported_ids: list[str], duplicates: list,
               selection: Selection) -> PrismaCounts:
