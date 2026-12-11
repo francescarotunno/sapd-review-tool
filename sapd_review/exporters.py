@@ -46,12 +46,23 @@ class ReviewData:
         return [self.record(rid) for rid in ids]
 
 
-def _csv_text(header: list[str], rows: list[dict]) -> str:
+def _csv_text(header: list[str], rows: list[dict], delimiter: str = ",") -> str:
     buffer = io.StringIO()
-    writer = csv.DictWriter(buffer, fieldnames=header, lineterminator="\n")
+    writer = csv.DictWriter(buffer, fieldnames=header, lineterminator="\n",
+                            delimiter=delimiter)
     writer.writeheader()
     writer.writerows(rows)
     return buffer.getvalue()
+
+
+def _sheet_text(header: list[str], rows: list[dict]) -> str:
+    """CSV for a sheet that the reviewers fill in with Excel.
+
+    Excel with Italian (and most European) settings opens a CSV by double-click
+    only if the separator is ';', and reads the accents correctly only if the
+    file starts with the UTF-8 byte order mark.
+    """
+    return "\ufeff" + _csv_text(header, rows, delimiter=";")
 
 
 class Exporter(ABC):
@@ -104,7 +115,7 @@ class ScreeningSheetExporter(Exporter):
         return rows
 
     def format(self, rows: list[dict]) -> str:
-        return _csv_text(self.HEADER, rows)
+        return _sheet_text(self.HEADER, rows)
 
 
 class ExtractionSheetExporter(Exporter):
@@ -131,7 +142,7 @@ class ExtractionSheetExporter(Exporter):
         return rows
 
     def format(self, rows: list[dict]) -> str:
-        return _csv_text(self.fields, rows)
+        return _sheet_text(self.fields, rows)
 
 
 class BibliographyExporter(Exporter):

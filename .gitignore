@@ -7,3 +7,8 @@ dist/
 .venv/
 *.tmp
 .idea/
+
+# Dati scaricati dalle banche dati: contengono gli abstract e non si ridistribuiscono
+exports/
+review/imported.json
+review/records.json

@@ -92,7 +92,12 @@ class BibtexAdapter(RecordAdapter):
 
 
 class RisAdapter(RecordAdapter):
-    """Adapts RisParser records (tags 'TI', 'AU', 'DO'...) to Record."""
+    """Adapts RisParser records (tags 'TI', 'AU', 'DO'...) to Record.
+
+    The venue is the first of T2, JO, JF, BT, C3 and PB: conference papers
+    exported by ACM or Zotero give the proceedings title only in C3, and the
+    publisher (PB) is used only when nothing better is there.
+    """
 
     def __init__(self, source: str, parser: RisParser | None = None):
         super().__init__(source)
@@ -115,7 +120,7 @@ class RisAdapter(RecordAdapter):
                 authors=[a.strip() for a in authors if a.strip()],
                 year=self._first(rec, "PY", "Y1", "DA"),
                 doi=self._first(rec, "DO") or None,
-                venue=self._first(rec, "T2", "JO", "JF", "BT", "PB"),
+                venue=self._first(rec, "T2", "JO", "JF", "BT", "C3", "PB"),
                 abstract=self._first(rec, "AB", "N2"),
                 preprint_hint=False,
                 origin=f"{path.name}#{index}",

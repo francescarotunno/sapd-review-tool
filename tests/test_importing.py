@@ -72,6 +72,19 @@ def test_ris_adapter(data_dir):
     assert records[1].venue == "IEEE Transactions on Assistive Systems"
 
 
+
+def test_ris_adapter_takes_proceedings_title_from_c3_before_publisher(tmp_path):
+    path = tmp_path / "acm.ris"
+    path.write_text(
+        "TY  - CONF\nTI  - Smart Cane\nAU  - Rossi, Mario\nT3  - ASSETS '25\n"
+        "C3  - Proceedings of ASSETS 2025\nPY  - 2025\nDO  - 10.1145/1\n"
+        "PB  - Association for Computing Machinery\nER  - \n\n"
+        "TY  - CONF\nTI  - No Proceedings Title\nPY  - 2024\n"
+        "PB  - Association for Computing Machinery\nER  - \n", encoding="utf-8")
+    first, second = RisAdapter("acm").read(path)
+    assert first.venue == "Proceedings of ASSETS 2025"
+    assert second.venue == "Association for Computing Machinery"
+
 def test_csv_adapter_with_mapping(data_dir, settings):
     records = CsvAdapter("ieee", settings.csv_mappings["ieee"]).read(data_dir / "ieee.csv")
     assert len(records) == 3

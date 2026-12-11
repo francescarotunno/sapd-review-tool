@@ -55,9 +55,9 @@ def test_bibliography_refuses_included_studies_without_doi(settings, tmp_path):
 def test_extraction_sheet(settings, tmp_path, ):
     out = tmp_path / "extraction.csv"
     ExtractionSheetExporter(["id", "authors_year", "type", "device"]).export(_data(settings), out)
-    assert out.read_text(encoding="utf-8") == (
-        "id,authors_year,type,device\n"
-        "R00001,\"Rossi, Mario et al. (2023)\",peer-reviewed,\n")
+    assert out.read_text(encoding="utf-8") == (          # BOM and ';' for Excel
+        "\ufeffid;authors_year;type;device\n"
+        "R00001;Rossi, Mario et al. (2023);peer-reviewed;\n")
 
 
 def test_screening_sheet_shows_only_the_reviewers_own_decisions(settings, tmp_path):
@@ -65,9 +65,10 @@ def test_screening_sheet_shows_only_the_reviewers_own_decisions(settings, tmp_pa
     data.selection.decide("R00002", "R2", TA, "exclude", "TOPIC")
     out = tmp_path / "r1.csv"
     ScreeningSheetExporter("R1", TA).export(data, out)
-    lines = out.read_text(encoding="utf-8").splitlines()
-    assert lines[0] == "record_id,title,authors,year,venue,doi,abstract,decision,reason"
-    assert len(lines) == 3 and lines[2].endswith(",,")   # R2's decision is not shown
+    assert out.read_bytes().startswith(b"\xef\xbb\xbf")     # UTF-8 BOM: Excel reads the accents
+    lines = out.read_text(encoding="utf-8-sig").splitlines()
+    assert lines[0] == "record_id;title;authors;year;venue;doi;abstract;decision;reason"
+    assert len(lines) == 3 and lines[2].endswith(";;")   # R2's decision is not shown
 
 
 def test_prisma_export(settings, tmp_path):

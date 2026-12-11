@@ -1,0 +1,2 @@
+Abstract:(("obstacle detection" OR "object detection" OR "semantic segmentation" OR "free space" OR walkable OR traversable OR "monocular depth" OR "open-vocabulary")) AND Abstract:((pedestrian OR "visually impaired" OR blind OR assistive OR "mobility aid" OR sidewalk OR "mobile robot")) AND Abstract:((edge OR embedded OR "real-time" OR latency OR "on-device" OR Jetson OR quantization OR dataset OR benchmark OR "mean average precision" OR mAP OR mIoU OR calibration OR robustness OR "time to warning"))
+Filter: Publication date 2020-2026 (set in the search page)

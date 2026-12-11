@@ -36,15 +36,20 @@ docker run --rm --entrypoint python sapd-review -m pytest /app/tests
 
 ## Prima della revisione: eseguire le ricerche
 
-Le quattro stringhe del protocollo sono nella cartella `queries/`, una per fonte. Per ogni ricerca
-scrivete in `queries/search_log.csv` la data, il numero di risultati e i file esportati, e salvate
-i file esportati nella cartella `exports/` del repository.
+Le quattro stringhe finali sono nella cartella `queries/`, una per fonte; le versioni precedenti
+sono in `queries/history/` e il motivo di ogni modifica è in `queries/search_history.md`.
+Per ogni ricerca scrivete in `queries/search_log.csv` la data, il numero di risultati e i file
+esportati, e salvate i file esportati nella cartella `exports/`.
+
+**La cartella `exports/` non va su GitHub** (è nel `.gitignore`): i file contengono gli abstract,
+che appartengono agli editori, e le banche dati non permettono di ridistribuirli.
+Per lo stesso motivo restano fuori anche `review/imported.json` e `review/records.json`.
 
 | Fonte | Dove si incolla la stringa | Come si esportano i risultati |
 |---|---|---|
 | Scopus | *Advanced document search* | CSV, con autori, titolo, anno, fonte, DOI e abstract |
-| IEEE Xplore | *Command Search*, filtro anni 2020–2026 | *Export → Search Results → CSV* |
-| ACM Digital Library | *Advanced Search*, filtro date 2020–2026 | *Export Citations → BibTeX*, pagina per pagina |
+| IEEE Xplore | *Command Search*, filtro anni 2020–2026 | 100 risultati per pagina, *Select All on Page*, *Export → Citations → RIS → Citation and Abstract*, una pagina alla volta (*Export → Results → CSV* richiede un account IEEE) |
+| ACM Digital Library | *Advanced Search*, filtro date 2020–2026 | L'export in blocco richiede l'accesso Premium: salvate i risultati in una collezione di Zotero con Zotero Connector (10 per pagina) ed esportate la collezione in RIS |
 | arXiv | URL dell'API in `queries/arxiv_api_urls.txt` | Il file XML restituito dall'API |
 
 **arXiv** non ha un'esportazione dei risultati in BibTeX, RIS o CSV: i risultati si scaricano
@@ -66,7 +71,7 @@ se mancano delle pagine.
 
 ## Uso: una revisione dall'inizio alla fine
 
-Ogni comando accetta `--project CARTELLA` (predefinita: `./review`).
+L'opzione `--project CARTELLA` (predefinita: `./review`) va scritta prima del comando, per esempio `sapd-review --project review2 init`. I fogli di selezione contengono gli abstract: salvateli in `exports/`, che non va su GitHub.
 
 ```bash
 # 1. creare il progetto (copia settings.json con soglia, revisori, motivi di esclusione)
@@ -74,19 +79,19 @@ sapd-review init
 
 # 2. importare TUTTI i file esportati, indicando la fonte
 sapd-review import exports/scopus.csv --source scopus
-sapd-review import exports/ieee.csv   --source ieee
-sapd-review import exports/acm_1.bib exports/acm_2.bib --source acm
+sapd-review import exports/ieee_1.ris exports/ieee_2.ris exports/ieee_3.ris exports/ieee_4.ris exports/ieee_5.ris --source ieee
+sapd-review import exports/acm.ris    --source acm
 sapd-review import exports/arxiv_0.xml --source arxiv
 
 # 3. eliminare i duplicati (dopo questo comando non si importa più)
 sapd-review dedup
 
 # 4. selezione su titolo e abstract: ogni revisora riceve il suo foglio
-sapd-review export screening R1_ta.csv --reviewer R1 --stage ta
-sapd-review export screening R2_ta.csv --reviewer R2 --stage ta
+sapd-review export screening exports/R1_ta.csv --reviewer R1 --stage ta
+sapd-review export screening exports/R2_ta.csv --reviewer R2 --stage ta
 #    ognuna compila da sola le colonne decision (include/exclude) e reason, poi:
-sapd-review screen --from-csv R1_ta.csv --reviewer R1 --stage ta
-sapd-review screen --from-csv R2_ta.csv --reviewer R2 --stage ta
+sapd-review screen --from-csv exports/R1_ta.csv --reviewer R1 --stage ta
+sapd-review screen --from-csv exports/R2_ta.csv --reviewer R2 --stage ta
 
 # 5. accordo e disaccordi
 sapd-review kappa --stage ta
@@ -94,7 +99,7 @@ sapd-review disagreements --stage ta
 sapd-review resolve R00042 --stage ta --include --note "usa un Jetson, rientra in RQ1"
 
 # 6. testo integrale (solo per i record inclusi in consenso al punto 5)
-sapd-review export screening R1_ft.csv --reviewer R1 --stage ft
+sapd-review export screening exports/R1_ft.csv --reviewer R1 --stage ft
 sapd-review screen R00042 --reviewer R1 --stage ft --exclude NO_RESULTS
 sapd-review resolve R00077 --stage ft --exclude NOT_RETRIEVED --note "testo non accessibile"
 
@@ -114,6 +119,10 @@ Regole che lo strumento fa rispettare:
 - la fase `ft` è aperta solo per i record inclusi in consenso nella fase `ta`;
 - lo stesso file non si può importare due volte; `dedup` non si può rilanciare dopo l'inizio della selezione;
 - un errore in un file o in una riga ferma il comando e **non salva nulla**; il comando termina con codice 1.
+- i fogli di selezione e di estrazione usano il punto e virgola e la codifica UTF-8 con BOM, quindi si
+  aprono con un doppio clic in Excel con le impostazioni italiane; salvateli con *Ctrl+S* lasciandoli in
+  formato CSV. `screen --from-csv` legge sia `;` sia `,`, sia *CSV UTF-8* sia *CSV* di Excel, e accetta i
+  codici dei motivi anche in minuscolo.
 
 ## Riprodurre i risultati
 
@@ -125,8 +134,8 @@ Per rigenerarli basta rilanciare il passo 7: gli stessi file danno sempre gli st
 |---|---|
 | `settings.json` | soglia dei titoli (0,9), ordine delle strategie, revisori, motivi di esclusione, colonne dei CSV di Scopus e IEEE, campi del modulo di estrazione |
 | `imports.json` | ogni file importato: nome, fonte, numero di record, SHA-256 e, per arXiv, il totale della ricerca |
-| `imported.json` | tutti i record importati, con id `R00001`... (gli identificati del diagramma PRISMA) |
-| `records.json` | i record unici dopo la deduplicazione (i selezionati) |
+| `imported.json` | tutti i record importati, con id `R00001`... (gli identificati del diagramma PRISMA); non va su GitHub |
+| `records.json` | i record unici dopo la deduplicazione (i selezionati); non va su GitHub |
 | `duplicates.json` | ogni record tolto, con il record tenuto, il criterio (`doi` o `title`) e il punteggio |
 | `decisions.json` | ogni decisione, per revisore e fase, con la storia delle modifiche e le note |
 
@@ -173,7 +182,7 @@ queries/                 le quattro stringhe di ricerca, gli URL dell'API di arX
 - Due record con due DOI editoriali diversi non vengono mai uniti, anche con lo stesso titolo.
   Un preprint arXiv e la sua versione pubblicata vengono uniti per titolo, tenendo la versione pubblicata.
 - I CSV di Scopus e IEEE Xplore sono letti con le colonne indicate in `settings.json`; per un'altra
-  esportazione CSV basta aggiungere una voce a `csv_mappings`. ACM si importa in BibTeX, arXiv con il file XML della sua API.
+  esportazione CSV basta aggiungere una voce a `csv_mappings`. IEEE e ACM si importano in RIS (o BibTeX), arXiv con il file XML della sua API.
 - Un record di arXiv per cui gli autori hanno indicato il DOI della versione pubblicata prende quel DOI
   e non è marcato come preprint; gli altri sono preprint con il DOI di arXiv (`10.48550/arXiv.<id>`).
 

@@ -31,6 +31,23 @@ from .store import ProjectStore
 EXPORT_KINDS = ("screening", "extraction", "bibliography", "prisma")
 
 
+
+def _read_sheet(path: Path) -> str:
+    """Text of a screening sheet as saved by Excel or by a text editor.
+
+    Excel saves either 'CSV UTF-8' (with a byte order mark) or 'CSV' in the
+    Windows code page (cp1252), and with Italian settings it separates the
+    columns with ';'. The separator is read from the header line.
+    """
+    try:
+        data = path.read_bytes()
+    except FileNotFoundError:
+        raise ReviewError(f"file not found: {path}") from None
+    try:
+        return data.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        return data.decode("cp1252", errors="replace")
+
 class Cli:
     def __init__(self, project: Path | str):
         self.store = ProjectStore(Path(project))
@@ -128,11 +145,10 @@ class Cli:
         record_id, decision, reason). All rows are checked before saving."""
         settings = self._settings()
         selection = self._selection(settings)
-        try:
-            text = Path(path).read_text(encoding="utf-8-sig")
-        except FileNotFoundError:
-            raise ReviewError(f"file not found: {path}") from None
-        reader = csv.DictReader(io.StringIO(text, newline=""))
+        text = _read_sheet(Path(path))
+        first_line = text.split("\n", 1)[0]
+        delimiter = max((",", ";", "\t"), key=first_line.count)
+        reader = csv.DictReader(io.StringIO(text, newline=""), delimiter=delimiter)
         needed = {"record_id", "decision", "reason"}
         if not needed <= set(reader.fieldnames or []):
             raise ReviewError(f"{Path(path).name}: columns {sorted(needed)} are required")
@@ -145,7 +161,7 @@ class Cli:
             if decision not in ("include", "exclude"):
                 raise ReviewError(f"{Path(path).name}, line {reader.line_num}: decision must be "
                                   f"'include', 'exclude' or empty, not '{row['decision']}'")
-            reason = (row["reason"] or "").strip() or None
+            reason = (row["reason"] or "").strip().upper() or None
             try:
                 changed += selection.decide(row["record_id"].strip(), reviewer, stage,
                                             decision, reason if decision == "exclude" else None)

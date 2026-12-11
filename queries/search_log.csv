@@ -1,5 +1,13 @@
 source,query_file,run_date,results,exported_files,notes
-scopus,queries/scopus.txt,,,,
-ieee,queries/ieee.txt,,,,
-acm,queries/acm.txt,,,,
-arxiv,queries/arxiv.txt,,,,
+scopus,queries/history/v1_scopus.txt,2026-12-11,6683,,"v1, stringa del protocollo: troppi risultati, non esportata"
+scopus,,2026-12-11,2178,,"v2: contesto ristretto (vedi search_history.md), non esportata"
+scopus,,2026-12-11,1602,,"v3: TITLE-ABS invece di TITLE-ABS-KEY (vedi search_history.md), non esportata"
+scopus,queries/history/v4_scopus.txt,2026-12-11,1344,,"v4, non esportata"
+ieee,queries/history/v4_ieee.txt,2026-12-11,586,,"v4 con ""Abstract"": davanti a ogni termine; anni 2020-2026; non esportata"
+acm,queries/history/v4_acm.txt,2026-12-11,135,,"v4 senza filtro sugli anni, non esportata"
+arxiv,queries/history/v4_arxiv.txt,2026-12-11,90,,"v4 (106 senza il filtro submittedDate), non esportata"
+scopus,queries/history/v5_scopus_without_subject_limit.txt,2026-12-11,995,,"v5 senza limite di materia, non esportata"
+scopus,queries/scopus.txt,2026-12-11,912,exports/scopus.csv,"FINALE v5b: v5 + SUBJAREA(COMP) OR SUBJAREA(ENGI); export CSV con abstract"
+ieee,queries/ieee.txt,2026-12-11,441,exports/ieee_1.ris;exports/ieee_2.ris;exports/ieee_3.ris;exports/ieee_4.ris;exports/ieee_5.ris,"FINALE v5; Command Search, filtro anni 2020-2026; export Citations > RIS > Citation and Abstract, 100 risultati per pagina (100+100+100+100+41); l'export CSV dei risultati richiede un account IEEE"
+acm,queries/acm.txt,2026-12-11,63,exports/acm.ris,"FINALE v5; filtro anni 2020-2026; salvato con Zotero Connector (10 risultati per pagina) ed esportato da Zotero in RIS, perche' l'export in blocco di ACM richiede l'accesso Premium"
+arxiv,queries/arxiv.txt,2026-12-11,73,exports/arxiv_0.xml,"FINALE v5; API di arXiv (URL in queries/arxiv_api_urls.txt), una sola pagina"

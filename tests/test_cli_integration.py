@@ -19,13 +19,15 @@ R2_SHEET = {"R00001": ("include", ""), "R00002": ("exclude", "TOPIC"),
             "R00008": ("include", ""), "R00009": ("exclude", "TOPIC")}
 
 
-def _fill(sheet, decisions):
-    with open(sheet, newline="", encoding="utf-8") as handle:
-        rows = list(csv.DictReader(handle))
+def _fill(sheet, decisions, encoding):
+    """Fill in a sheet and save it as Excel with Italian settings does:
+    separator ';', and either 'CSV UTF-8' (utf-8-sig) or plain 'CSV' (cp1252)."""
+    with open(sheet, newline="", encoding="utf-8-sig") as handle:
+        rows = list(csv.DictReader(handle, delimiter=";"))
     for row in rows:
         row["decision"], row["reason"] = decisions[row["record_id"]]
-    with open(sheet, "w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+    with open(sheet, "w", newline="", encoding=encoding) as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), delimiter=";")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -37,10 +39,11 @@ def run_review(folder, data_dir):
     cli.import_files([data_dir / "scopus.ris"], "scopus")
     cli.import_files([data_dir / "ieee.csv"], "ieee")
     cli.dedup()
-    for reviewer, decisions in (("R1", R1_SHEET), ("R2", R2_SHEET)):
+    for reviewer, decisions, encoding in (("R1", R1_SHEET, "utf-8-sig"),
+                                          ("R2", R2_SHEET, "cp1252")):
         sheet = folder / f"{reviewer}.csv"
         cli.export("screening", sheet, reviewer, TA)
-        _fill(sheet, decisions)
+        _fill(sheet, decisions, encoding)
         cli.screen_from_csv(sheet, reviewer, TA)
     kappa = cli.kappa(TA)
     cli.resolve("R00002", TA, "include", None, "dataset paper, useful for RQ2")
@@ -121,6 +124,19 @@ def test_a_bad_row_in_a_screening_sheet_saves_nothing(tmp_path, data_dir):
         cli.screen_from_csv(sheet, "R1", TA)
     assert not (tmp_path / "review" / "decisions.json").exists()
 
+
+
+def test_sheet_saved_by_excel_in_cp1252_with_lowercase_reason_is_read(tmp_path, data_dir):
+    cli = Cli(tmp_path / "review")
+    cli.init()
+    cli.import_files([data_dir / "acm.bib"], "acm")
+    cli.dedup()
+    sheet = tmp_path / "s.csv"
+    sheet.write_bytes("record_id;title;decision;reason\r\n"
+                      "R00001;Città accessibile;include;\r\n"
+                      "R00002;Perché no;exclude;topic\r\n".encode("cp1252"))
+    message = cli.screen_from_csv(sheet, "R1", TA)
+    assert message.startswith("R1 ta: 2 decisions changed")
 
 def test_main_prints_errors_and_returns_1(tmp_path, capsys):
     code = main(["--project", str(tmp_path / "none"), "counts"])
