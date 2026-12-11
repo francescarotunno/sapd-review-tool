@@ -1,0 +1,368 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\IfFileExists{italian.ldf}{\usepackage[italian]{babel}}{}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\tablename}{Tabella}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\refname}{Riferimenti bibliografici}
+\setlength{\parindent}{0pt}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=true}
+\lstset{basicstyle=\ttfamily\footnotesize, breaklines=true, columns=fullflexible,
+  keepspaces=true, frame=single, framesep=4pt, xleftmargin=4pt, xrightmargin=4pt,
+  breakatwhitespace=true}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\title{Protocollo della revisione sistematica\\[4pt]\large Progetto SAPD -- Gruppo 10 -- Versione 3}
+\author{Francesca Rotunno \and Annalaura Ascatigno}
+\date{11 dicembre 2026}
+
+\begin{document}
+\maketitle
+
+Il presente documento costituisce la terza versione del protocollo della revisione sistematica, condotta secondo le linee guida PRISMA 2020~\cite{page2021}. La versione 2 descriveva la strategia di ricerca prima della sua esecuzione; la versione 3 la documenta così come è stata eseguita l'11 dicembre 2026. Rispetto alla versione precedente, il documento riporta le stringhe di ricerca definitive e la loro evoluzione, le modalità di esportazione dei risultati, i dati della fase di identificazione e le regole operative adottate per lo screening su titolo e abstract. Domande di ricerca, fonti, intervallo temporale, criteri di eleggibilità e modulo di estrazione sono invariati. L'elenco completo delle modifiche è riportato nella sezione~\ref{sec:modifiche}.
+
+% =====================================================================
+\section{Domande di ricerca}
+
+\textbf{RQ1 -- Reti.} Quali reti neurali per il rilevamento di oggetti, la segmentazione dell'area percorribile, la stima monoculare della profondità e il rilevamento a vocabolario aperto sono state valutate in contesti pedonali o assistivi, e con quale latenza, misurata su quale hardware?
+
+\textbf{RQ2 -- Dati.} Quali dataset acquisiti dal punto di vista del pedone sono disponibili, quali categorie di ostacolo coprono (gradini, cordoli, buche, pali, ostacoli sospesi, monopattini e biciclette) e con quali licenze sono distribuiti?
+
+\textbf{RQ3 -- Valutazione.} Quali metriche e protocolli di valutazione sono adottati oltre alla mAP (ad esempio recall per fascia di distanza, calibrazione della confidenza, prove con utenti)?
+
+% =====================================================================
+\section{Fonti informative}
+
+La ricerca è condotta su quattro fonti: Scopus, IEEE Xplore, ACM Digital Library e arXiv. Sono considerati i lavori pubblicati tra il 2020 e il 2026, in lingua inglese o italiana.
+
+I record provenienti da arXiv sono trattati come preprint e contrassegnati come tali. Fa eccezione il caso in cui gli autori abbiano indicato il DOI della versione pubblicata: il record viene allora associato a tale DOI e, se la stessa pubblicazione è presente in un'altra fonte, viene riconosciuto come duplicato.
+
+% =====================================================================
+\section{Strategia di ricerca}
+
+\subsection{Struttura della stringa}
+
+La stringa di ricerca combina quattro blocchi concettuali, riportati nella Tabella~\ref{tab:blocchi}. I termini di ciascun blocco sono combinati con l'operatore \code{OR}, i blocchi tra loro con l'operatore \code{AND}. I termini sono in lingua inglese, lingua in cui è pubblicata la quasi totalità dei lavori di interesse.
+
+\begin{table}[H]
+\centering\small
+\caption{Blocchi concettuali della stringa di ricerca.}
+\label{tab:blocchi}
+\begin{tabularx}{\textwidth}{@{}l L@{}}
+\toprule
+Blocco & Termini \\
+\midrule
+T -- Compito & "obstacle detection", "object detection", "semantic segmentation", "free space", walkable, traversable, "monocular depth", "open-vocabulary" \\
+C -- Contesto & "visually impaired", "visual impairment", "blind people", "blind person", "blind user", "blind pedestrian", "blind individual", "low vision", "assistive technology", "assistive device", "mobility aid", sidewalk, "pedestrian navigation", "pedestrian perspective", "pedestrian view" \\
+E -- Evidenza & edge, embedded, "real-time", latency, "on-device", Jetson, quantization, dataset, benchmark, "mean average precision", mAP, mIoU, calibration, robustness, "time to warning" \\
+M -- Movimento & navigation, mobility, walking, obstacle, obstacles, wayfinding, cane, outdoor, street, sidewalk, pedestrian, crosswalk \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La stringa è stata adattata alla sintassi di ciascuna fonte. Le ricerche sono state eseguite l'11 dicembre 2026; la Tabella~\ref{tab:fonti} riporta per ogni fonte i campi interrogati, i filtri applicati, la modalità di esportazione e il numero di risultati.
+
+\begin{table}[H]
+\centering\small
+\caption{Esecuzione della ricerca definitiva (11 dicembre 2026).}
+\label{tab:fonti}
+\begin{tabularx}{\textwidth}{@{}l l L L r@{}}
+\toprule
+Fonte & Campi & Filtri & Esportazione & Risultati \\
+\midrule
+Scopus & titolo, abstract & 2020--2026; inglese o italiano; articoli, atti di convegno, review, capitoli, data paper; area Computer Science o Engineering & CSV con abstract & 912 \\
+IEEE Xplore & abstract & 2020--2026 & RIS con abstract, in 5 file da 100 record & 441 \\
+ACM Digital Library & abstract & 2020--2026 & RIS, tramite Zotero & 63 \\
+arXiv & abstract & data di sottomissione 2020--2026 & XML (API di arXiv) & 73 \\
+\midrule
+Totale & & & & 1.489 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Su Scopus la ricerca è limitata a titolo e abstract (\code{TITLE-ABS}), escludendo le parole chiave assegnate dagli indicizzatori, che nelle prove preliminari introducevano un numero elevato di record non pertinenti. Sulla stessa fonte sono inoltre limitati il tipo di documento e l'area disciplinare: Scopus copre tutte le discipline, mentre IEEE Xplore e ACM Digital Library indicizzano già esclusivamente letteratura di informatica e ingegneria.
+
+Per IEEE Xplore l'esportazione CSV dei risultati richiede l'autenticazione con un account IEEE; i risultati sono stati pertanto esportati in formato RIS (\emph{Citations}, con abstract). Per ACM Digital Library l'esportazione massiva richiede l'accesso Premium; i risultati sono stati acquisiti con Zotero Connector ed esportati da Zotero in formato RIS. arXiv non offre l'esportazione dei risultati di ricerca, che sono stati scaricati tramite l'API ufficiale.
+
+\subsection{Stringhe definitive}
+
+\textbf{Scopus}
+\begin{lstlisting}
+TITLE-ABS(("obstacle detection" OR "object detection" OR "semantic segmentation" OR "free space" OR walkable OR traversable OR "monocular depth" OR "open-vocabulary"))
+AND TITLE-ABS(("visually impaired" OR "visual impairment" OR "blind people" OR "blind person" OR "blind user" OR "blind pedestrian" OR "blind individual" OR "low vision" OR "assistive technology" OR "assistive device" OR "mobility aid" OR sidewalk OR "pedestrian navigation" OR "pedestrian perspective" OR "pedestrian view"))
+AND TITLE-ABS((edge OR embedded OR "real-time" OR latency OR "on-device" OR Jetson OR quantization OR dataset OR benchmark OR "mean average precision" OR mAP OR mIoU OR calibration OR robustness OR "time to warning"))
+AND TITLE-ABS((navigation OR mobility OR walking OR obstacle OR obstacles OR wayfinding OR cane OR outdoor OR street OR sidewalk OR pedestrian OR crosswalk))
+AND PUBYEAR > 2019
+AND PUBYEAR < 2027
+AND (LANGUAGE(english) OR LANGUAGE(italian))
+AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re) OR DOCTYPE(ch) OR DOCTYPE(dp))
+AND (SUBJAREA(COMP) OR SUBJAREA(ENGI))
+\end{lstlisting}
+
+\textbf{IEEE Xplore} (\emph{Command Search}, filtro sugli anni 2020--2026). In IEEE Xplore il nome del campo deve precedere ciascun termine: la forma raggruppata \code{"Abstract":(... OR ...)}, adottata nelle versioni precedenti del protocollo, non restituisce risultati.
+\begin{lstlisting}
+("Abstract":"obstacle detection" OR "Abstract":"object detection" OR "Abstract":"semantic segmentation" OR "Abstract":"free space" OR "Abstract":walkable OR "Abstract":traversable OR "Abstract":"monocular depth" OR "Abstract":"open-vocabulary")
+AND ("Abstract":"visually impaired" OR "Abstract":"visual impairment" OR "Abstract":"blind people" OR "Abstract":"blind person" OR "Abstract":"blind user" OR "Abstract":"blind pedestrian" OR "Abstract":"blind individual" OR "Abstract":"low vision" OR "Abstract":"assistive technology" OR "Abstract":"assistive device" OR "Abstract":"mobility aid" OR "Abstract":sidewalk OR "Abstract":"pedestrian navigation" OR "Abstract":"pedestrian perspective" OR "Abstract":"pedestrian view")
+AND ("Abstract":edge OR "Abstract":embedded OR "Abstract":"real-time" OR "Abstract":latency OR "Abstract":"on-device" OR "Abstract":Jetson OR "Abstract":quantization OR "Abstract":dataset OR "Abstract":benchmark OR "Abstract":"mean average precision" OR "Abstract":mAP OR "Abstract":mIoU OR "Abstract":calibration OR "Abstract":robustness OR "Abstract":"time to warning")
+AND ("Abstract":navigation OR "Abstract":mobility OR "Abstract":walking OR "Abstract":obstacle OR "Abstract":obstacles OR "Abstract":wayfinding OR "Abstract":cane OR "Abstract":outdoor OR "Abstract":street OR "Abstract":sidewalk OR "Abstract":pedestrian OR "Abstract":crosswalk)
+\end{lstlisting}
+
+\textbf{ACM Digital Library} (filtro sulla data di pubblicazione 2020--2026)
+\begin{lstlisting}
+Abstract:(("obstacle detection" OR "object detection" OR "semantic segmentation" OR "free space" OR walkable OR traversable OR "monocular depth" OR "open-vocabulary"))
+AND Abstract:(("visually impaired" OR "visual impairment" OR "blind people" OR "blind person" OR "blind user" OR "blind pedestrian" OR "blind individual" OR "low vision" OR "assistive technology" OR "assistive device" OR "mobility aid" OR sidewalk OR "pedestrian navigation" OR "pedestrian perspective" OR "pedestrian view"))
+AND Abstract:((edge OR embedded OR "real-time" OR latency OR "on-device" OR Jetson OR quantization OR dataset OR benchmark OR "mean average precision" OR mAP OR mIoU OR calibration OR robustness OR "time to warning"))
+AND Abstract:((navigation OR mobility OR walking OR obstacle OR obstacles OR wayfinding OR cane OR outdoor OR street OR sidewalk OR pedestrian OR crosswalk))
+\end{lstlisting}
+
+\textbf{arXiv}, nella sintassi dell'API~\cite{arxivapi}: il prefisso \code{abs:} interroga l'abstract e \code{submittedDate} filtra la data di sottomissione (formato \code{AAAAMMGGhhmm}, UTC).
+\begin{lstlisting}
+(abs:"obstacle detection" OR abs:"object detection" OR abs:"semantic segmentation" OR abs:"free space" OR abs:walkable OR abs:traversable OR abs:"monocular depth" OR abs:"open-vocabulary")
+AND (abs:"visually impaired" OR abs:"visual impairment" OR abs:"blind people" OR abs:"blind person" OR abs:"blind user" OR abs:"blind pedestrian" OR abs:"blind individual" OR abs:"low vision" OR abs:"assistive technology" OR abs:"assistive device" OR abs:"mobility aid" OR abs:sidewalk OR abs:"pedestrian navigation" OR abs:"pedestrian perspective" OR abs:"pedestrian view")
+AND (abs:edge OR abs:embedded OR abs:"real-time" OR abs:latency OR abs:"on-device" OR abs:Jetson OR abs:quantization OR abs:dataset OR abs:benchmark OR abs:"mean average precision" OR abs:mAP OR abs:mIoU OR abs:calibration OR abs:robustness OR abs:"time to warning")
+AND (abs:navigation OR abs:mobility OR abs:walking OR abs:obstacle OR abs:obstacles OR abs:wayfinding OR abs:cane OR abs:outdoor OR abs:street OR abs:sidewalk OR abs:pedestrian OR abs:crosswalk)
+AND submittedDate:[202001010000 TO 202612312359]
+\end{lstlisting}
+L'API restituisce al massimo 2000 risultati per richiesta e 30\,000 complessivi, e indica nel file di risposta il numero totale di risultati. Con 73 risultati è stata sufficiente una sola richiesta. Per ricerche con più di 2000 risultati occorre scaricare tutte le pagine, con un intervallo di almeno 3 secondi tra le richieste, come prescritto dalla documentazione dell'API; lo strumento segnala il caso in cui il numero di record importati sia inferiore al totale dichiarato. L'URL della richiesta è archiviato in \code{queries/arxiv\_api\_urls.txt}.
+
+\subsection{Evoluzione della strategia}
+
+La stringa definita nelle versioni 1 e 2 del protocollo restituiva 6.683 record sulla sola Scopus, un volume incompatibile con lo screening in doppio e composto in larga parte da lavori non pertinenti (guida autonoma, robotica mobile, angolo cieco dei veicoli, in inglese \emph{blind spot}). La strategia è stata quindi raffinata in modo incrementale, verificando a ogni passaggio quali record venissero esclusi. La Tabella~\ref{tab:versioni} sintetizza i passaggi; il dettaglio è documentato in \code{queries/search\_history.md} e i risultati di ogni esecuzione in \code{queries/search\_log.csv}.
+
+\begin{table}[H]
+\centering\small
+\caption{Versioni della stringa di ricerca e numero di risultati (11 dicembre 2026). Il trattino indica che la versione non è stata eseguita sulla fonte.}
+\label{tab:versioni}
+\begin{tabularx}{\textwidth}{@{}l L r r r r@{}}
+\toprule
+Versione & Modifica & Scopus & IEEE & ACM & arXiv \\
+\midrule
+v1 & Stringa delle versioni 1 e 2 del protocollo & 6.683 & -- & -- & -- \\
+v2 & Blocco C: rimossi \code{pedestrian} e \code{"mobile robot"}, associati prevalentemente a guida autonoma e robotica; aggiunti \code{"low vision"} e i termini relativi alla navigazione pedonale; escluso \code{"blind spot"} & 2.178 & -- & -- & -- \\
+v3 & Scopus: ricerca su titolo e abstract anziché su titolo, abstract e parole chiave; \code{assistive} sostituito da \code{"assistive technology"} e \code{"assistive device"}; aggiunto \code{"visual impairment"} & 1.602 & -- & -- & -- \\
+v4 & \code{blind} sostituito da espressioni riferite a persone (\code{"blind people"}, \code{"blind person"} e analoghe); su Scopus, limitazione del tipo di documento & 1.344 & 586 & 135$^{a}$ & 90 \\
+v5 & Introduzione del blocco M, che restringe la ricerca ai lavori relativi allo spostamento & 995 & 441 & 63 & 73 \\
+\textbf{v5b (definitiva)} & Scopus: limitazione alle aree Computer Science ed Engineering & \textbf{912} & \textbf{441} & \textbf{63} & \textbf{73} \\
+\bottomrule
+\end{tabularx}
+
+\raggedright\footnotesize $^{a}$ Senza filtro sugli anni.
+\end{table}
+
+Prima dell'adozione della versione definitiva sono state condotte due verifiche. I titoli dei 17 record arXiv eliminati dall'introduzione del blocco M (da 90 a 73) sono risultati tutti non pertinenti, ad esempio lavori di riconoscimento subacqueo, di imaging medico o di descrizione automatica di immagini, e sarebbero stati esclusi in fase di screening con il codice \code{TOPIC}. È stata invece scartata la restrizione del blocco C al solo titolo, che avrebbe eliminato lavori rilevanti, tra cui due dataset per la navigazione di persone cieche e un lavoro sul rilevamento di gradini.
+
+La strategia definitiva presenta un limite: i lavori di robotica mobile o di guida autonoma sono identificati solo se menzionano anche la disabilità visiva o la navigazione pedonale. Il criterio di eleggibilità relativo al tema resta invariato e si applica a tali lavori quando sono identificati.
+
+\subsection{Tracciabilità}
+
+Le stringhe definitive sono archiviate nella cartella \code{queries/} del repository, le versioni precedenti in \code{queries/history/}. Il file \code{queries/search\_log.csv} riporta, per ogni esecuzione, la data, il numero di risultati, i file esportati e la modalità di esportazione.
+
+I file esportati sono conservati localmente dalle autrici nella cartella \code{exports/} e non sono pubblicati nel repository, poiché contengono abstract soggetti ai diritti degli editori. All'importazione, lo strumento registra in \code{review/imports.json} nome, fonte, numero di record e impronta SHA-256 di ciascun file, consentendo di verificare che i conteggi siano stati ottenuti da quei file. Le stringhe archiviate permettono di ripetere la ricerca; i risultati possono tuttavia differire per effetto dell'aggiornamento delle banche dati.
+
+% =====================================================================
+\section{Identificazione e rimozione dei duplicati}
+\label{sec:risultati}
+
+La Tabella~\ref{tab:import} riporta i record identificati per fonte e i duplicati rimossi, che costituiscono la fase di identificazione del diagramma di flusso PRISMA. I valori sono rigenerabili dai file del repository con il comando \code{counts} dello strumento.
+
+\begin{table}[H]
+\centering\small
+\caption{Record identificati e duplicati rimossi (fonti: \code{review/imports.json}, \code{review/duplicates.json}).}
+\label{tab:import}
+\begin{tabularx}{\textwidth}{@{}l L r@{}}
+\toprule
+Fonte & File importati & Record \\
+\midrule
+Scopus & \code{scopus.csv} & 912 \\
+IEEE Xplore & \code{ieee\_1.ris} -- \code{ieee\_5.ris} (100 + 100 + 100 + 100 + 41) & 441 \\
+ACM Digital Library & \code{acm.ris} & 63 \\
+arXiv & \code{arxiv\_0.xml} & 73 \\
+\midrule
+\multicolumn{2}{@{}l}{Record identificati} & 1.489 \\
+\multicolumn{2}{@{}l}{Duplicati rimossi per DOI} & 447 \\
+\multicolumn{2}{@{}l}{Duplicati rimossi per titolo (soglia di similarità 0,9)} & 19 \\
+\multicolumn{2}{@{}l}{\textbf{Record sottoposti a screening}} & \textbf{1.023} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+La deduplicazione avviene in due passaggi: il confronto dei DOI normalizzati e, per le coppie di record in cui il DOI non consente il confronto, il confronto dei titoli normalizzati con soglia di similarità 0,9. All'interno di ciascun gruppo di duplicati viene conservata la versione pubblicata rispetto al preprint, quindi quella provvista di DOI, infine quella importata per prima. Ogni rimozione è registrata in \code{review/duplicates.json} con il record conservato, il criterio applicato e il punteggio di similarità.
+
+% =====================================================================
+\section{Processo di selezione}
+
+Tutte le fasi sono eseguite con lo strumento sviluppato nel progetto; tra parentesi è indicato il comando corrispondente. Lo strumento assegna a ogni record un identificativo (\code{R00001}, \code{R00002}, \ldots) utilizzato in tutte le fasi, compreso il foglio di estrazione.
+
+\begin{enumerate}\setlength\itemsep{2pt}
+  \item \textbf{Screening su titolo e abstract.} Ciascun revisore riceve dallo strumento un foglio di screening (\code{export screening}) ed esamina in modo indipendente titolo e abstract di tutti i record, senza accesso alle decisioni dell'altro. Per ogni record registra l'inclusione o l'esclusione e, in caso di esclusione, il codice del motivo (Tabella~\ref{tab:criteri}), secondo le regole operative della sezione~\ref{sec:regole}. Le decisioni sono importate nello strumento (\code{screen}). I fogli non sono pubblicati nel repository né condivisi prima che entrambi i revisori abbiano concluso.
+  \item \textbf{Accordo tra revisori.} Al termine dello screening lo strumento calcola il coefficiente kappa di Cohen~\cite{cohen1960} (\code{kappa}) ed elenca i disaccordi (\code{disagreements}). Il valore di riferimento è $\kappa \geq 0{,}6$; se non è raggiunto, i disaccordi sono documentati e discussi.
+  \item \textbf{Risoluzione dei disaccordi.} Ogni disaccordo è risolto per consenso e la decisione finale è registrata con una nota motivata (\code{resolve}). Nei casi di accordo la decisione finale è registrata automaticamente.
+  \item \textbf{Valutazione del testo integrale.} I record inclusi sono valutati sul testo integrale; le esclusioni sono registrate con il relativo codice. Ai lavori di cui non è stato possibile reperire il testo integrale è assegnato il codice \code{NOT\_RETRIEVED}.
+  \item \textbf{Estrazione dei dati e valutazione della qualità.} Per ogni studio incluso sono compilati il foglio di estrazione prodotto dallo strumento (\code{export extraction}) e la checklist di qualità (sezione~\ref{sec:estrazione}).
+\end{enumerate}
+
+In ogni fase lo strumento calcola i conteggi del diagramma PRISMA (\code{counts}): record identificati per fonte, duplicati rimossi, record sottoposti a screening, esclusioni per motivo, testi integrali non reperiti, testi valutati e studi inclusi. I conteggi sono rigenerabili in qualsiasi momento dai file del repository.
+
+% =====================================================================
+\section{Criteri di eleggibilità}
+
+\begin{table}[H]
+\centering\small
+\caption{Criteri di eleggibilità e codici di esclusione adottati nello strumento.}
+\label{tab:criteri}
+\begin{tabularx}{\textwidth}{@{}l L L l@{}}
+\toprule
+Criterio & Inclusione & Esclusione & Codice \\
+\midrule
+Tema & Rilevamento, segmentazione, stima della profondità o tracciamento applicati a pedoni, ausili per persone non vedenti, robotica mobile o guida autonoma, con risultati trasferibili al contesto del progetto & Classificazione dell'immagine intera; domini non trasferibili (medico, satellitare) & \code{TOPIC} \\
+Evidenza & Risultati quantitativi su un dataset dichiarato & Proposte prive di sperimentazione & \code{NO\_RESULTS} \\
+Tipo di fonte & Articoli sottoposti a revisione paritaria, preprint arXiv contrassegnati come tali, articoli che presentano un dataset & Tesi, blog, documentazione commerciale (solo come contesto) & \code{SOURCE\_TYPE} \\
+Periodo e lingua & 2020--2026; inglese o italiano & Al di fuori dell'intervallo o in altra lingua & \code{PERIOD\_LANGUAGE} \\
+Testo integrale & -- & Testo integrale non reperito (solo nella valutazione del testo integrale) & \code{NOT\_RETRIEVED} \\
+\midrule
+Esecuzione (solo RQ1) & Latenza o frame al secondo misurati su hardware specificato & Solo numero di parametri o di operazioni & -- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Il criterio di esecuzione non determina l'esclusione dalla revisione. Uno studio che soddisfa gli altri criteri ma non riporta misure di latenza su hardware specificato resta incluso, in quanto pertinente a RQ2 o RQ3, ed è escluso soltanto dalla sintesi relativa a RQ1. Il criterio non ha pertanto un codice di esclusione ed è applicato in fase di estrazione, dove il campo \code{device} assume il valore ``not stated''.
+
+Se un record viola più criteri, si registra il codice del primo criterio violato nell'ordine della Tabella~\ref{tab:criteri}. I codici ammessi sono definiti nel file di configurazione dello strumento (\code{settings.json}), che rifiuta qualsiasi altro valore.
+
+\subsection{Regole operative per lo screening su titolo e abstract}
+\label{sec:regole}
+
+In questa fase sono esclusi soltanto i record chiaramente non eleggibili; in caso di incertezza il record è incluso e la decisione è rinviata alla valutazione del testo integrale. In assenza di abstract la decisione si basa sul titolo e, se questo non è sufficiente, il record è incluso. La valutazione del tema verifica tre condizioni: la presenza di un modello di analisi delle immagini (rilevamento, segmentazione, stima della profondità, tracciamento), la sua applicazione a un soggetto o a un sistema in movimento e lo svolgimento di un compito diverso dalla classificazione dell'immagine intera. La Tabella~\ref{tab:regole} definisce il trattamento dei casi dubbi ricorrenti; le stesse regole sono riportate nella guida allo screening (\code{docs/guida\_selezione.md}).
+
+\begin{table}[H]
+\centering\small
+\caption{Regole operative per i casi ricorrenti nello screening su titolo e abstract.}
+\label{tab:regole}
+\begin{tabularx}{\textwidth}{@{}L l@{}}
+\toprule
+Caso & Decisione \\
+\midrule
+Telecamera con rilevamento di oggetti o di ostacoli, anche in presenza di altri sensori & Inclusione \\
+LiDAR associato a una telecamera o impiegato per nuvole di punti, mappe di profondità o mappe 3D & Inclusione \\
+Ambienti interni (il modulo di estrazione prevede il punto di vista ``interni'') & Inclusione \\
+Guida autonoma con rilevamento o segmentazione di marciapiedi, pedoni o ostacoli & Inclusione \\
+Rilevamento di ostacoli come contributo principale, con sensori non specificati & Inclusione \\
+``Classificazione di oggetti'' in senso generico, potenzialmente riferita al rilevamento & Inclusione \\
+Sistema dichiarato come realizzato o sperimentato, con abstract privo di valori numerici & Inclusione \\
+\midrule
+Soli sensori di distanza (ultrasuoni, infrarossi, tempo di volo, LiDAR integrato in un bastone), anche con apprendimento automatico sui dati di distanza & \code{TOPIC} \\
+Immagini aeree, satellitari o acquisite da drone & \code{TOPIC} \\
+Analisi urbana e ispezione di infrastrutture (immagini stradali per la pianificazione, difetti della pavimentazione, mappatura dei percorsi tattili, conteggio di pedoni o di folle, videosorveglianza) & \code{TOPIC} \\
+Visione limitata alla lettura di testo o al riconoscimento di banconote, volti o espressioni & \code{TOPIC} \\
+Classificazione dell'immagine intera dichiarata esplicitamente & \code{TOPIC} \\
+Intelligenza artificiale applicata ad aspetti diversi dalla percezione visiva (GPS, crowdsourcing, controllo di carrozzine, monitoraggio della salute) & \code{TOPIC} \\
+Localizzazione visiva (stima della posa della telecamera) senza percezione di ostacoli & \code{TOPIC} \\
+Guida della mano verso oggetti da afferrare & \code{TOPIC} \\
+\midrule
+Rassegna della letteratura su tema affine & \code{NO\_RESULTS} \\
+Rassegna della letteratura su tema diverso & \code{TOPIC} \\
+Abstract interamente al futuro, risultati soltanto attesi, oppure sola descrizione delle funzionalità previste senza realizzazione né sperimentazione & \code{NO\_RESULTS} \\
+\midrule
+Record diversi da articoli (front matter di atti, editoriali, errata corrige, tesi) & \code{SOURCE\_TYPE} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+L'espressione \emph{visually impaired environments} indica condizioni di scarsa visibilità e non la disabilità visiva; i record che la contengono sono valutati secondo le altre regole.
+
+\textbf{Dichiarazione sull'uso di strumenti di intelligenza artificiale.} Nello screening su titolo e abstract il revisore R1 si è avvalso, per una parte dei record, di un assistente basato su intelligenza artificiale (Claude, Anthropic), che proponeva una decisione e il relativo codice di esclusione sulla base dei criteri e delle regole operative riportati in questa sezione; la decisione è stata quindi registrata da R1 nel proprio foglio di screening. Parte delle regole operative è stata formulata nel corso di tali consultazioni. Il revisore R2 non ha avuto accesso alle proposte dell'assistente, e nessuno dei due revisori ha avuto accesso alle decisioni dell'altro prima del calcolo del coefficiente kappa.
+
+% =====================================================================
+\section{Estrazione dei dati e valutazione della qualità}
+\label{sec:estrazione}
+
+Per ogni studio incluso dopo la valutazione del testo integrale è compilata una riga del foglio di estrazione prodotto dallo strumento, con una colonna per ciascun campo (Tabella~\ref{tab:estrazione}). Le prime cinque colonne sono compilate automaticamente dallo strumento. Le informazioni non riportate nello studio sono indicate con ``not stated''; nessuna cella è lasciata vuota.
+
+\begin{table}[H]
+\centering\small
+\caption{Campi del modulo di estrazione e corrispondenti colonne del foglio.}
+\label{tab:estrazione}
+\begin{tabularx}{\textwidth}{@{}l L l@{}}
+\toprule
+Sezione & Campo & Colonna \\
+\midrule
+Studio & Identificativo del record nello strumento (ad esempio R00042) & \code{id} \\
+ & Autori e anno & \code{authors\_year} \\
+ & Rivista o conferenza & \code{venue} \\
+ & DOI & \code{doi} \\
+ & Tipo: sottoposto a revisione paritaria o preprint & \code{type} \\
+\midrule
+Reti (RQ1) & Compito: rilevamento, segmentazione, profondità, vocabolario aperto & \code{task} \\
+ & Nome della rete & \code{network} \\
+ & Dispositivo su cui è misurata la latenza & \code{device} \\
+ & Latenza o frame al secondo, come riportati nello studio & \code{speed} \\
+ & Condizioni di misura: risoluzione di ingresso, precisione numerica, runtime, operazioni incluse & \code{speed\_conditions} \\
+ & Potenza o autonomia, come dichiarate nello studio & \code{power\_or\_battery} \\
+\midrule
+Dati (RQ2) & Nome e versione del dataset & \code{dataset\_name\_version} \\
+ & Punto di vista (pedone, veicolo, interni) & \code{viewpoint} \\
+ & Categorie di ostacolo & \code{obstacle\_types} \\
+ & Licenza e collegamento & \code{dataset\_licence\_link} \\
+\midrule
+Valutazione (RQ3) & Metriche con denominazione esatta e valore (ad esempio ``mAP@50 = 0,85'') & \code{metrics} \\
+ & Prove con utenti: numero e tipologia, oppure ``none'' & \code{user\_tests} \\
+\midrule
+Qualità (sì/no) & Hardware dichiarato & \code{q\_hardware\_declared} \\
+ & Confronto con una baseline & \code{q\_baseline} \\
+ & Dataset pubblico & \code{q\_public\_dataset} \\
+ & Codice disponibile & \code{q\_code\_available} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Ogni valore numerico riportato nel foglio rimanda alla pagina o alla tabella dello studio da cui è tratto. Le metriche non sono convertite tra loro (ad esempio mAP@[.5:.95] e mAP@50) e le latenze misurate su dispositivi o in condizioni differenti non sono presentate come confronti tra reti.
+
+% =====================================================================
+\section{Registro delle modifiche}
+\label{sec:modifiche}
+
+\subsection*{Versione 3 (11 dicembre 2026)}
+\begin{enumerate}\setlength\itemsep{1pt}
+  \item Stringhe di ricerca definitive, con l'introduzione del blocco M e la revisione del blocco C; su Scopus, ricerca su titolo e abstract e limitazione del tipo di documento e dell'area disciplinare (sezione 3).
+  \item Correzione della sintassi di IEEE Xplore, con il nome del campo anteposto a ciascun termine (sezione 3.2).
+  \item Documentazione dell'esecuzione delle ricerche, dell'evoluzione della strategia, delle verifiche condotte e dei limiti della strategia definitiva (sezioni 3.1 e 3.3).
+  \item Aggiornamento delle modalità di esportazione: RIS anziché CSV per IEEE Xplore e RIS tramite Zotero anziché BibTeX per ACM Digital Library (sezione 3.1).
+  \item Descrizione della conservazione dei file esportati e della verifica dei conteggi (sezione 3.4).
+  \item Dati della fase di identificazione e della deduplicazione (sezione~\ref{sec:risultati}).
+  \item Regole operative per lo screening su titolo e abstract (sezione~\ref{sec:regole}).
+\end{enumerate}
+
+\subsection*{Versione 2 (11 dicembre 2026)}
+\begin{enumerate}\setlength\itemsep{1pt}
+  \item Stringa di ricerca per arXiv nella sintassi dell'API e procedura di scaricamento dei risultati.
+  \item Registrazione delle ricerche nella cartella \code{queries/} e nel file \code{search\_log.csv}.
+  \item Trattamento dei preprint arXiv provvisti del DOI della versione pubblicata.
+  \item Associazione di ciascuna fase della selezione al comando dello strumento; registrazione della decisione finale con nota motivata; codice per i testi integrali non reperiti.
+  \item Codici di esclusione; chiarimento sul criterio di esecuzione, che esclude lo studio solo dalla sintesi relativa a RQ1.
+  \item Identificativo dello studio assegnato dallo strumento (\code{R00042} anziché \code{P01}); colonne del foglio di estrazione.
+\end{enumerate}
+
+\subsection*{Versione 1 (22 novembre 2026)}
+Prima versione del protocollo, allegata allo stato di avanzamento della milestone M1.
+
+\begin{thebibliography}{9}
+\bibitem{page2021} M.~J. Page, J.~E. McKenzie, P.~M. Bossuyt et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. \emph{BMJ}, 372:n71, 2021.
+\bibitem{cohen1960} J.~Cohen. A coefficient of agreement for nominal scales. \emph{Educational and Psychological Measurement}, 20(1):37--46, 1960.
+\bibitem{arxivapi} arXiv. \emph{arXiv API User's Manual}. \url{https://info.arxiv.org/help/api/user-manual.html} (consultato l'11 dicembre 2026).
+\end{thebibliography}
+
+\end{document}

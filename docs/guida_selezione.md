@@ -36,12 +36,54 @@ Se un record viola più criteri, usa il **primo** nell'ordine della tabella.
 
 `NOT_RETRIEVED` **non** si usa in questa fase: serve solo per la lettura del testo completo.
 
-**Rassegne (survey e review).** Non hanno risultati propri: si escludono con `NO_RESULTS`,
-ma segnate a parte titolo e `record_id`, perché servono per trovare altri articoli
-(controllo delle bibliografie). *Questa regola va confermata insieme prima di iniziare.*
+**Rassegne (survey e review).** Non hanno risultati propri: si escludono con `NO_RESULTS`
+se il tema è vicino al nostro, con `TOPIC` se il tema è chiaramente un altro.
+Non serve segnarle a parte: il protocollo non prevede il controllo delle bibliografie.
 
 Se l'abstract non dice se ci sono esperimenti, **non** usare `NO_RESULTS`: includi e
 controlleremo sul testo completo.
+
+## Regole per i casi dubbi
+
+Sono le stesse della sezione 6.1 del protocollo (versione 3). Per ogni record chiediti:
+(1) c'è un modello che analizza immagini (rilevamento, segmentazione, profondità, tracciamento)?
+(2) serve a qualcuno o a qualcosa che si sposta? (3) fa qualcosa di più che classificare
+l'immagine intera?
+
+**Tema: includi**
+- una telecamera con rilevamento di oggetti o di ostacoli, anche se il sistema usa anche altri sensori;
+- il LiDAR usato insieme a una telecamera, oppure per costruire una nuvola di punti, una mappa di
+  profondità o una mappa 3D;
+- gli ambienti interni (il modulo di estrazione prevede il punto di vista "interni");
+- la guida autonoma con rilevamento o segmentazione di marciapiedi, pedoni o ostacoli;
+- il rilevamento di ostacoli al centro dell'articolo anche se i sensori non sono indicati;
+- "classificare oggetti" detto in modo generico, che può voler dire rilevarli.
+
+**Tema: escludi con `TOPIC`**
+- soli sensori di distanza (ultrasuoni, infrarossi, tempo di volo, LiDAR fra i sensori di un
+  bastone), anche con apprendimento automatico sui dati di distanza;
+- immagini aeree, satellitari o riprese da droni;
+- analisi urbana e ispezione delle infrastrutture (immagini stradali per la pianificazione, difetti
+  dei marciapiedi, mappe dei percorsi tattili, conteggio di pedoni o di folle, videosorveglianza):
+  il modello deve aiutare qualcuno che si sposta, non studiare la città;
+- visione usata solo per leggere testo o banconote o per riconoscere volti o espressioni;
+- classificazione dell'immagine intera, quando l'abstract la chiama così;
+- "intelligenza artificiale" che riguarda altro (GPS, raccolta di dati dagli utenti, controllo di
+  una carrozzina, monitoraggio della salute);
+- localizzazione visiva (stima della posizione della telecamera) senza percezione di ostacoli;
+- guida della mano verso un oggetto da afferrare, che non aiuta a spostarsi.
+
+Attenzione a "visually impaired environments": vuol dire ambienti con poca visibilità, non persone
+non vedenti. Decidi con le altre regole.
+
+**Prove (`NO_RESULTS`)**
+- escludi quando l'abstract fa capire che non ci sono esperimenti: è tutto al futuro, i risultati
+  sono solo "previsti", oppure descrive soltanto che cosa il sistema potrebbe fare, senza dire di
+  averlo realizzato o provato;
+- includi quando l'abstract dice che il sistema è stato realizzato o provato ma non dà numeri.
+
+**Tipo di fonte (`SOURCE_TYPE`)**: record che non sono articoli, per esempio le pagine iniziali di
+un volume di atti, gli editoriali, le errata corrige e le tesi.
 
 ## Come andare veloci senza sbagliare
 
