@@ -1,0 +1,118 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\IfFileExists{italian.ldf}{\usepackage[italian]{babel}}{}
+\usepackage{lmodern}\usepackage[margin=2cm]{geometry}\usepackage{booktabs}\usepackage{tabularx}\usepackage{array}
+\usepackage{float}\usepackage{caption}\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\renewcommand{\tablename}{Tabella}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=true}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}\newcommand{\code}[1]{\texttt{#1}}
+\title{Allegato B -- Elenchi provvisori della milestone M2\\[4pt]\large Progetto SAPD -- Gruppo 10}
+\author{Francesca Rotunno \and Annalaura Ascatigno}\date{15 dicembre 2026}
+\begin{document}\maketitle
+Gli elenchi sono ricavati dai titoli e dagli abstract dei 344 record ammessi alla valutazione del testo integrale, con lo script \code{scripts/censimento\_m2.py} del repository, che cerca i nomi di reti, dispositivi, dataset e metriche con espressioni regolari fisse; i file CSV completi, con l'elenco dei record per ogni voce, sono nella cartella \code{docs/m2/}. Un nome presente nell'abstract non indica come la rete o il dataset sia stato impiegato: i valori definitivi verranno dal foglio di estrazione, compilato sul testo integrale. Dei 344 record, 216 nominano almeno una rete, 39 citano un dispositivo edge insieme a una velocità espressa in FPS o millisecondi e 35 dichiarano un dataset nuovo o proprio.
+
+\section*{B.1 Lista provvisoria delle reti -- rilevamento}
+Le reti sono ordinate per numero di record che citano un dispositivo edge (Raspberry Pi, Jetson, Coral, Hailo, Movidius, OAK-D, ESP32, FPGA, smartphone) insieme a una velocità misurata, poi per numero di record che le citano.
+\begin{table}[H]\centering\small
+\begin{tabularx}{\textwidth}{@{}l r r L@{}}\toprule
+Rete & Record & Con dispositivo edge e velocità & Nota \\\midrule
+YOLOv8 & 73 & 10 &  \\
+SSD & 27 & 6 & spesso con backbone MobileNet \\
+YOLO11 & 22 & 5 &  \\
+YOLOv5 & 31 & 3 &  \\
+EfficientDet & 6 & 2 &  \\
+RT-DETR & 4 & 1 &  \\
+YOLO-World & 4 & 0 & unica rete a vocabolario aperto citata più volte \\
+Faster R-CNN & 11 & 0 & riferimento non edge \\
+\bottomrule\end{tabularx}\end{table}
+
+\section*{B.2 Lista provvisoria delle reti -- profondità e segmentazione}
+Molti lavori di segmentazione propongono una rete propria (ad esempio varianti di BiSeNet o reti multimodali RGB-D), che non compare con un nome ricorrente e quindi non è contata qui.
+\begin{table}[H]\centering\small
+\begin{tabularx}{\textwidth}{@{}l r r L@{}}\toprule
+Rete & Record & Con dispositivo edge e velocità & Nota \\\midrule
+MiDaS & 13 & 3 & profondità monoculare \\
+Stereo SGBM & 2 & 1 & profondità stereo, non neurale \\
+DeepLab & 1 & 1 & segmentazione \\
+PointNet & 2 & 1 & nuvole di punti LiDAR (anche PointPillars) \\
+SAM (Segment Anything) & 4 & 2 & 3 record su 4 la usano per annotare i dati \\
+U-Net & 7 & 0 & segmentazione \\
+SegFormer & 2 & 0 & segmentazione \\
+BiSeNet & 1 & 0 & segmentazione \\
+\bottomrule\end{tabularx}\end{table}
+
+\section*{B.3 Dispositivi citati}
+\begin{table}[H]\centering\small
+\begin{tabular}{@{}l r@{}}\toprule Dispositivo & Record \\\midrule
+Raspberry Pi & 46 \\
+Smartphone (Android / iPhone) & 35 \\
+NVIDIA Jetson & 13 \\
+ESP32 & 12 \\
+Arduino & 4 \\
+FPGA & 4 \\
+Intel RealSense & 3 \\
+GPU da desktop o portatile & 3 \\
+Hailo & 2 \\
+Google Coral / Edge TPU & 2 \\
+OAK-D & 1 \\
+\bottomrule\end{tabular}\end{table}
+
+\section*{B.4 Censimento provvisorio dei dataset}
+Le licenze sono state verificate il 15 dicembre 2026 sulle pagine ufficiali dei dataset più citati (le fonti sono nel file \code{docs/m2/dataset.csv}); per gli altri la licenza sarà verificata durante l'estrazione. Roboflow e Kaggle sono piattaforme che raccolgono dataset diversi, ciascuno con la propria licenza.
+\begin{table}[H]\centering\small
+\begin{tabularx}{\textwidth}{@{}l r L@{}}\toprule Dataset & Record & Licenza \\\midrule
+COCO & 31 & annotazioni CC BY 4.0; immagini soggette ai termini d'uso di Flickr \\
+Cityscapes & 12 & licenza propria: solo uso non commerciale, registrazione obbligatoria \\
+PASCAL VOC & 5 & immagini soggette ai termini d'uso di Flickr \\
+Roboflow (raccolte pubbliche) & 5 & da verificare \\
+WOTR (Walking On The Road) & 5 & da verificare \\
+KITTI & 4 & CC BY-NC-SA 3.0 \\
+GTA5 / SYNTHIA (sintetici) & 3 & da verificare \\
+IODR (oggetti al chiuso) & 3 & da verificare \\
+TrueSight & 3 & da verificare \\
+CamVid & 2 & da verificare \\
+Kaggle (raccolte pubbliche) & 2 & da verificare \\
+NYU Depth v2 & 2 & da verificare \\
+Open Images & 2 & annotazioni CC BY 4.0; immagini indicate come CC BY 2.0 \\
+SUN RGB-D & 2 & da verificare \\
+TBRSD / TI-Cityscapes (termici) & 2 & da verificare \\
+VIDVIP & 2 & da verificare \\
+BDD100K & 1 & da verificare \\
+DIODE & 1 & da verificare \\
+FLIR (termico) & 1 & da verificare \\
+IndoNav & 1 & da verificare \\
+MSSP & 1 & da verificare \\
+Mapillary & 1 & da verificare \\
+MicroVision & 1 & da verificare \\
+NavAble & 1 & da verificare \\
+PEDESTRIAN (egocentrico) & 1 & da verificare \\
+PMMA & 1 & da verificare \\
+ROD (Real-time Obstacle Detection) & 1 & da verificare \\
+SETW (Easy-to-Walk) & 1 & da verificare \\
+SafeWalkBD & 1 & da verificare \\
+SideGuide & 1 & da verificare \\
+SurDis & 1 & da verificare \\
+TPO-Dataset & 1 & da verificare \\
+\bottomrule\end{tabularx}\end{table}
+
+\section*{B.5 Catalogo provvisorio delle metriche}
+\begin{table}[H]\centering\small
+\begin{tabularx}{\textwidth}{@{}L l r@{}}\toprule Metrica & Domanda & Record \\\midrule
+Accuratezza & RQ3 & 198 \\
+Latenza / tempo di inferenza & RQ1 & 94 \\
+Precisione & RQ3 & 93 \\
+mAP & RQ1/RQ3 & 76 \\
+FPS / frame rate & RQ1 & 64 \\
+Richiamo (recall) & RQ3 & 47 \\
+Prove con utenti & RQ3 & 28 \\
+F1 & RQ3 & 25 \\
+Potenza / energia / batteria & RQ1 & 22 \\
+IoU & RQ1/RQ3 & 18 \\
+mIoU & RQ1/RQ3 & 11 \\
+AP (average precision) & RQ1/RQ3 & 9 \\
+Errore di profondità o distanza (MAE, RMSE, AbsRel) & RQ3 & 8 \\
+Tempo alla collisione / di allerta & RQ3 & 3 \\
+Questionari di usabilità (SUS, NASA-TLX) & RQ3 & 2 \\
+Calibrazione della confidenza & RQ3 & 1 \\
+Panoptic Quality & RQ3 & 1 \\
+\bottomrule\end{tabularx}\end{table}
+\end{document}

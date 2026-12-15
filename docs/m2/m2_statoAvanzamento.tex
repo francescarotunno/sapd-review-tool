@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\IfFileExists{italian.ldf}{\usepackage[italian]{babel}}{}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\tablename}{Tabella}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=true}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\title{Stato di avanzamento -- Milestone M2\\[4pt]\large Progetto SAPD -- Gruppo 10}
+\author{Francesca Rotunno \and Annalaura Ascatigno}
+\date{15 dicembre 2026}
+
+\begin{document}
+\maketitle
+
+Repository: \url{https://github.com/francescarotunno/sapd-review-tool}, tag \code{m2}. Allegati: A -- protocollo della revisione, versione 4; B -- elenchi provvisori di reti, dispositivi, dataset e metriche.
+
+\section{Attività svolte rispetto al piano}
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}L l L@{}}
+\toprule
+Obiettivo della M2 & Stato & Riferimento \\
+\midrule
+Ricerca eseguita sulle quattro fonti e registrata & completato, 11/12 & \code{queries/}, protocollo v4 §3 \\
+Screening su titolo e abstract in doppio, con kappa & completato, 15/12 & \code{review/decisions.json}, protocollo v4 §6 \\
+Strumento completo (RF1--RF6) & completato & \code{sapd\_review/}, 70 test superati \\
+Lista provvisoria delle reti (rilevamento; profondità e segmentazione) & completata & Allegato B, §B.1--B.2 \\
+Censimento provvisorio dei dataset con licenze & completato, licenze in parte & Allegato B, §B.4 \\
+Catalogo provvisorio delle metriche & completato & Allegato B, §B.5 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Risultati e misure}
+
+\textbf{Identificazione.} La ricerca definitiva ha restituito 1.489 record (Scopus 912, IEEE Xplore 441, ACM Digital Library 63, arXiv 73). La deduplicazione ha rimosso 466 duplicati (447 per DOI, 19 per titolo), lasciando 1.023 record da sottoporre a screening.
+
+\textbf{Screening su titolo e abstract.} L'accordo osservato tra le decisioni indipendenti è 0,680, con un coefficiente kappa di Cohen pari a 0,394, inferiore al valore di riferimento di 0,6. Dei 415 disaccordi registrati, 250 riguardano record inclusi da R1 ed esclusi da R2 per assenza di risultati (\code{NO\_RESULTS}), a causa di una diversa interpretazione del criterio di evidenza. I disaccordi sono stati risolti con le regole descritte al punto 4. Al termine sono stati esclusi 679 record (\code{TOPIC} 317, \code{NO\_RESULTS} 362) e ammessi alla valutazione del testo integrale 344.
+
+\textbf{Elenchi provvisori.} Dei 344 abstract, 216 nominano almeno una rete e 39 riportano una velocità misurata su un dispositivo edge. Le reti di rilevamento più citate sono YOLOv8 (73 record, 10 con dispositivo edge e velocità), YOLOv5 (31), SSD (27, 6 con dispositivo edge e velocità) e YOLO11 (22, 5). Per la profondità la rete più citata è MiDaS (13 record); le reti di segmentazione sono citate raramente con un nome ricorrente. I dispositivi più frequenti sono Raspberry Pi (46 record), smartphone (35) e NVIDIA Jetson (13). Tra i dataset prevalgono COCO (31) e Cityscapes (12); 35 abstract dichiarano un dataset nuovo o proprio. Le metriche più citate sono accuratezza (198), latenza o tempo di inferenza (94), precisione (93), mAP (76) e FPS (64); le prove con utenti compaiono in 28 abstract e la calibrazione della confidenza in uno solo.
+
+\textbf{Strumento.} Lo strumento implementa tutti i requisiti funzionali (RF1--RF6) con nove comandi; i 70 test unitari e di integrazione sono superati. I conteggi del punto precedente sono rigenerabili con il comando \code{counts} e lo script \code{scripts/censimento\_m2.py}.
+
+\section{Problemi e rischi}
+
+\begin{itemize}\setlength\itemsep{2pt}
+  \item \textbf{Concordanza bassa.} Il kappa di 0,394 deriva soprattutto dalla diversa interpretazione del criterio di evidenza. L'interpretazione è stata uniformata per le fasi successive (protocollo v4, §7.1).
+  \item \textbf{Regola di risoluzione restrittiva.} Includere solo i record accettati da entrambe le revisori ha escluso senza discussione 327 record inclusi da una sola di esse; alcuni studi pertinenti potrebbero essere stati esclusi.
+  \item \textbf{Volume del testo integrale.} La lettura e l'estrazione di 344 articoli entro la consegna del 31 dicembre è il rischio principale per i tempi.
+  \item \textbf{Reperibilità dei testi.} Alcuni articoli potrebbero non essere accessibili con gli abbonamenti dell'ateneo; saranno registrati come \code{NOT\_RETRIEVED}.
+  \item \textbf{Scrittura dei file su Windows.} Durante la risoluzione dei disaccordi la sincronizzazione di OneDrive ha bloccato la scrittura di \code{decisions.json}; il problema è stato aggirato sospendendo la sincronizzazione ed è prevista una correzione nello strumento.
+\end{itemize}
+
+\section{Scostamenti dal piano}
+
+\begin{itemize}\setlength\itemsep{2pt}
+  \item Lo stato di avanzamento della M1 è stato consegnato in ritardo, l'11 dicembre.
+  \item Dopo la M1 lo strumento è stato riscritto per coprire anche selezione, kappa, conteggi ed esportazioni; la prima versione resta nel repository con il tag \code{m1}.
+  \item Le stringhe di ricerca sono state ristrette in cinque passaggi documentati (Scopus da 6.683 a 912 record) ed è stata corretta la sintassi di IEEE Xplore (protocollo v4, §3.3).
+  \item Le esportazioni di IEEE Xplore e ACM sono state eseguite in formato RIS, perché l'esportazione CSV di IEEE richiede un account e quella massiva di ACM l'accesso Premium.
+  \item I disaccordi su titolo e abstract sono stati risolti con regole fisse anziché con la discussione caso per caso prevista dal protocollo v3 (protocollo v4, §6).
+\end{itemize}
+
+\section{Piano fino alla consegna finale}
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}l L@{}}
+\toprule
+Periodo & Attività \\
+\midrule
+16--22 dicembre & Valutazione del testo integrale dei 344 record ed estrazione dei dati; la ripartizione del lavoro tra le revisori, con verifica incrociata di un campione, sarà concordata con i referenti \\
+22--24 dicembre & Tabelle di sintesi per RQ1--RQ3, matrice decisionale delle reti, censimento definitivo dei dataset con licenze, catalogo delle metriche, diagramma e checklist PRISMA \\
+25--28 dicembre & Relazione della revisione, relazione SAPD, aggiornamento del README, tag \code{final} \\
+Entro il 31 dicembre & Consegna finale \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}

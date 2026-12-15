@@ -1,0 +1,345 @@
+﻿record_id;anno;titolo;reti;dispositivi;dataset;metriche;velocita_con_numero;nuovo_dataset
+R00002;2026;Modular Smart Glasses for Real-Time Obstacle Detection in Blind Navigation;;;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00004;2025;A Comparative Analysis of Object Detection Models for Assistive Navigation in Dynamic Environments;Faster R-CNN, DETR, CenterNet, YOLO11;;;mAP, Precisione, Accuratezza, Latenza / tempo di inferenza;si;no
+R00006;2026;Computer Vision Based Navigation System For Visually Impaired People In Metro Station;SegFormer, YOLO11;Intel RealSense;;mAP, mIoU, Precisione, Richiamo (recall), Accuratezza;no;si
+R00007;2026;Edge-AI and Multimodal Sensor Fusion-Based Smart Stick for Visually Impaired Individuals with Real-Time Obstacle Detection;;ESP32;;Precisione, Richiamo (recall), Accuratezza, Latenza / tempo di inferenza, Potenza / energia / batteria;si;no
+R00008;2026;Stepsense AI: A Self-Powered Haptic Navigation System for Enhanced Spatial Awareness;;Arduino;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00009;2026;Aura: Smart Vision for Visually Impaired;MiDaS, YOLO (versione non indicata);;;F1, Accuratezza;no;no
+R00010;2026;Off-line visual AI agent on NVIDIA Jetson Orin Nano;GPT-4 / GPT-4o, BLIP, YOLOv8;NVIDIA Jetson;;;no;no
+R00013;2026;VirtualCane: Navigation Using Object Detection and Facial Identification for Visually Challenged;YOLOv5;;;;no;no
+R00014;2026;Enhanced Navigational & Operational Vision-Assistive Hardware with Raspberry Pi;;Raspberry Pi, ESP32;;;no;no
+R00018;2026;Vision-Based Embedded System for Visually Impaired Users;YOLO (versione non indicata);;;IoU;no;no
+R00019;2026;Seeing Through Touch: A Stereo-Vision Vibrotactile Aid for Visually Impaired People;;;;Latenza / tempo di inferenza, Prove con utenti;no;no
+R00020;2025;Intelligent Assistive Stick for the Visually Impaired and Elderly;;Arduino;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00023;2026;Progressive Optimization and Integration Methods for Semantic Segmentation of Small Targets in Urban Scenes;U-Net, ResNet / ResNeXt;;Cityscapes;IoU;no;no
+R00026;2026;NavAssist: On-Device Voice-Guided Object Navigation for Visually Impaired Users;;Smartphone (Android / iPhone);;Latenza / tempo di inferenza;no;no
+R00028;2025;Computer Vision-Based Obstacle Detection Mobile System for Visually Impaired Individuals;YOLO (versione non indicata);Smartphone (Android / iPhone);Kaggle (raccolte pubbliche);mAP, Precisione;no;no
+R00030;2025;An Assistive Device For The Visually Impaired;EfficientDet;Raspberry Pi, ESP32;;Precisione;no;no
+R00033;2025;Adaptation of Object Detection Models Using Transfer Learning for Navigation in Urban Environments;YOLO12;;VIDVIP;mAP;no;no
+R00035;2026;Implementation of a Powered Visual Perception System for Real-Time Obstacle Classification and Spatial Navigation for People with Visual Impairments;;Raspberry Pi;;;no;no
+R00036;2025;YOLOv7-Based Intelligent System for Real-Time Object Detection and Assistive Navigation in Smart Accessibility Solutions using NLP Feedback (YOLO-AI);SSD, YOLOv5, YOLOv7;;;mAP, Precisione, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00039;2025;Guide Robot Based on Image Processing and Path Planning;;;;;no;no
+R00042;2025;Foresight-Empowering Vision and Security with CV using YOLOV8N Algorithm;YOLOv8;;;Accuratezza;no;no
+R00043;2025;Intelligent wearable vision systems for the visually impaired in Saudi Arabia;;;IODR (oggetti al chiuso);Richiamo (recall), F1, Accuratezza;no;no
+R00045;2025;SightNavigator: AI-Powered Smart Glasses to Enable Independent Shopping for Visually Impaired Individuals;YOLOv8;OAK-D;;Accuratezza;no;no
+R00046;2025;A Multi-Modal Portable Guide System Based on The Raspberry Pi Platform;;Raspberry Pi;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00052;2026;Wearable Assistive Device for Real-Time Text, Object, and Facial Recognition for the Visually Impaired;Gemini;Raspberry Pi, Hailo;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00055;2025;Enhancing Mobility for the Blind: An AI-Powered Bus Route Recognition System;YOLOv8;;;Accuratezza;no;no
+R00056;2026;VHCx Loss: Improving Bounding-Box Regression for Thin-Vertical Objects in YOLOv8s-based Autonomous Delivery Robots;YOLOv8;;;mAP, IoU, Accuratezza, FPS / frame rate;no;no
+R00057;2026;EMA-WIoU-YOLO11: Efficient Multi-Scale Attention and Geometry-Aware Regression for Public-Space Obstacle Detection;YOLO11;;;mAP, IoU, Precisione, Richiamo (recall), F1;no;no
+R00059;2026;Assistive Street Crossing: Integrating Object Detection and Multi-Frame Tracking for Visually Impaired Pedestrians;YOLOv8;;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00060;2025;Smart Wearable for Real-Time Object Detection and Assistive Navigation;YOLOv8;;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00062;2025;PERCEVO: AI-powered Smart Cane with Dynamic Object Recognition to Support People with Disabilities;;;;Accuratezza;no;no
+R00063;2026;Object Recognition for Visually Impaired Pedestrian Navigation Using Lightweight Yolov8n Model;YOLOv8;;;Accuratezza;no;no
+R00064;2025;An Enhanced Real-Time Framework for Visually Impaired: Obstacle Detection and Scene Perception Under Various Circumstances;YOLO (versione non indicata);;;Precisione, Richiamo (recall), F1, Accuratezza;no;no
+R00065;2026;Development of an Intelligent Cane System for Obstacle Detection;;Smartphone (Android / iPhone);;Precisione, Accuratezza, Latenza / tempo di inferenza;no;no
+R00067;2026;Foresight: An Open Visual Dataset for Low-Vision Pedestrian Hazard Detection;YOLO-World;;;Precisione;no;no
+R00068;2026;Real-Time Semantic Modeling of Pedestrian Zones Using a Modified U-Net for Autonomous Navigation;U-Net;;;Accuratezza;no;no
+R00071;2026;Smart Vision: AI-Powered Signboard Reader for the Visually Impaired;YOLOv8;;Roboflow (raccolte pubbliche);;no;si
+R00075;2026;A Deep Learning-Driven Assistive Vision Framework for the Visually Impaired using YOLOv5 and Pyttsx3;EfficientNet, YOLOv5;;;FPS / frame rate;si;no
+R00083;2026;Collective intelligence in adaptive IoT-based assistive technologies for visually impaired users in indoor environments;;;;Latenza / tempo di inferenza;no;no
+R00084;2026;VISION-I: Real-Time Object Detection and Distance Estimation With Adaptive Multimodal Feedback for Visually Impaired Navigation;SSD, Faster R-CNN, MobileNet, YOLO (versione non indicata);;;mAP, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00086;2025;Multimodal Intelligent Assistance with Vision, Language and Speech for Enhanced Assistive Technology for the Visually Impaired and Elderly;BLIP, YOLOv8;;;Accuratezza;no;no
+R00092;2026;VisionAssist System (VAS): A Smart Cane for the Visually Impaired;;Raspberry Pi;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00103;2025;YOLOv8-Based XR Smart Glasses Mobility Assistive System for Aiding Outdoor Walking of Visually Impaired Individuals in South Korea;YOLOv8;Smartphone (Android / iPhone);;Latenza / tempo di inferenza;si;no
+R00104;2025;NavigateSense: A multi-modal smart blind cane system with deep learning for enhanced environmental perception and mobility assistance;;;;Accuratezza, Latenza / tempo di inferenza, Potenza / energia / batteria, Prove con utenti;no;no
+R00106;2026;Design and Development of an Integrated Wearable Navigation Device for Outdoor Mobility;;;;Potenza / energia / batteria;no;no
+R00114;2025;A Comparative Study on Machine Learning Models for Currency and Object Detection;EfficientDet, YOLO (versione non indicata);Raspberry Pi;COCO;Precisione, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00115;2026;AI-Assisted Vision Alarming System for Blind and Vision- Impaired People;;Raspberry Pi;;Potenza / energia / batteria;no;no
+R00118;2026;VisionGuide: Empowering Independence for the Visually Impaired;;;;;no;no
+R00119;2025;Electronic Aid System for Detection f Obstacles at Head and Trunk Height Visually Impaired Individuals: Design and Implementation;;;;;no;no
+R00120;2026;Assisting blind people with AI and audio using smart glasses: system design with YOLOv8 variants comparisons;YOLOv8;;;Precisione, Richiamo (recall), Accuratezza;no;no
+R00122;2026;A Hybrid Computer Vision and Generative AI Framework for Real-Time Scene Understanding and Assistive Navigation;MiDaS, BLIP, YOLOv8;;;Precisione, Richiamo (recall), Accuratezza, Latenza / tempo di inferenza, Questionari di usabilità (SUS, NASA-TLX);no;no
+R00123;2025;Enhancing Smart Outdoor Object Navigation for the Visually Impaired via YOLOv10 With Neighbor Coordinates and C2FCIB Attention Mechanism;YOLOv8, YOLOv9, YOLOv10;;WOTR (Walking On The Road);Precisione, Richiamo (recall), F1, Accuratezza;no;no
+R00125;2026;Smart Object Detection Glove for Visually Impaired Users Using Ultrasonic Sensing and Embedded Machine Learning;;ESP32, Arduino;;;no;no
+R00129;2026;NavSense: AI-Powered Smart Glasses for Real-Time Object and Obstacle Detection for Visually Impaired and Low Vision People;MiDaS, YOLOv8;;;mAP, Latenza / tempo di inferenza;si;no
+R00132;2026;Empowering Accessibility: Application for Individuals with Visual Impairment;;Smartphone (Android / iPhone);;mAP, Precisione, Latenza / tempo di inferenza;no;no
+R00133;2026;VAVI: Virtual Assistant for Visually Impaired;YOLOv8;;;mAP, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00143;2025;Comparative Analysis of Machine Learning Models for Image Recognition in Dynamic Environments: Application in a Cyber-Physical Guide Dog Model;MobileNet, EfficientNet, YOLOv8;;;mAP, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00146;2026;Guiding Light Beyond sight: AI Powered Object Detection for Blind Navigation;YOLOv5;;;;no;no
+R00147;2026;An Intelligent Sequential Navigation Framework for Obstacle Progression Analysis and Risk-Aware Assistive Guidance for Visually Impaired Individuals;YOLOv5;;;;no;no
+R00148;2026;VisionAid: A Multimodal Assistive Application Supporting Safe Road Navigation for Visually Impaired People in Bangladesh;;Smartphone (Android / iPhone);;Latenza / tempo di inferenza;no;no
+R00152;2025;Research and Implementation of Travel Aids for Blind and Visually Impaired People;;NVIDIA Jetson;;Prove con utenti;no;no
+R00153;2026;Accuracy versus Calibration Trade-offs in Class Imbalance Handling for YOLO-Based Object Detection;YOLO26;;;mAP, Accuratezza, Calibrazione della confidenza;no;no
+R00154;2025;Wearable Assistive Device for Enhanced Navigation in Visually Impaired Individuals Using YOLO-Based Object Detection;YOLO (versione non indicata);;;mAP, IoU, Precisione, Richiamo (recall), Potenza / energia / batteria, Prove con utenti;no;no
+R00155;2025;Integrating Deep Learning-Based Object Detection into Assistive Systems for Dynamic Accessibility Challenges;SSD, YOLO (versione non indicata);;;Accuratezza;no;no
+R00156;2025;YOLO-Extreme: Obstacle Detection for Visually Impaired Navigation Under Foggy Weather;YOLO12;;Cityscapes;Accuratezza;no;no
+R00157;2026;Image Capturing for Visually Impaired People using Machine Learning;;;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00158;2026;NPU-based Real-Time Obstacle Detection of Guide Dog Robots for the Visually Impaired;YOLO (versione non indicata);;;Accuratezza, FPS / frame rate, Latenza / tempo di inferenza, Potenza / energia / batteria;no;no
+R00160;2025;Assistive and Navigation Model for Visually Impaired and Elderly People;YOLOv8;;;;no;no
+R00163;2025;Deep embedded lightweight CNN network for indoor objects detection on FPGA;EfficientNet;FPGA;IODR (oggetti al chiuso);mAP, FPS / frame rate;si;si
+R00165;2025;Image Processing Smart Glasses for Visually Impaired;;;;Accuratezza;no;no
+R00168;2026;AIDEN: Design and Pilot Study of an AI Assistant for the Visually Impaired;;;;Latenza / tempo di inferenza, Prove con utenti;no;no
+R00171;2025;VisionAid: Enhancing Accessibility for the Visually Impaired with YOLO and gTTS;YOLO (versione non indicata);;;;no;no
+R00172;2026;Multi-sensor fusion for user matching and continuous tracking leveraging camera handover in surveillance systems;;Smartphone (Android / iPhone);;Latenza / tempo di inferenza;no;no
+R00175;2025;Design and Implementation of AI-Enhanced Smart Device for Assisting the Visually Challenged;YOLOv10;Raspberry Pi;;Latenza / tempo di inferenza;no;no
+R00176;2025;"RESEARCH ON MACHINE LEARNING METHODS FOR DETECTING OBJECTS IN DIFFICULT SHOOTING CONDITIONS; [ДОСЛІДЖЕННЯ МЕТОДІВ МАШИННОГО НАВЧАННЯ ДЛЯ ДЕТЕКТУВАННЯ ОБ’ЄКТІВ У СКЛАДНИХ УМОВАХ ЗЙОМКИ]";SSD, Faster R-CNN, Mask R-CNN, RetinaNet, DETR, YOLOv8, YOLOv10, YOLO11;;;mAP, IoU, Precisione, Richiamo (recall), F1, Accuratezza, FPS / frame rate;no;no
+R00182;2025;AI-Powered Navigation Assistance for the Visually Impaired;;;;;no;no
+R00183;2026;CASPER-NAR: Context-Aware Object Detection with Smart Voice Narration;SSD, Faster R-CNN, MobileNet, YOLO12;;Roboflow (raccolte pubbliche);Precisione, Richiamo (recall), F1, Accuratezza, Latenza / tempo di inferenza;no;si
+R00184;2026;AI-Powered Assistive System for Visually Impaired People;BLIP, YOLO (versione non indicata);;;;no;no
+R00185;2026;Beyond Obstacle Alerts: Multi-Modal Visual Question Answering for Assistive Navigation;MiDaS, ResNet / ResNeXt, YOLOv8;NVIDIA Jetson;;Latenza / tempo di inferenza, Tempo alla collisione / di allerta;si;no
+R00191;2025;Enhanced Spatial Awareness Enhanced Through Smart AI Glasses;YOLO11;Smartphone (Android / iPhone);COCO;Accuratezza;no;no
+R00192;2026;Priority-Based Obstacle Detection for Smart Outdoor Navigation of the Visually Impaired;MiDaS, YOLOv8;;;mAP, Precisione, Richiamo (recall);no;no
+R00193;2026;From synthetic navigation data to real-world mobility cues: Reinforcement learning for sensory substitution in visual impairment;SSD;NVIDIA Jetson;;FPS / frame rate, Latenza / tempo di inferenza, Prove con utenti;si;no
+R00194;2026;A Real-Time Assistive Vision System using YOLOv5;YOLOv5;;;Latenza / tempo di inferenza;no;no
+R00196;2025;Voice Enabled Reading Assistance for Visually Impaired;YOLOv5;Raspberry Pi;;;no;no
+R00198;2025;Smart Glasses with Voice Assistance and GPS for Independent Mobility of the Blind People;;;;;no;no
+R00199;2026;Improving Loss Function of Deep Learning for 3D Object Detection on Indoor Scene Point Cloud;;;SUN RGB-D;IoU;no;no
+R00202;2025;SIGHSAGE: Smart Scene Narrator for Visually Impaired Using YOLOv11;YOLO11;;;Accuratezza;no;si
+R00204;2025;A Real-Time Indoor Object Detection and Distance Estimation System for Visually Impaired Individuals;YOLOv8;ESP32;;Precisione, Accuratezza;no;no
+R00210;2026;YOLOv5-Based Object Detection System for Visually Impaired Individuals Using Raspberry Pi;SSD, Faster R-CNN, YOLOv5, YOLOv7;Raspberry Pi;COCO, PASCAL VOC;Precisione, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;no;si
+R00212;2026;ClearWay AI: A Non-Blocking Multi-Threaded Architecture for Real-Time Assistive Navigation via Edge-Optimised Object Detection and OCR;YOLOv8;;Open Images;mAP, IoU, Accuratezza, Latenza / tempo di inferenza;si;no
+R00213;2026;Smartphone-Based Obstacle Distance Estimation for Assistive Navigation Using YOLO and Monocular Depth Fusion: Architecture and Preliminary Baseline Evaluation;MiDaS, YOLOv8;Smartphone (Android / iPhone);;Accuratezza, Errore di profondità o distanza (MAE, RMSE, AbsRel);no;no
+R00214;2025;Real-Time Obstacle Detection and Audio Navigation for the Visually Impaired Using YOLO;MiDaS, YOLOv8;;;mAP, Precisione, F1;no;si
+R00215;2026;Hybrid Navigation Framework with Computer Vision and GPS for Visually Impaired Users;YOLOv8;;;Accuratezza;no;no
+R00218;2026;VisionAid: A Real-Time System for Object Detection, Text Reading, and Voice Alerts for Visually Impaired Individuals;YOLOv8;;COCO;Accuratezza, Latenza / tempo di inferenza;no;no
+R00220;2026;Portable Amblyopia Assistance System Based on GRC-YOLO and Depth Camera;YOLO11;NVIDIA Jetson, Intel RealSense;;Accuratezza, FPS / frame rate;si;si
+R00222;2025;TinyML-Based Object Detection on Smart Blind Stick for Visually Impaired Person;;;;F1;si;no
+R00225;2025;Enhanced obstacle detection using bilateral vision-aided transformer neural network for visually impaired persons;;;COCO;Precisione, Richiamo (recall), F1, Errore di profondità o distanza (MAE, RMSE, AbsRel);no;no
+R00227;2025;SmartSight: Object and Obstacle Detection for the Visually Impaired;;;;Accuratezza;no;no
+R00229;2025;Intelligent Guidance for the Visually Impaired: A Wearable Smart Helmet System;YOLO (versione non indicata);;;mAP, Accuratezza, FPS / frame rate;si;no
+R00230;2026;Assistive System for Visually Impaired People using Artificial Intelligence;SSD, YOLO (versione non indicata);;;Precisione, Richiamo (recall), F1, Accuratezza;no;no
+R00231;2025;WalkGuardian: A Deep Learning Framework for Path Boundary and Obstacle Detection on Non-Standard Roads;YOLOv8;;;AP (average precision), Precisione, Accuratezza, FPS / frame rate;si;no
+R00235;2026;Optimized YOLOv8 with Spatial Path Guidance for Reliable Outdoor Navigation Assistance for Visually Impaired Individuals;YOLOv8;;;Accuratezza;no;no
+R00236;2026;Real-Time Object Detection and Spoken Spatial Guidance for Inclusive Mobility Using AI;YOLOv8;;;;no;no
+R00241;2025;Smart Hat 2.0: An Energy-Aware Wearable Navigation System for Visually Impaired;;Raspberry Pi;;Latenza / tempo di inferenza;no;no
+R00243;2025;Enhanced Footpath Segmentation Using Attention-Integrated UNET For Assistive Urban Navigation;U-Net;;;IoU, Latenza / tempo di inferenza;si;no
+R00244;2025;NeuraVision: An Assistive Technology System for Visually Impaired Individuals;YOLOv8;;;Precisione, Accuratezza, FPS / frame rate;si;no
+R00245;2026;AI Powered Smart Mobility: Enabling Vision Free Navigation for the Visually Impaired;;Raspberry Pi;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00247;2026;CSN: A compact semantic segmentation network for visual scene perception in assistive navigation;;;TrueSight;mIoU, Accuratezza, FPS / frame rate;si;no
+R00249;2025;A Computer Vision and Depth Sensor-Powered Smart Cane for Real-Time Obstacle Detection and Navigation Assistance for the Visually Impaired;RT-DETR;Intel RealSense;;mAP, AP (average precision), IoU, Latenza / tempo di inferenza, Potenza / energia / batteria;si;no
+R00250;2026;A Multimodal AI-Based Smart Glasses Framework for Predictive Navigation and Environmental Awareness;SSD, MobileNet, YOLOv8;Raspberry Pi;;mAP, Accuratezza, Latenza / tempo di inferenza;si;no
+R00256;2025;Livevision Aid: A Real-Time Visual Scene Interpretation and Audio Feedback System for the Visually Impaire;SSD;;;Precisione, Accuratezza, FPS / frame rate;si;no
+R00257;2025;Smart Low-Light Outdoor Object Detection System based on YOLOv10 for Visual Aid;YOLOv10;;;mAP, Precisione, Richiamo (recall), F1, Accuratezza;no;no
+R00260;2025;BlindAssist: Object Detection for the Visually Impaired using CBAM and Ghost Convolutions;YOLOv9;;;mAP, Accuratezza;si;no
+R00264;2026;VisionMate: A Smart Assistive Walking Stick Using AI and IoT for Real-Time Navigation;YOLO (versione non indicata);Raspberry Pi;;Precisione, Accuratezza;no;no
+R00265;2025;Obstacle Detection Using Machine Learning for Visually Impaired Adaptive White Cane;;Raspberry Pi;;Accuratezza, Potenza / energia / batteria;no;no
+R00267;2025;Towards walkable footpath detection for the visually impaired on Bangladeshi roads with smartphones using deep edge intelligence;U-Net;Smartphone (Android / iPhone);;Accuratezza;no;no
+R00273;2026;Adaptive object detection in dynamic road environments using YOLOv11 with continuous learning for Real-Time obstacle detection;YOLOv10, YOLO11;;;mAP, Precisione, Richiamo (recall), FPS / frame rate;si;no
+R00277;2025;Real-time Obstacle Perception and Distance Estimation Based on Binocular Vision;YOLO11;NVIDIA Jetson;WOTR (Walking On The Road);mAP, Precisione, Accuratezza, Latenza / tempo di inferenza;si;no
+R00278;2025;An Affordable Intelligent Navigation Backpack for the Visually Impaired: Deep Learning-Based Obstacle Detection and Real-Time Navigation with RGB-D Integration;YOLO (versione non indicata);;;Accuratezza;no;no
+R00279;2025;Obstacle Detection Algorithm Based on Improved YOLOv5n;YOLOv5;;;Richiamo (recall), Accuratezza, FPS / frame rate;si;no
+R00280;2025;An AI-IoT Based Smart Wheelchair with Gesture-Controlled Mobility, Deep Learning-Based Obstacle Detection, Multi-Sensor Health Monitoring, and Emergency Alert System;YOLOv8;;;Precisione, Richiamo (recall), F1, Accuratezza;no;no
+R00282;2025;Augmenting Crosswalk Segmentation With Diffusion-Generated Data for Adverse Weather and Lighting Conditions;U-Net;;;;no;si
+R00285;2026;Real-Time Assistive Navigation for Visually Impaired Users Using Edge-AI Object Detection and Ultrasonic Distance Sensing;SSD, MobileNet;Raspberry Pi, Google Coral / Edge TPU;;Precisione, Richiamo (recall), F1, Accuratezza, FPS / frame rate, Errore di profondità o distanza (MAE, RMSE, AbsRel);si;no
+R00287;2026;IoT Based Navigation and Safety System for Visually Impaired Person;SSD, MobileNet;Raspberry Pi;COCO;Accuratezza, Latenza / tempo di inferenza, Potenza / energia / batteria;si;no
+R00288;2026;Improving outdoor navigation for people with blindness using an AI-driven smartphone application and personalized audio guidance;;Smartphone (Android / iPhone);;Prove con utenti;no;no
+R00291;2026;Small Object Detection in Non-Stationary Scenes for Visually Impaired Crossing Assistance;YOLOv8;;;mAP, Precisione, Richiamo (recall), FPS / frame rate;si;no
+R00292;2025;YOLOv5-Driven Depth-Aware Obstacle Detection Framework for Visually Impaired Mobility Support;YOLOv5;;;mAP, Accuratezza, Latenza / tempo di inferenza;no;no
+R00293;2025;Smart Vision System for the Visually Impaired: Enhanced YOLOv5 for Obstacle Detection and Early Warning;YOLOv5;NVIDIA Jetson;;mAP, Precisione, F1, FPS / frame rate;si;no
+R00294;2026;Assisted Navigation for Visually Impaired People Using 3D Audio and Stereoscopic Cameras;YOLO (versione non indicata);;;Precisione, Richiamo (recall), Prove con utenti;no;no
+R00298;2025;Face Recognition and Navigation Aid for the Visually Impaired;;;;Accuratezza;no;no
+R00303;2026;Multimodal Navigation System for Visually Impaired Users Using Environmental Perception and Vision-Language Models †;YOLO-World;;;Precisione, F1;no;no
+R00305;2025;An Improved YOLOv8-Seg Network for Curb Segmentation in Street Detection;YOLOv8;;;mAP, Precisione, Richiamo (recall), F1, Accuratezza;no;no
+R00316;2025;ML-Based Multimodal Assistive Robotic Navigator: A Voice-Enabled Communication and Path-Adaptive Line Follower for Visually Impaired Mobility Support;;;;Accuratezza;no;no
+R00319;2025;Free Space Detection in Medical Image Analysis for Visually Impaired Using Histogram Equalization and Adaptive Region Growing;;;;Accuratezza;no;no
+R00320;2025;Automatic Obstacle Detection Stick For Blind People;;;;;no;no
+R00321;2026;BUDDY: Blind-Assistive Utility for Object Detection, Distance Estimation, and Voice Feedback;MiDaS, YOLO11;;;mAP, Accuratezza;no;no
+R00326;2026;Safety-Prioritised Multimodal Navigation for Edge Smart Glasses with Constrained on-Device Language Models;;NVIDIA Jetson;;Precisione, Richiamo (recall), Accuratezza, Latenza / tempo di inferenza;no;no
+R00328;2026;TactPav: A Vision-Language Annotated Multi-modal Dataset for Tactile Paving Navigation;;;;;no;si
+R00330;2026;A Real-Time Multi-Modal Assistive System for the Visually Impaired Using Computer Vision;;Raspberry Pi;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00335;2026;Navhelp: A Navigation Help Model for Visually Impaired People Using Computer Vision;;;;Accuratezza;no;no
+R00336;2025;Empowering Visual Navigation: A Deep-Learning Solution for Enhanced Accessibility and Safety Among the Visually Impaired;YOLOv8;;;mAP, IoU, Precisione, Accuratezza;no;no
+R00337;2026;Indoor Navigation System with Room-Aware Object Detection and Localization for Visually Impaired Assistance;YOLOv8;Raspberry Pi;;Accuratezza, FPS / frame rate, Questionari di usabilità (SUS, NASA-TLX);si;no
+R00339;2026;Iot - Enabled Wearable Smart System to Support the Visually Challenged People;;ESP32;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00343;2025;Real-time Stairs Detection and Distance Estimation System Based on Android for Visually Impaired;SSD, MobileNet;Smartphone (Android / iPhone);;Accuratezza;no;no
+R00348;2026;LuminGuide: A Multi-Modal Wearable Assistive System for Bus Navigation and Boarding Assistance for Blind and Low-Vision Users;;;;Accuratezza;no;no
+R00349;2026;DRISHTI: A Low-Cost Wearable Visual Navigation Assistant Using ESP32-CAM and BLE-Based Smartphone TTS;;ESP32, Smartphone (Android / iPhone);;;si;no
+R00350;2026;DeepSight: AI Driven Navigation Assistance for the Visually Impaired;YOLOv8;Raspberry Pi;;FPS / frame rate, Latenza / tempo di inferenza, Potenza / energia / batteria;si;no
+R00351;2026;Context-Aware Real-Time Assistive Navigation using Deep Learning and Voice Feedback for Complex Environments;YOLOv8;;Cityscapes;mAP, Precisione, Richiamo (recall), Latenza / tempo di inferenza;si;no
+R00354;2026;AloT Smart Eyewear with Real-time Object and Audio Recognition for Visually Impaired Users;YOLO (versione non indicata);ESP32;Roboflow (raccolte pubbliche);Accuratezza, Errore di profondità o distanza (MAE, RMSE, AbsRel);no;no
+R00355;2026;AI-based Object Detection and Voice Assistance System for Blind People;YOLOv8;;;Accuratezza, FPS / frame rate;no;no
+R00358;2026;A Comparative Study of YOLOv8, Faster R-CNN, and SSD for Real-Time Object Detection;SSD, Faster R-CNN, YOLOv8;Smartphone (Android / iPhone);;mAP, Richiamo (recall);no;si
+R00363;2026;SGBM_YOLO: A high-precision obstacle detection algorithm for assistive navigation based on stereo vision and spatial attention mechanism;Stereo SGBM, YOLOv5, YOLOv8;;;mAP, Precisione, Accuratezza;no;no
+R00366;2025;Object Detection for Assistive Technology: A Comprehensive Real-World Performance Evaluation using a Dedicated Framework;YOLO11;Raspberry Pi;;Precisione, Richiamo (recall), F1, Accuratezza, Potenza / energia / batteria, Prove con utenti;no;no
+R00367;2026;Enhancing Independent Mobility for the Visually Impaired Through Real-Time Vision-based Obstacle Detection and Audio Guidance;YOLOv8;;;mAP, Richiamo (recall), Accuratezza;no;no
+R00368;2025;Assistance for Visually Impaired individuals using Artificial Intelligence and Natural Language Processing;YOLOv5;;;Accuratezza;no;no
+R00375;2026;VocalEyes: A Context-Aware Real-Time Assistive Vision System with Priority-Based Audio Guidance;YOLOv8;;;mAP, Precisione, Richiamo (recall), F1, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00376;2026;An Integrated IoT-Enabled Smart Stick for Visually Impaired Navigation;YOLOv8;Raspberry Pi;;Accuratezza, Latenza / tempo di inferenza, Prove con utenti;si;no
+R00377;2026;QML-Assisted Third Eye for the Visually Impaired: Real-Time Object Detection and Risk-Aware Audio Navigation;Gemini;ESP32;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00381;2026;An Embedded Vision and Ultrasonic Sensor Fusion Approach for Real-Time Assistive Navigation using Smart Glasses;YOLO11;ESP32;;Accuratezza;no;no
+R00388;2025;Deep Learning-Enabled Obstacle Detection and Navigation Aid for Visually Impaired Using YOLOv4-Tiny;YOLOv3, YOLOv4, YOLOv5;;KITTI;mAP, IoU, Precisione, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00391;2026;Design of a Guiding System Based on YOLO v8 for Object Detection;YOLOv8;;;Precisione, Accuratezza;no;no
+R00392;2025;Design and Implementation of an Intelligent Navigation System for the Visually Impaired Based on Multimodal Perception Fusion;;;;Accuratezza, Potenza / energia / batteria;no;no
+R00394;2026;Smart Wearable Vision-Assistance System for Visually Impaired Using Edge-Based Deep Learning;;Raspberry Pi;;Latenza / tempo di inferenza, Potenza / energia / batteria;no;no
+R00396;2025;MSMD-YOLO: An Object Detection Network for Visually Impaired People with FPGA Acceleration;YOLO (versione non indicata);FPGA, GPU da desktop o portatile;PASCAL VOC;IoU, Accuratezza, FPS / frame rate;si;no
+R00399;2026;Outdoor Pathway Identification for Motorized Wheelchair Application Using Vision-Based Deep Learning for Tetraplegic Users;U-Net;;;Latenza / tempo di inferenza;no;si
+R00402;2026;Wearable AI Vision System for Object Detection and Voice Feedback Assistance;;;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00404;2025;Multimodal Visually Impaired Assistance System: DETR Based Obstacle Recognition with Haptic Feedback;DETR;;COCO;IoU, Precisione, Richiamo (recall), Accuratezza, Latenza / tempo di inferenza, Prove con utenti;si;no
+R00405;2025;Real-Time Object Avoidance Algorithm Using Computer Vision for the Visually Impaired Through Audio Feedback;YOLOv8;;;Precisione, Richiamo (recall), F1, Accuratezza;no;si
+R00409;2026;VeeAssist: A Context-Aware Vision-Audio Navigation Framework with Semantic Prioritization for the Visually Impaired;;;;;no;no
+R00413;2025;Navigating beyond sight: a real-time 3D audio-enhanced object detection system for empowering visually impaired spatial awareness;YOLO (versione non indicata);;;Accuratezza;no;no
+R00417;2025;Low-Cost Multifunctional Assistive Device for Visually Impaired Individuals;;Raspberry Pi;;Accuratezza, Potenza / energia / batteria;no;no
+R00422;2025;Efficient Real-Time Object Detection for Indoor Navigation Using Dual YOLO-SSD Networks and MobileNet Backbone;SSD, MobileNet, YOLO11;;;Precisione, Accuratezza;no;no
+R00428;2026;Vision-Based Smart Wearable Assistive Navigation System Using Deep Learning for Visually Impaired People;YOLOv5;NVIDIA Jetson;;mAP, Precisione, FPS / frame rate;no;no
+R00429;2025;A TinyML model for sidewalk obstacle detection: aiding the blind and visually impaired people;;;;mAP, Precisione;si;no
+R00431;2025;Voice-activated Chatbot for Visually Impaired Users to Detect Objects and Navigate in Real-Time;YOLOv8;;;Accuratezza;no;no
+R00437;2026;AI-Powered Virtual White Cane;YOLO11;Smartphone (Android / iPhone);;FPS / frame rate;si;no
+R00438;2026;TIA: Technology of Intelligent Assistant for Visually Impaired People;YOLOv8;;COCO;mAP, Accuratezza, FPS / frame rate;si;si
+R00441;2026;Developing a Hardware-Software Assistive System Based on Computer Vision for Visually Impaired Users;YOLOv8;;;FPS / frame rate, Latenza / tempo di inferenza, Tempo alla collisione / di allerta;si;no
+R00445;2026;VisionAid: AI-Driven Assistive System for Visually Impaired;YOLO11;;;Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00449;2025;Face and Obstacle Detection based Smart Glasses for Blind and Visually Impaired;YOLO (versione non indicata);;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00454;2025;Road Object Detection for Visually Impaired People in Bangladesh;MobileNet;;;AP (average precision), Precisione;no;si
+R00455;2026;WalkScapes: A Pedestrian-View Urban Semantic Segmentation Dataset for Public-Space Monitoring and Autonomous Mobility;SAM (Segment Anything);;Cityscapes;mIoU, Accuratezza;no;no
+R00457;2026;Real-Time Navigation Assistant for Visually Impaired People using YOLOv8 and Voice Alerts;YOLOv8;;;mAP, Precisione, Richiamo (recall), Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00459;2026;A Wearable Deep-Learning System for Real-Time Object Detection and Face Recognition to Assist Visually Impaired Navigation;YOLOv8;;COCO;AP (average precision), Precisione;no;si
+R00460;2026;LLM-Glasses: GenAI-Driven Glasses with Haptic Feedback for Navigation of Visually Impaired People;YOLO-World, GPT-4 / GPT-4o;;;Accuratezza;no;no
+R00466;2025;Virtual Assistance System for Visually Impaired people using Deep Learning;YOLOv5;;COCO;mAP;no;no
+R00469;2025;AI-Powered Smart Glasses for Social and Spatial Awareness in the Visually Impaired;YOLOv5;Raspberry Pi;;Precisione, Richiamo (recall), Accuratezza;no;no
+R00473;2026;NaviFormer: Multimodal scene segmentation for assistive navigation;;;Cityscapes, TrueSight;Accuratezza;no;no
+R00475;2025;Enhancing object detection for visually impaired integrating YOLOv8 with spiking EfficientDet;EfficientDet, SegNet, YOLOv8;;COCO, PASCAL VOC;mAP, Richiamo (recall), Accuratezza;no;no
+R00476;2025;A new methodology for monocular depth estimation with attention mechanisms;;;;Errore di profondità o distanza (MAE, RMSE, AbsRel);no;no
+R00478;2025;AMT-Net: Attention-based multi-task network for scene depth and semantics prediction in assistive navigation;;;NYU Depth v2, TrueSight;;no;no
+R00483;2025;Improved YOLOv8n obstacle detection algorithm for blind areas;YOLOv8;;COCO;mAP, Precisione, Accuratezza, FPS / frame rate;si;si
+R00487;2025;TherNet: Thermal Segmentation Network Harnessing Physical Properties;;;Cityscapes, TBRSD / TI-Cityscapes (termici);Precisione;no;no
+R00492;2026;Fine-Grained Visual Ambiguity Detection in Navigator for Visually Challenged People;YOLOv8, YOLO11;;;Precisione, Richiamo (recall), Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00493;2026;A System Model of Real-Time AI-Driven Perception Tasks for IoT Devices;YOLO (versione non indicata);Raspberry Pi;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00495;2025;Edge-Aware Vision Assistance: A Real-Time Transformer-Based Object Detection and Reading System for Visually Impaired Users;RT-DETR, YOLOv5;Raspberry Pi;COCO;mAP, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza, Potenza / energia / batteria, Prove con utenti;si;no
+R00496;2026;A Distributed IoT Framework for Real-Time Navigation Assistance via Monocular Depth and YOLOv8 Fusion;MiDaS, YOLOv8;ESP32;;mAP, Precisione, FPS / frame rate, Latenza / tempo di inferenza, Errore di profondità o distanza (MAE, RMSE, AbsRel);si;no
+R00501;2025;Efficient Real-Time Pathfinding for Visually Impaired Individuals;;;;Accuratezza;no;no
+R00514;2024;YOLO-OD: Obstacle Detection for Visually Impaired Navigation Assistance;YOLO (versione non indicata);;;AP (average precision), Precisione;no;no
+R00515;2024;Object Detection for Visually Impaired Using MobileNetV2 and YOLOv3 Models;MobileNet, YOLOv3;;;Accuratezza;no;no
+R00530;2021;IoT Enabled Automated Object Recognition for the Visually Impaired;SSD, MobileNet;;;Accuratezza, Prove con utenti;no;no
+R00531;2023;Atmospheric Transmission and Thermal Inertia Induced Blind Road Segmentation with a Large-Scale Dataset TBRSD;;;TBRSD / TI-Cityscapes (termici);;no;no
+R00532;2020;Multi-objective Evaluation of Deep Learning Based Semantic Segmentation for Autonomous Driving Systems;;;Cityscapes, CamVid, GTA5 / SYNTHIA (sintetici);;no;no
+R00535;2021;Self-Supervised Soft Obstacle Detection for Safe Navigation of Visually Impaired People;;;;Accuratezza;no;no
+R00538;2023;Dataset of Public Objects in Uncontrolled Environment for Navigation Aiding;;;;;no;no
+R00541;2023;A Real-Time Obstacle Detection and Classification System for Assisting Blind and Visually Impaired People Based on Yolo Model;YOLOv2;;;mAP, Precisione, Accuratezza, FPS / frame rate;si;no
+R00550;2020;Robot Eye: Automatic Object Detection and Recognition Using Deep Attention Network to Assist Blind People;YOLOv3;;;Accuratezza;no;si
+R00553;2023;A dataset for the recognition of obstacles on blind sidewalk;;;;;no;si
+R00555;2024;Use of Machine Learning in Object Detection for Visually Impaired Person;MobileNet;;;AP (average precision), Precisione, Accuratezza;no;no
+R00559;2022;Pedestrian Lane Detection for Assistive Navigation of Vision-Impaired People: Survey and Experimental Evaluation;;;;;no;no
+R00563;2020;A proposal of walking support system for visually impaired people using stereo camera;;NVIDIA Jetson, Smartphone (Android / iPhone);;;no;no
+R00564;2024;An Obstacle Detection Method for Visually Impaired People Based on Semantic Segmentation;;;;Accuratezza, FPS / frame rate;no;no
+R00568;2023;Dataset Genreratoin for Semantic Segmentation from 3D Scanned Data Considering Domain Gap;;;;Accuratezza;no;no
+R00569;2020;A Semi-automatic Object Identification Technique Combining Computer Vision and Deep Learning for the Crosswalk Detection Problem;YOLO (versione non indicata);;;Precisione;no;no
+R00582;2024;An integrated region proposal and spatial information guided convolution network based object recognition for visually impaired persons’ indoor assistive navigation;;;SUN RGB-D;Accuratezza;no;no
+R00585;2025;VisionAid: A Smart Assistive Device for Both Navigation and Medication;MobileNet;Raspberry Pi;;Accuratezza;no;no
+R00588;2024;Development of a Real-Time Object Detection System in the Highway Environment Using the YOLOv5 Algorithm for the Blind;YOLOv5;;;mAP, IoU, Precisione, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;no;no
+R00589;2023;A Machine Learning Approached Model to Identify the Object for Visually Impaired Person;;;;Accuratezza;no;no
+R00598;2025;Smart Wearable Device for Enhanced Mobility and Safety of the Visually Impaired Person;YOLOv5;Raspberry Pi;;Accuratezza, Prove con utenti;no;no
+R00605;2021;Dangerous Object Detection for Visually Impaired People using Computer Vision;;;;mAP, Precisione, Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;no;si
+R00608;2025;Enhancing Object Detection in Assistive Technology for the Visually Impaired: A DETR-Based Approach;Faster R-CNN, DETR, YOLOv8;;;Precisione, Richiamo (recall), F1, Accuratezza;si;no
+R00611;2023;EOS: An efficient obstacle segmentation for blind guiding;BiSeNet;;;Accuratezza;no;no
+R00613;2025;SEE-IT: Multi-Modal Mobile Aid for Real-Time Navigation and Environmental Awareness;MiDaS, BLIP, YOLOv8;Smartphone (Android / iPhone);COCO, Open Images;Accuratezza;no;no
+R00614;2024;A novel edge intelligence-based solution for safer footpath navigation of visually impaired using computer vision;YOLOv8;Smartphone (Android / iPhone);;mAP, F1;no;si
+R00615;2025;VisionAssist: A Real-Time Multimodal Navigation Aid with Object Recognition, Proximity Estimation, and Voice Feedback for the Visually Impaired;SSD, EfficientDet, MiDaS, MobileNet, YOLOv3;NVIDIA Jetson;;Accuratezza, FPS / frame rate, Potenza / energia / batteria;si;no
+R00618;2020;Real time object detection for visually impaired person using tensor flow lite;SSD, MobileNet;Raspberry Pi, Smartphone (Android / iPhone);COCO;Accuratezza;no;no
+R00619;2023;AIoT-Based Smart Stick for Visually Impaired Person;;Raspberry Pi, Smartphone (Android / iPhone);;Accuratezza;no;no
+R00624;2025;AI-Powered Smart Glasses to Enhance Navigation for Individuals with Visual Impairments;MiDaS, GPT-4 / GPT-4o, BLIP, YOLO11;;;Latenza / tempo di inferenza;no;no
+R00626;2022;An efficient object detection system for indoor assistance navigation using deep learning techniques;RetinaNet;;;mAP, Accuratezza, FPS / frame rate;si;si
+R00632;2023;Towards Robust Obstacle Avoidance for the Visually Impaired Person Using Stereo Cameras;YOLOv5;;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00633;2022;Object Detection and Recognition in Real Time Using Deep Learning for Visually Impaired People;;;;;no;no
+R00635;2020;Efficient multi-object detection and smart navigation using artificial intelligence for visually impaired people;;;;Accuratezza;no;no
+R00636;2020;Development of prototype for obstacle detection for visually impaired using defocus measure;;;;;no;no
+R00637;2024;DISHA: Low-Energy Sparse Transformer at Edge for Outdoor Navigation for the Visually Impaired Individuals;;;;Accuratezza, Latenza / tempo di inferenza, Potenza / energia / batteria;no;no
+R00638;2024;Vision Assist: Real-Time Guidance System;Faster R-CNN;Smartphone (Android / iPhone);;Accuratezza, Latenza / tempo di inferenza;no;no
+R00644;2024;Voice assistance to blind people by detection of surrounding objects, activities, and humans;;;COCO, BDD100K;;no;no
+R00650;2022;A Wearable Assistive Device for Blind Pedestrians Using Real-Time Object Detection and Tactile Presentation;;;;Accuratezza;no;no
+R00651;2025;AI Based Smart System to Empower and Assist Persons with Visual Impairment;;;;Accuratezza, Latenza / tempo di inferenza, Potenza / energia / batteria, Prove con utenti;no;no
+R00654;2020;Machine Vision Intelligent Travel Aid for the Visually Impaired (ITAVI) in Developing Countries*;MobileNet;;COCO;FPS / frame rate;si;no
+R00657;2025;Hands-Free Smart Glass for the Visually Impaired with Real-Time Obstacle Detection and Traffic Light Recognition;;ESP32;;Accuratezza;no;no
+R00662;2025;Object Detection System using YOLO Model for Blind People;YOLO (versione non indicata);;;Accuratezza;no;no
+R00666;2023;Real-Time Passable Area Segmentation With Consumer RGB-D Cameras for the Visually Impaired;;;KITTI, SETW (Easy-to-Walk);F1, Accuratezza, FPS / frame rate;si;si
+R00673;2023;Obstacle Detection System for Navigation Assistance of Visually Impaired People Based on Deep Learning Techniques;;;COCO, IODR (oggetti al chiuso);AP (average precision), Precisione;no;no
+R00674;2022;Vision Navigator: A Smart and Intelligent Obstacle Recognition Model for Visually Impaired Users;SSD;;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00679;2021;VIDVIP: Dataset for object detection during sidewalk travel;;;VIDVIP;;no;no
+R00682;2024;YOLO glass: video-based smart object detection using squeeze and attention YOLO network;YOLOv3, YOLOv5, YOLOv6;;;Accuratezza;no;no
+R00686;2024;Stair image segmentation detection based on deep learning;;;;Richiamo (recall), Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00690;2021;Urban footpath image dataset to assess pedestrian mobility;;;Mapillary;Prove con utenti;no;no
+R00694;2025;Infrastructure Enabled Guided Navigation for Visually Impaired;;NVIDIA Jetson, GPU da desktop o portatile;Cityscapes, CamVid;mIoU, Accuratezza, FPS / frame rate, Prove con utenti;si;no
+R00695;2024;VisioGuide: Modified YoloV7 with ResNext for Object Detection to Aid Visually Impaired Individuals;ResNet / ResNeXt, YOLOv7;;;mAP;no;no
+R00698;2022;CNN-Based Object Recognition and Tracking System to Assist Visually Impaired People;MobileNet;;;Accuratezza;no;no
+R00699;2024;Cultivating Navigational Autonomy in the Visually Impaired: A Novel Approach with VirtualEYE;;Smartphone (Android / iPhone);;Prove con utenti;no;no
+R00701;2024;Automated Object Identification for the Visually Impaired;ResNet / ResNeXt, YOLOv5;;;mAP, Precisione, Accuratezza;no;no
+R00702;2023;Indoor Navigation Assistance System for Visually Impaired with Semantic Segmentation using EdgeTPU;MobileNet;Google Coral / Edge TPU;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00705;2022;A DEEP LEARNING BASED MODEL TO ASSIST BLIND PEOPLE IN THEIR NAVIGATION;SSD, YOLOv3, YOLOv4, YOLOv5;;COCO;mAP, Precisione, Richiamo (recall), Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;si
+R00707;2023;Real-time obstacle detection for visually impaired people using deep learning;YOLOv5;;COCO;mAP, Precisione, Accuratezza;no;no
+R00710;2025;An Optimized Deep Learning Approach for Obstacle Detection and Navigation Aid Using Enhanced YOLOv5;Faster R-CNN, YOLOv3, YOLOv5;;;mAP, Precisione, Richiamo (recall), Accuratezza, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00716;2024;Enhanced lightweight infrared object detection algorithm for assistive navigation in visually impaired individuals;YOLOv8;;FLIR (termico), WOTR (Walking On The Road);Precisione;no;no
+R00723;2023;Enhancing Object Detection and Navigation for Visually Impaired Individuals: A YOLOv3-Based Approach with GPS Integration;YOLOv3;;;mAP, IoU, Precisione, Richiamo (recall), F1;no;no
+R00726;2020;An Evaluation of RetinaNet on Indoor Object Detection for Blind and Visually Impaired Persons Assistance Navigation;RetinaNet, ResNet / ResNeXt, VGG;;;mAP, Precisione, Latenza / tempo di inferenza;no;no
+R00728;2022;Design and Implementation of Real-time Object Detection for Blind using Convolutional Neural Network;SSD, MobileNet;Raspberry Pi;;mAP, Accuratezza;no;no
+R00730;2024;An Intelligent Model for Detecting Obstacles on Sidewalks for Visually Impaired People;YOLOv5, YOLOv8;Raspberry Pi;;;no;si
+R00731;2023;Assistive Object Recognition and Obstacle Detection System for the Visually Impaired Using YOLO;YOLOv3;Raspberry Pi;COCO;mAP;si;no
+R00732;2024;Augmentation for Accuracy Improvement of YOLOv8 in Blind Navigation System;YOLOv8;;;mAP, Precisione, Richiamo (recall), Accuratezza;no;no
+R00734;2023;A smart obstacle avoiding technology based on depth camera for blind and visually impaired people;PointNet;NVIDIA Jetson;;Accuratezza;si;no
+R00738;2023;TrackletMapper: Ground Surface Segmentation and Mapping from Traffic Participant Trajectories;;;;Prove con utenti;no;si
+R00750;2024;DSC-Net: Enhancing Blind Road Semantic Segmentation with Visual Sensor Using a Dual-Branch Swin-CNN Architecture;U-Net, Swin Transformer;;;mIoU, Accuratezza;no;no
+R00754;2020;SideGuide:A large-scale sidewalk dataset for guiding impaired people;;;SideGuide;;no;si
+R00757;2023;An AIoT-Based Assistance System for Visually Impaired People;;;;Accuratezza;no;no
+R00758;2025;Empowering the Visually Impaired: YOLO V4 Object Detection with Distance Based Voice Guidance;YOLOv4;;COCO;mAP, Precisione;no;no
+R00761;2025;SafeRoute: A Survey on GPS-Guided Assistive Sticks for Enhanced Mobility and Safety;YOLO (versione non indicata);Raspberry Pi;;mAP, Precisione, Latenza / tempo di inferenza, Prove con utenti;si;no
+R00762;2022;LA-U2Net: Location-Aware U2Net for Salient Object Detection;;;Cityscapes;Accuratezza;no;no
+R00765;2024;Advancement in Smart Cane Technology: Enhancing Mobility for the Visually Impaired Using ROS and LiDAR;;Raspberry Pi, Arduino;;;no;no
+R00766;2020;Indoor objects detection and recognition for an ICT mobility assistance of visually impaired people;YOLOv3;;;mAP, Precisione;no;si
+R00771;2024;Street Navigation for Visual Impairment using CNN and Transformer Models;DETR, YOLOv8;;WOTR (Walking On The Road);mAP, Precisione, Accuratezza, Latenza / tempo di inferenza;si;no
+R00774;2023;SegDA: Maximum Separable Segment Mask with Pseudo Labels for Domain Adaptive Semantic Segmentation;;;Cityscapes, GTA5 / SYNTHIA (sintetici);mIoU;no;no
+R00775;2024;Reimagining Accessibility: Leveraging Deep Learning in Smartphone Applications to Assist Visually Impaired People Indoor Object Distance Estimation;;Smartphone (Android / iPhone);;Accuratezza;no;no
+R00777;2025;Towards a Real-Time Indoor Object Detection for Visually Impaired Users Using Raspberry Pi 4 and YOLOv11: A Feasibility Study;SSD, RT-DETR, MobileNet, YOLO11;Raspberry Pi;Roboflow (raccolte pubbliche), Kaggle (raccolte pubbliche);Precisione, Richiamo (recall), F1, Accuratezza, Latenza / tempo di inferenza, Prove con utenti;no;no
+R00779;2020;Vision connect: A smartphone based object detection for visually impaired people;YOLO (versione non indicata);Smartphone (Android / iPhone);;Accuratezza;no;no
+R00780;2023;Mobile Surveillance Siren Against Moving Object as a Support System for Blind People;SSD, MobileNet;Smartphone (Android / iPhone);COCO;mAP, Precisione, Richiamo (recall), Accuratezza;no;no
+R00785;2021;Object Detection and Recognition for Visually Impaired Users: A Transfer Learning Approach;SSD, Faster R-CNN, MobileNet;;;mAP, Precisione, Latenza / tempo di inferenza;no;no
+R00786;2022;SurDis: A Surface Discontinuity Dataset for Wearable Technology to Assist Blind Navigation in Urban Environments;;;SurDis;Prove con utenti;no;si
+R00792;2022;Design and Implementation of an Intelligent Assistive Cane for Visually Impaired People Based on an Edge-Cloud Collaboration Scheme;;;;Accuratezza, Potenza / energia / batteria;no;no
+R00793;2022;Real-Time Free Space Semantic Segmentation for Detection of Traversable Space for an Intelligent Wheelchair;;;;Accuratezza, Latenza / tempo di inferenza;no;no
+R00798;2025;Smart Vision: Enhancing Blind Mobility with Real-Time Object Detection, Proximity and Position Estimation;YOLOv8;;;FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00802;2024;Motor Focus: Fast Ego-Motion Prediction for Assistive Visual Navigation;;;;Accuratezza, Errore di profondità o distanza (MAE, RMSE, AbsRel);si;no
+R00803;2024;LC-MSM: Language-Conditioned Masked Segmentation Model for unsupervised domain adaptation;;;Cityscapes, GTA5 / SYNTHIA (sintetici);mIoU;no;no
+R00807;2024;Using Transfer Learning to Refine Object Detection Models for Blind and Low Vision Users;YOLOv8;Smartphone (Android / iPhone);COCO;mAP, Precisione;no;no
+R00812;2024;Advancing Assistive Technology for the Blind: A CNN and IoT-Based Approach for Real-Time Navigation;;;;Accuratezza, Latenza / tempo di inferenza;si;no
+R00816;2021;Time-and resource-efficient time-to-collision forecasting for indoor pedestrian obstacles avoidance;;;;Tempo alla collisione / di allerta;no;no
+R00817;2024;Machine Learning Based Smart System for Blind and Visually Impaired People;YOLOv7;;;Precisione, Accuratezza;no;no
+R00818;2023;Embedded implementation of an obstacle detection system for blind and visually impaired persons’ assistance navigation;YOLOv5;FPGA;;Accuratezza, FPS / frame rate;si;no
+R00821;2022;LiDAR-Based Obstacle Detection and Distance Estimation in Navigation Assistance for Visually Impaired;EfficientDet;Raspberry Pi;;Accuratezza;no;no
+R00823;2022;Real-time Powered Wheelchair Assistive Navigation System Based on Intelligent Semantic Segmentation for Visually Impaired Users;;;;Prove con utenti;no;no
+R00831;2022;Let the Blind See: An AIIoT-Based Device for Real-Time Object Recognition with the Voice Conversion;SSD;Raspberry Pi;PASCAL VOC;Precisione, Richiamo (recall), Accuratezza;no;no
+R00837;2020;P-LPN: Towards real time pedestrian location perception in complex driving scenes;;;Cityscapes;Accuratezza, FPS / frame rate;si;no
+R00852;2024;MSSP: A Multi-view Benchmark for Street Scene Perception in Assistive Navigation;SegFormer;;MSSP;;no;no
+R00854;2024;SightSpeak Object detection and speech generation for visually challenged people.;YOLOv5;;COCO;mAP, Precisione, Richiamo (recall);no;no
+R00855;2020;Path Segmentation with Artificial Neural Networks in Low Structured Environments for the Navigation of Visually Impaired People;;;;IoU, Accuratezza;si;no
+R00860;2022;An evaluation of EfficientDet for object detection used for indoor robots assistance navigation;EfficientDet;;;Precisione, FPS / frame rate, Latenza / tempo di inferenza;si;no
+R00861;2024;Genetic Programming Empowered Feature Construction towards Energy Efficient BVI Wearables;;FPGA;;Accuratezza, Latenza / tempo di inferenza, Potenza / energia / batteria;no;no
+R00864;2022;Improvements for pedestrian safety application P-Minder;;;;mIoU, Accuratezza;no;no
+R00867;2022;Indoor objects detection system implementation using multi-graphic processing units;;;;Accuratezza, Latenza / tempo di inferenza, Potenza / energia / batteria;no;si
+R00873;2024;Real-time Machine Vision System for the Visually Impaired;;Smartphone (Android / iPhone);;Accuratezza;no;no
+R00874;2021;Panoptic lintention network: Towards efficient navigational perception for the visually impaired;;;COCO;Panoptic Quality;no;no
+R00879;2024;SafeWalkBD: A Roadside Object Detection Dataset for Visually Impaired Pedestrians in Bangladesh;YOLOv8, YOLOv10, YOLO11;;COCO, KITTI, SafeWalkBD, Roboflow (raccolte pubbliche);mAP, Precisione, Richiamo (recall), Latenza / tempo di inferenza;si;no
+R00880;2023;Enhancing Object Detection for VIPs Using YOLOv4_Resnet101 and Text-to-Speech Conversion Model;ResNet / ResNeXt, YOLOv4;;COCO;Accuratezza;no;no
+R00886;2022;Environmental obstacle detection and localization model for cable-driven exoskeleton*;;;;Accuratezza;no;no
+R00889;2023;Real-Time Machine Learning Based Object Detection and Recognition System for the Visually Impaired;SSD, MobileNet;Raspberry Pi;COCO;Accuratezza, Potenza / energia / batteria, Prove con utenti;no;no
+R00893;2025;Machine Vision-Powered Assistive System For Visually Impaired;MiDaS, YOLOv8;GPU da desktop o portatile;;Precisione, Accuratezza;no;si
+R00902;2024;Enhanced Mobility for Visually Impaired: A Smart Walker with Object Detection;;;;Accuratezza;no;no
+R00904;2024;AIoT Blind Stick Based Independent Navigation with Enhanced YOLO Object Detection;YOLOv5, YOLOv8;Raspberry Pi;;AP (average precision), Precisione, Accuratezza, FPS / frame rate;no;no
+R00907;2024;Obs-tackle: an obstacle detection system to assist navigation of visually impaired using smartphones;;Smartphone (Android / iPhone);NYU Depth v2, DIODE;Accuratezza;no;no
+R00928;2022;Walkable Space Estimation for Visually Impaired Persons in 3D Simulated Environment;;;;;no;no
+R00941;2026;IndoNav: A Benchmark Dataset of Indonesian Pedestrian Scenes for Assistive Navigation of Vision-Impaired People;;;IndoNav;;no;no
+R01019;2026;AI-Powered Smart Glasses for Visually Impaired Assistance: An Embedded Multi-Functional Wearable System;YOLOv8;Raspberry Pi;;FPS / frame rate;si;no
+R01041;2026;Resolution-Aware Feature Refinement for Open-Vocabulary Detection in Assistive Navigation;YOLO-World;;WOTR (Walking On The Road);AP (average precision);no;no
+R01051;2025;DPSN: Dual Prior Knowledge Induced Tactile paving and Obstacle Joint Segmentation Network;CLIP;;TPO-Dataset;IoU, Accuratezza, FPS / frame rate;si;no
+R01173;2026;Multi-Class Object Detection for Visually Impaired Assistance Using Deep Learning;YOLO11;Smartphone (Android / iPhone);;mAP;si;si
+R01211;2026;Benchmarking Mobile Object Detection Models in Assistive Navigation Systems for the Visually Impaired;YOLOv8, YOLOv9, YOLOv10, YOLO11, YOLO12, YOLO26;Smartphone (Android / iPhone);;;no;no
+R01239;2021;Rapid Detection of Blind Roads and Crosswalks by Using a Lightweight Semantic Segmentation Network;;;;Accuratezza;no;no
+R01257;2026;IMU-Guided Dynamic Depth Masking and Hybrid Edge-Cloud Vision for Visually Impaired Navigation;Moondream, YOLO11;Smartphone (Android / iPhone);;FPS / frame rate, Latenza / tempo di inferenza;si;no
+R01343;2026;Real-Time Stereo Depth Estimation on Raspberry Pi 5 for Near-Field Assistive Navigation;Stereo SGBM, YOLOv8;Raspberry Pi;;FPS / frame rate, Latenza / tempo di inferenza, Errore di profondità o distanza (MAE, RMSE, AbsRel);si;no
+R01360;2026;EchoVision: Hybrid NPU-CPU Deployment of EfficientViT-SAM and YOLO for Real-Time Assistive Navigation;SAM (Segment Anything), YOLOv8;Raspberry Pi, Hailo;;FPS / frame rate, Latenza / tempo di inferenza;si;no
+R01398;2021;Smart Hat for the blind with Real-Time Object Detection using Raspberry Pi and TensorFlow Lite;SSD, MobileNet;Raspberry Pi;COCO;Accuratezza, FPS / frame rate;si;no
+R01418;2025;Uncertainty-Gated Region-Level Retrieval for Robust Semantic Segmentation;;;;mIoU, Accuratezza;no;no
+R01419;2026;Safety-oriented sidewalk and road segmentation for smartphone-based assistive navigation;DeepLab, SAM (Segment Anything), MobileNet;Smartphone (Android / iPhone);;mIoU, Accuratezza, FPS / frame rate;si;no
+R01421;2026;ROD-Dataset: A Pedestrian-Perspective Benchmark of Urban Obstacle Classes for YOLO-Based Detection;YOLOv9, YOLO12, YOLO26;;ROD (Real-time Obstacle Detection);mAP, Precisione, Richiamo (recall);no;no
+R01422;2023;Investigating YOLO Models Towards Outdoor Obstacle Detection For Visually Impaired People;YOLO-NAS, YOLOv5, YOLOv6, YOLOv7, YOLOv8;;COCO, PASCAL VOC;Precisione, Richiamo (recall);no;si
+R01423;2025;PEDESTRIAN: An Egocentric Vision Dataset for Obstacle Detection on Pavements;;Smartphone (Android / iPhone);PEDESTRIAN (egocentrico);;no;si
+R01430;2026;InSight: A Mobile Assistant Helping Visually Impaired People Navigate Unfamiliar Environment;;;;Prove con utenti;no;no
+R01436;2026;VisionAId: An Offline-First Multimodal Android Assistant for People with Visual Impairment, Featuring Personalized Object Retrieval;Gemini;Smartphone (Android / iPhone);;mAP, Latenza / tempo di inferenza;si;no
+R01437;2024;Haptics-based, higher-order Sensory Substitution designed for Object Negotiation in Blindness and Low Vision: Virtual Whiskers;;;;Prove con utenti;no;no
+R01440;2025;An Embedded Real-time Object Alert System for Visually Impaired: A Monocular Depth Estimation based Approach through Computer Vision;;;;mAP;no;no
+R01444;2026;PMMA: The Polytechnique Montreal Mobility Aids Dataset;YOLOX, Faster R-CNN, RT-DETR, Deformable DETR, DETR, CenterNet;;PMMA;Prove con utenti;no;si
+R01451;2025;Sight Guide: A Wearable Assistive Perception and Navigation System for the Vision Assistance Race in the Cybathlon 2024;;;;;no;no
+R01466;2022;Deep Leaning-Based Ultra-Fast Stair Detection;;;;Accuratezza, FPS / frame rate;no;no
+R01467;2023;Help the Blind See: Assistance for the Visually Impaired through Augmented Acoustic Simulation;;;;Accuratezza;no;no
+R01468;2026;A Multi-Layer Navigation System for Smart Wheelchairs with a Limited Input Interface;;;;Prove con utenti;no;no
+R01470;2022;Guardian Angel: A Novel Walking Aid for the Visually Impaired;YOLO (versione non indicata);Smartphone (Android / iPhone);;;no;no
+R01472;2026;MicroVision: An Open Dataset and Benchmark Models for Detecting Vulnerable Road Users and Micromobility Vehicles;;;MicroVision;mAP, Precisione;no;no
+R01473;2025;LangDA: Building Context-Awareness via Language for Domain Adaptive Semantic Segmentation;;;;;no;no
+R01474;2026;NavAble: A Large-Scale Dataset and Synthetic Data Generation Pipeline for Blind Navigation;SAM (Segment Anything);;NavAble;mIoU;no;no
+R01483;2025;LiDAR-based Object Detection with Real-time Voice Specifications;PointNet;;KITTI;Accuratezza;no;no
