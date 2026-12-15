@@ -2,7 +2,7 @@
 
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\IfFileExists{italian.ldf}{\usepackage[italian]{babel}}{}
+
 \usepackage{lmodern}
 \usepackage[margin=2.3cm]{geometry}
 \usepackage{booktabs}
@@ -35,7 +35,6 @@
 
 Il presente documento costituisce la quarta versione del protocollo della revisione sistematica, condotta secondo le linee guida PRISMA 2020~\cite{page2021}. Rispetto alla versione 3 dell'11 dicembre 2026, il documento riporta l'esito dello screening su titolo e abstract, completato il 15 dicembre 2026, le regole adottate per risolvere i disaccordi tra i revisori e l'interpretazione del criterio di evidenza concordata al termine del confronto. Le altre sezioni sono invariate. L'elenco completo delle modifiche è riportato nella sezione~\ref{sec:modifiche}.
 
-% =====================================================================
 \section{Domande di ricerca}
 
 \textbf{RQ1 -- Reti.} Quali reti neurali per il rilevamento di oggetti, la segmentazione dell'area percorribile, la stima monoculare della profondità e il rilevamento a vocabolario aperto sono state valutate in contesti pedonali o assistivi, e con quale latenza, misurata su quale hardware?
@@ -44,14 +43,12 @@ Il presente documento costituisce la quarta versione del protocollo della revisi
 
 \textbf{RQ3 -- Valutazione.} Quali metriche e protocolli di valutazione sono adottati oltre alla mAP (ad esempio recall per fascia di distanza, calibrazione della confidenza, prove con utenti)?
 
-% =====================================================================
 \section{Fonti informative}
 
 La ricerca è condotta su quattro fonti: Scopus, IEEE Xplore, ACM Digital Library e arXiv. Sono considerati i lavori pubblicati tra il 2020 e il 2026, in lingua inglese o italiana.
 
 I record provenienti da arXiv sono trattati come preprint e contrassegnati come tali. Fa eccezione il caso in cui gli autori abbiano indicato il DOI della versione pubblicata: il record viene allora associato a tale DOI e, se la stessa pubblicazione è presente in un'altra fonte, viene riconosciuto come duplicato.
 
-% =====================================================================
 \section{Strategia di ricerca}
 
 \subsection{Struttura della stringa}
@@ -173,7 +170,6 @@ Le stringhe definitive sono archiviate nella cartella \code{queries/} del reposi
 
 I file esportati sono conservati localmente dalle autrici nella cartella \code{exports/} e non sono pubblicati nel repository, poiché contengono abstract soggetti ai diritti degli editori. All'importazione, lo strumento registra in \code{review/imports.json} nome, fonte, numero di record e impronta SHA-256 di ciascun file, consentendo di verificare che i conteggi siano stati ottenuti da quei file. Le stringhe archiviate permettono di ripetere la ricerca; i risultati possono tuttavia differire per effetto dell'aggiornamento delle banche dati.
 
-% =====================================================================
 \section{Identificazione e rimozione dei duplicati}
 \label{sec:risultati}
 
@@ -202,7 +198,6 @@ arXiv & \code{arxiv\_0.xml} & 73 \\
 
 La deduplicazione avviene in due passaggi: il confronto dei DOI normalizzati e, per le coppie di record in cui il DOI non consente il confronto, il confronto dei titoli normalizzati con soglia di similarità 0,9. All'interno di ciascun gruppo di duplicati viene conservata la versione pubblicata rispetto al preprint, quindi quella provvista di DOI, infine quella importata per prima. Ogni rimozione è registrata in \code{review/duplicates.json} con il record conservato, il criterio applicato e il punteggio di similarità.
 
-% =====================================================================
 \section{Processo di selezione}
 
 Tutte le fasi sono eseguite con lo strumento sviluppato nel progetto; tra parentesi è indicato il comando corrispondente. Lo strumento assegna a ogni record un identificativo (\code{R00001}, \code{R00002}, \ldots) utilizzato in tutte le fasi, compreso il foglio di estrazione.
@@ -218,7 +213,6 @@ Tutte le fasi sono eseguite con lo strumento sviluppato nel progetto; tra parent
 In ogni fase lo strumento calcola i conteggi del diagramma PRISMA (\code{counts}): record identificati per fonte, duplicati rimossi, record sottoposti a screening, esclusioni per motivo, testi integrali non reperiti, testi valutati e studi inclusi. I conteggi sono rigenerabili in qualsiasi momento dai file del repository.
 
 
-% =====================================================================
 \section{Esito dello screening su titolo e abstract}
 \label{sec:esito}
 
@@ -279,7 +273,6 @@ Record esclusi & 679 \\
 \end{tabular}
 \end{table}
 
-% =====================================================================
 \section{Criteri di eleggibilità}
 
 \begin{table}[H]
@@ -349,7 +342,6 @@ L'espressione \emph{visually impaired environments} indica condizioni di scarsa 
 \textbf{Interpretazione del criterio di evidenza (dal 15 dicembre 2026).} Il confronto tra i revisori ha mostrato due interpretazioni diverse del codice \code{NO\_RESULTS} su titolo e abstract (sezione~\ref{sec:esito}). I revisori hanno concordato di adottare l'interpretazione restrittiva: un abstract privo di risultati quantitativi è escluso con \code{NO\_RESULTS}. La regola della Tabella~\ref{tab:regole} che includeva i sistemi dichiarati come realizzati ma privi di valori numerici è pertanto superata. Nella valutazione del testo integrale il criterio resta quello della Tabella~\ref{tab:criteri}: risultati quantitativi su un dataset dichiarato.
 
 
-% =====================================================================
 \section{Estrazione dei dati e valutazione della qualità}
 \label{sec:estrazione}
 
@@ -394,7 +386,7 @@ Qualità (sì/no) & Hardware dichiarato & \code{q\_hardware\_declared} \\
 
 Ogni valore numerico riportato nel foglio rimanda alla pagina o alla tabella dello studio da cui è tratto. Le metriche non sono convertite tra loro (ad esempio mAP@[.5:.95] e mAP@50) e le latenze misurate su dispositivi o in condizioni differenti non sono presentate come confronti tra reti.
 
-% =====================================================================
+
 \section{Registro delle modifiche}
 \label{sec:modifiche}
 
@@ -429,10 +421,7 @@ Ogni valore numerico riportato nel foglio rimanda alla pagina o alla tabella del
 \subsection*{Versione 1 (22 novembre 2026)}
 Prima versione del protocollo, allegata allo stato di avanzamento della milestone M1.
 
-\begin{thebibliography}{9}
-\bibitem{page2021} M.~J. Page, J.~E. McKenzie, P.~M. Bossuyt et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. \emph{BMJ}, 372:n71, 2021.
-\bibitem{cohen1960} J.~Cohen. A coefficient of agreement for nominal scales. \emph{Educational and Psychological Measurement}, 20(1):37--46, 1960.
-\bibitem{arxivapi} arXiv. \emph{arXiv API User's Manual}. \url{https://info.arxiv.org/help/api/user-manual.html} (consultato l'11 dicembre 2026).
-\end{thebibliography}
+\bibliographystyle{unsrt}
+\bibliography{references}
 
 \end{document}
