@@ -150,6 +150,14 @@ e test di integrazione che eseguono l'intera catena su tre piccoli file scritti 
 con conteggi verificati a mano: 9 record identificati, 3 duplicati, 6 selezionati, kappa = 0,3333, 1 incluso.
 Un altro test aggiunge un file XML di arXiv (`tests/data/arxiv.xml`): 12 identificati, 5 duplicati, 7 unici.
 
+## Elenchi provvisori della M2
+
+Lo script scripts/censimento_m2.py cerca nei titoli e negli abstract dei record ammessi al testo integrale i nomi di reti, dispositivi, dataset e metriche con espressioni regolari fisse e scrive i file CSV in docs/m2.
+
+python scripts/censimento_m2.py exports/inclusi_ft.csv docs/m2
+
+Il file exports/inclusi_ft.csv contiene gli abstract e non è su GitHub.
+
 ## Struttura delle cartelle
 
 ```
