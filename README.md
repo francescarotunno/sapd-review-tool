@@ -152,7 +152,11 @@ Un altro test aggiunge un file XML di arXiv (`tests/data/arxiv.xml`): 12 identif
 
 ## Elenchi provvisori della M2
 
-Lo script scripts/censimento_m2.py cerca nei titoli e negli abstract dei record ammessi al testo integrale i nomi di reti, dispositivi, dataset e metriche con espressioni regolari fisse e scrive i file CSV in docs/m2.
+Dopo aver risolto i disaccordi della fase ta, si crea l'elenco dei record ammessi al testo integrale:
+
+python -m sapd_review export screening exports/inclusi_ft.csv --reviewer R1 --stage ft
+
+Lo script scripts/censimento_m2.py cerca nei titoli e negli abstract di quei record i nomi di reti, dispositivi, dataset e metriche con espressioni regolari fisse e scrive i file CSV in docs/m2.
 
 python scripts/censimento_m2.py exports/inclusi_ft.csv docs/m2
 
