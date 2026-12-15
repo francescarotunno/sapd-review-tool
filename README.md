@@ -174,6 +174,9 @@ sapd_review/
   errors.py              gli errori dello strumento
 tests/                   test pytest e file di esempio
 queries/                 le quattro stringhe di ricerca, gli URL dell'API di arXiv e il registro delle ricerche
+docs/                    guida allo screening, risoluzioni dei disaccordi (risoluzioni_ta.csv) ed elenchi provvisori della M2 (docs/m2/)
+review/                  file del progetto di revisione: settings.json, imports.json, duplicates.json, decisions.json
+scripts/                 censimento_m2.py: elenchi provvisori dell'Allegato B
 ```
 
 ## Note e limiti
