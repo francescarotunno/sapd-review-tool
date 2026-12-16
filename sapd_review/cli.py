@@ -13,6 +13,7 @@ import argparse
 import csv
 import hashlib
 import io
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -24,11 +25,13 @@ from .exporters import (BibliographyExporter, ExtractionSheetExporter, PrismaCou
                         ReviewData, ScreeningSheetExporter)
 from .importing import Importer
 from .kappa import KappaCalculator
-from .selection import Selection, Stage
+from .selection import Included, Selection, Stage
 from .settings import DEFAULT_SETTINGS_FILE, Settings
 from .store import ProjectStore
+from .xlsx import read_sheets
 
 EXPORT_KINDS = ("screening", "extraction", "bibliography", "prisma")
+ID_COLUMNS = ("record_id", "id")
 
 
 
@@ -48,6 +51,53 @@ def _read_sheet(path: Path) -> str:
     except UnicodeDecodeError:
         return data.decode("cp1252", errors="replace")
 
+
+def _read_table(path: Path, required: set[str]) -> list[tuple[int, dict]]:
+    """Rows of a sheet filled in by a reviewer, as (line number, row).
+
+    The file is a CSV saved by Excel or by a text editor, or an Excel workbook
+    (.xlsx), of which the first sheet that has the required columns is read.
+    The record id may be in a column 'record_id' or 'id'; in the rows it is
+    always under 'record_id'. Rows with no values are left out.
+    """
+    path = Path(path)
+    needed = sorted(required | {"record_id"})
+
+    def fits(header: list[str]) -> bool:
+        return bool(set(header) & set(ID_COLUMNS)) and required <= set(header)
+
+    if path.suffix.lower() == ".xlsx":
+        sheets = read_sheets(path)
+        for rows in sheets.values():
+            header = [cell.strip() for cell in rows[0]] if rows else []
+            if fits(header):
+                table = [(line, dict(zip(header, row + [""] * (len(header) - len(row)))))
+                         for line, row in enumerate(rows[1:], start=2)]
+                break
+        else:
+            raise ReviewError(f"{path.name}: no sheet has the columns {needed} "
+                              f"(sheets: {', '.join(sheets) or 'none'})")
+    else:
+        text = _read_sheet(path)
+        first_line = text.split("\n", 1)[0]
+        delimiter = max((",", ";", "\t"), key=first_line.count)
+        reader = csv.DictReader(io.StringIO(text, newline=""), delimiter=delimiter)
+        header = [name.strip() for name in reader.fieldnames or []]
+        if not fits(header):
+            raise ReviewError(f"{path.name}: columns {needed} are required")
+        reader.fieldnames = header
+        table = [(reader.line_num, row) for row in reader]
+    id_column = next(name for name in ID_COLUMNS if name in header)
+    result = []
+    for line, row in table:
+        row = {key: (value or "").strip() for key, value in row.items() if key is not None}
+        if not any(row.values()):
+            continue
+        row["record_id"] = row.get(id_column, "")
+        result.append((line, row))
+    return result
+
+
 class Cli:
     def __init__(self, project: Path | str):
         self.store = ProjectStore(Path(project))
@@ -59,14 +109,13 @@ class Cli:
 
     def _selection(self, settings: Settings) -> Selection:
         records = self.store.load_records()
-        return Selection(settings, [r.id for r in records], self.store.load_decisions())
+        return Selection(settings, [r.id for r in records], self.store.load_decisions(),
+                         assignments=self.store.load_assignments())
 
     def _data(self, settings: Settings) -> ReviewData:
-        records = self.store.load_records()
         return ReviewData(settings, self.store.load_imports(),
-                          [r.id for r in self.store.load_imported()], records,
-                          self.store.load_duplicates(),
-                          Selection(settings, [r.id for r in records], self.store.load_decisions()))
+                          [r.id for r in self.store.load_imported()], self.store.load_records(),
+                          self.store.load_duplicates(), self._selection(settings))
 
     # -- commands -----------------------------------------------------------
     def init(self) -> str:
@@ -141,36 +190,50 @@ class Cli:
         return f"{record_id} {reviewer} {stage.value}: {what}" + ("" if changed else " (unchanged)")
 
     def screen_from_csv(self, path: Path, reviewer: str, stage: Stage) -> str:
-        """Apply a screening sheet filled in by one reviewer (columns
-        record_id, decision, reason). All rows are checked before saving."""
+        """Apply a screening sheet filled in by one reviewer (CSV or .xlsx, with
+        columns record_id or id, decision, reason). All rows are checked before saving."""
         settings = self._settings()
         selection = self._selection(settings)
-        text = _read_sheet(Path(path))
-        first_line = text.split("\n", 1)[0]
-        delimiter = max((",", ";", "\t"), key=first_line.count)
-        reader = csv.DictReader(io.StringIO(text, newline=""), delimiter=delimiter)
-        needed = {"record_id", "decision", "reason"}
-        if not needed <= set(reader.fieldnames or []):
-            raise ReviewError(f"{Path(path).name}: columns {sorted(needed)} are required")
+        name = Path(path).name
         changed = skipped = 0
-        for row in reader:
-            decision = (row["decision"] or "").strip().lower()
+        for line, row in _read_table(Path(path), {"decision", "reason"}):
+            decision = row["decision"].lower()
             if not decision:
                 skipped += 1
                 continue
             if decision not in ("include", "exclude"):
-                raise ReviewError(f"{Path(path).name}, line {reader.line_num}: decision must be "
+                raise ReviewError(f"{name}, line {line}: decision must be "
                                   f"'include', 'exclude' or empty, not '{row['decision']}'")
-            reason = (row["reason"] or "").strip().upper() or None
+            reason = row["reason"].upper() or None
             try:
-                changed += selection.decide(row["record_id"].strip(), reviewer, stage,
+                changed += selection.decide(row["record_id"], reviewer, stage,
                                             decision, reason if decision == "exclude" else None)
             except ReviewError as exc:
-                raise ReviewError(f"{Path(path).name}, line {reader.line_num}: {exc}") from None
+                raise ReviewError(f"{name}, line {line}: {exc}") from None
         self.store.save_decisions(selection.all_decisions())
         pending = len(selection.pending(stage)[reviewer])
         return (f"{reviewer} {stage.value}: {changed} decisions changed, {skipped} empty rows, "
                 f"{pending} records still to evaluate")
+
+    def assign(self, path: Path, stage: Stage) -> str:
+        """Divide a stage between the reviewers, from a file with columns
+        record_id (or id) and reviewers ('R1', 'R2' or 'R1+R2')."""
+        settings = self._settings()
+        selection = self._selection(settings)
+        name = Path(path).name
+        mapping: dict[str, list[str]] = {}
+        for line, row in _read_table(Path(path), {"reviewers"}):
+            rid = row["record_id"]
+            if rid in mapping:
+                raise ReviewError(f"{name}, line {line}: {rid} appears twice")
+            mapping[rid] = [r.strip() for r in re.split(r"[+,]", row["reviewers"]) if r.strip()]
+        selection.assign(stage, mapping)
+        self.store.save_assignments(selection.assignments_to_dict())
+        r1, r2 = settings.reviewers
+        only = {r: sum(1 for readers in mapping.values() if readers == [r]) for r in (r1, r2)}
+        both = len(mapping) - only[r1] - only[r2]
+        return (f"stage {stage.value}: {len(mapping)} records assigned "
+                f"({r1} only: {only[r1]}, {r2} only: {only[r2]}, both: {both})")
 
     def disagreements(self, stage: Stage) -> str:
         settings = self._settings()
@@ -189,9 +252,11 @@ class Cli:
 
     def kappa(self, stage: Stage) -> str:
         settings = self._settings()
-        result = KappaCalculator().compute(self._selection(settings).label_pairs(stage))
+        selection = self._selection(settings)
+        result = KappaCalculator().compute(selection.label_pairs(stage))
         r1, r2 = settings.reviewers
-        lines = [f"records: {result.n}",
+        shared = " (read by both reviewers)" if selection.is_divided(stage) else ""
+        lines = [f"records: {result.n}{shared}",
                  f"observed agreement p_o = {result.observed:.4f}",
                  f"expected agreement p_e = {result.expected:.4f}",
                  f"Cohen's kappa = {result.kappa:.4f}",
@@ -235,22 +300,55 @@ class Cli:
         return "\n".join(lines)
 
     def export(self, kind: str, path: Path, reviewer: str | None = None,
-               stage: Stage | None = None) -> str:
+               stage: Stage | None = None,
+               sheets: list[tuple[str, Path]] | None = None) -> str:
         settings = self._settings()
+        data = self._data(settings)
+        if sheets and kind != "extraction":
+            raise ReviewError("--sheet is used only with 'export extraction'")
         if kind == "screening":
             if not reviewer or not stage:
                 raise ReviewError("export screening needs --reviewer and --stage")
             exporter = ScreeningSheetExporter(reviewer, stage)
         elif kind == "extraction":
-            exporter = ExtractionSheetExporter(settings.extraction_fields)
+            exporter = ExtractionSheetExporter(settings.extraction_fields,
+                                               self._extraction_values(settings, data, sheets or []))
         elif kind == "bibliography":
             exporter = BibliographyExporter()
         elif kind == "prisma":
             exporter = PrismaCountsExporter()
         else:
             raise ReviewError(f"unknown export '{kind}' (use {', '.join(EXPORT_KINDS)})")
-        rows = exporter.export(self._data(settings), Path(path))
+        rows = exporter.export(data, Path(path))
+        if kind == "extraction" and sheets:
+            return f"wrote {path} ({rows} rows, {exporter.empty_cells} empty cells)"
         return f"wrote {path} ({rows} rows)"
+
+    @staticmethod
+    def _extraction_values(settings: Settings, data: ReviewData,
+                           sheets: list[tuple[str, Path]]) -> dict[str, dict[str, str]]:
+        """Values of the extraction form for each included study, taken from the
+        sheets filled in by the reviewers. A study read by both reviewers takes
+        the values of the first reviewer who included it."""
+        by_reviewer: dict[str, dict[str, dict]] = {}
+        for reviewer, path in sheets:
+            if reviewer not in settings.reviewers:
+                raise ReviewError(f"unknown reviewer '{reviewer}' "
+                                  f"(reviewers: {', '.join(settings.reviewers)})")
+            if reviewer in by_reviewer:
+                raise ReviewError(f"two sheets given for {reviewer}")
+            by_reviewer[reviewer] = {row["record_id"]: row
+                                     for _, row in _read_table(Path(path), set())}
+        values = {}
+        for record in data.included():
+            readers = [r for r in data.selection.reviewers_for(record.id, Stage.FULL_TEXT)
+                       if record.id in by_reviewer.get(r, {})]
+            agreeing = [r for r in readers if isinstance(
+                data.selection.state_of(record.id, r, Stage.FULL_TEXT), Included)]
+            source = (agreeing or readers or [None])[0]
+            if source:
+                values[record.id] = by_reviewer[source][record.id]
+        return values
 
 
 # ------------------------------------------------------------------------------
@@ -285,8 +383,13 @@ def build_parser() -> argparse.ArgumentParser:
     group.add_argument("--include", action="store_true")
     group.add_argument("--exclude", metavar="REASON")
     group.add_argument("--reset", action="store_true")
-    group.add_argument("--from-csv", type=Path, metavar="FILE",
-                       help="apply a filled-in screening sheet")
+    group.add_argument("--from-csv", "--from-file", dest="from_csv", type=Path, metavar="FILE",
+                       help="apply a filled-in screening sheet (CSV or .xlsx)")
+
+    p = sub.add_parser("assign", help="divide a stage between the reviewers")
+    p.add_argument("--stage", type=_stage, required=True)
+    p.add_argument("--from-csv", "--from-file", dest="from_csv", type=Path, metavar="FILE",
+                   required=True, help="CSV or .xlsx with columns record_id and reviewers")
 
     p = sub.add_parser("disagreements", help="list the open disagreements")
     p.add_argument("--stage", type=_stage, required=True)
@@ -309,6 +412,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("path", type=Path)
     p.add_argument("--reviewer")
     p.add_argument("--stage", type=_stage)
+    p.add_argument("--sheet", nargs=2, action="append", metavar=("REVIEWER", "FILE"),
+                   help="extraction only: a reading sheet filled in by a reviewer (CSV or .xlsx)")
     return parser
 
 
@@ -330,6 +435,8 @@ def run(argv: list[str]) -> str:
             raise ReviewError("screen needs a record id (or --from-csv)")
         action = "include" if args.include else "reset" if args.reset else "exclude"
         return cli.screen(args.record_id, args.reviewer, args.stage, action, args.exclude)
+    if args.command == "assign":
+        return cli.assign(args.from_csv, args.stage)
     if args.command == "disagreements":
         return cli.disagreements(args.stage)
     if args.command == "kappa":
@@ -340,7 +447,8 @@ def run(argv: list[str]) -> str:
     if args.command == "counts":
         return cli.counts()
     if args.command == "export":
-        return cli.export(args.kind, args.path, args.reviewer, args.stage)
+        sheets = [(reviewer, Path(file)) for reviewer, file in args.sheet or []]
+        return cli.export(args.kind, args.path, args.reviewer, args.stage, sheets)
     raise ReviewError(f"unknown command {args.command}")  # not reachable with argparse
 
 

@@ -102,6 +102,7 @@ sapd-review resolve R00042 --stage ta --include --note "usa un Jetson, rientra i
 sapd-review export screening exports/R1_ft.csv --reviewer R1 --stage ft
 sapd-review screen R00042 --reviewer R1 --stage ft --exclude NO_RESULTS
 sapd-review resolve R00077 --stage ft --exclude NOT_RETRIEVED --note "testo non accessibile"
+#    (variante con la lettura divisa tra le revisori: vedi "Testo integrale diviso" sotto)
 
 # 7. conteggi e file finali
 sapd-review counts
@@ -109,6 +110,44 @@ sapd-review export prisma results/prisma_counts.csv
 sapd-review export extraction results/extraction_sheet.csv
 sapd-review export bibliography results/included.bib
 ```
+
+### Testo integrale diviso tra le revisori
+
+Con molti testi da leggere, ogni articolo può essere letto da una sola revisora, tranne un campione
+letto da entrambe su cui si calcola il kappa. La divisione si dà con `assign` **prima** di cominciare
+la fase:
+
+```bash
+# divisione riproducibile: metà a testa, bilanciata per editore, campione del 10% (seme fisso)
+python scripts/assegna_ft.py exports/inclusi_ft.csv docs/m3/assegnazione_ft.csv
+sapd-review assign --stage ft --from-file docs/m3/assegnazione_ft.csv
+
+# un foglio Excel di lettura per revisora: decisione ed estrazione (serve openpyxl, vedi scripts/requirements.txt)
+python scripts/fogli_lettura_ft.py exports/inclusi_ft.csv docs/m3/assegnazione_ft.csv exports
+
+# i fogli compilati si caricano così come sono, in .xlsx (o salvati in CSV)
+sapd-review screen --from-file exports/Lettura_testo_integrale_R1_Francesca.xlsx --reviewer R1 --stage ft
+sapd-review screen --from-file exports/Lettura_testo_integrale_R2_Annalaura.xlsx --reviewer R2 --stage ft
+sapd-review kappa --stage ft            # solo sugli articoli letti da entrambe
+sapd-review disagreements --stage ft    # solo sugli articoli letti da entrambe
+sapd-review resolve R00042 --stage ft --exclude NO_RESULTS --note "..."
+
+# foglio di estrazione con i valori presi dai fogli di lettura
+sapd-review export extraction results/extraction_sheet.csv \
+    --sheet R1 exports/Lettura_testo_integrale_R1_Francesca.xlsx \
+    --sheet R2 exports/Lettura_testo_integrale_R2_Annalaura.xlsx
+```
+
+Il file di `assign` ha le colonne `record_id` e `reviewers` (`R1`, `R2` oppure `R1+R2`) e va in
+`review/assignments.json`. In una fase divisa:
+
+- un articolo letto da una sola revisora prende la sua decisione come consenso;
+- solo le revisori assegnate possono decidere un articolo;
+- gli articoli letti da entrambe seguono le regole di sempre (accordo o `resolve`) e sono gli unici
+  usati per il kappa e per l'elenco dei disaccordi;
+- la divisione non si può più cambiare dopo la prima decisione della fase;
+- nel foglio di estrazione, un articolo letto da entrambe prende i valori della prima revisora che
+  l'ha incluso.
 
 Regole che lo strumento fa rispettare:
 
@@ -121,8 +160,12 @@ Regole che lo strumento fa rispettare:
 - un errore in un file o in una riga ferma il comando e **non salva nulla**; il comando termina con codice 1.
 - i fogli di selezione e di estrazione usano il punto e virgola e la codifica UTF-8 con BOM, quindi si
   aprono con un doppio clic in Excel con le impostazioni italiane; salvateli con *Ctrl+S* lasciandoli in
-  formato CSV. `screen --from-csv` legge sia `;` sia `,`, sia *CSV UTF-8* sia *CSV* di Excel, e accetta i
-  codici dei motivi anche in minuscolo.
+  formato CSV. `screen --from-csv` (o `--from-file`) legge sia `;` sia `,`, sia *CSV UTF-8* sia *CSV* di
+  Excel, sia i file `.xlsx` (il primo foglio con le colonne richieste), accetta la colonna dell'id come
+  `record_id` o `id` e i codici dei motivi anche in minuscolo;
+- su Windows, in una cartella sincronizzata da OneDrive, la scrittura di un file del progetto viene
+  ritentata per qualche secondo; se il file resta bloccato il comando si ferma senza salvare nulla e
+  chiede di sospendere la sincronizzazione.
 
 ## Riprodurre i risultati
 
@@ -138,6 +181,7 @@ Per rigenerarli basta rilanciare il passo 7: gli stessi file danno sempre gli st
 | `records.json` | i record unici dopo la deduplicazione (i selezionati); non va su GitHub |
 | `duplicates.json` | ogni record tolto, con il record tenuto, il criterio (`doi` o `title`) e il punteggio |
 | `decisions.json` | ogni decisione, per revisore e fase, con la storia delle modifiche e le note |
+| `assignments.json` | solo per una fase divisa: chi legge ogni articolo (`R1`, `R2` o entrambe) |
 
 ## Test
 
@@ -149,18 +193,25 @@ Ci sono test unitari per importazione, deduplicazione, stati di selezione, kappa
 e test di integrazione che eseguono l'intera catena su tre piccoli file scritti a mano (`tests/data`),
 con conteggi verificati a mano: 9 record identificati, 3 duplicati, 6 selezionati, kappa = 0,3333, 1 incluso.
 Un altro test aggiunge un file XML di arXiv (`tests/data/arxiv.xml`): 12 identificati, 5 duplicati, 7 unici.
+I test della fase divisa (`tests/test_divided_stage.py`) seguono la stessa catena con un foglio `.xlsx`
+e un CSV di lettura fino al foglio di estrazione; `tests/test_xlsx_store.py` prova la lettura dei file
+`.xlsx` e i nuovi tentativi di scrittura quando un file è bloccato.
 
 ## Elenchi provvisori della M2
 
 Dopo aver risolto i disaccordi della fase ta, si crea l'elenco dei record ammessi al testo integrale:
 
+```bash
 python -m sapd_review export screening exports/inclusi_ft.csv --reviewer R1 --stage ft
+```
 
-Lo script scripts/censimento_m2.py cerca nei titoli e negli abstract di quei record i nomi di reti, dispositivi, dataset e metriche con espressioni regolari fisse e scrive i file CSV in docs/m2.
+Lo script `scripts/censimento_m2.py` cerca nei titoli e negli abstract di quei record i nomi di reti, dispositivi, dataset e metriche con espressioni regolari fisse e scrive i file CSV in `docs/m2`.
 
+```bash
 python scripts/censimento_m2.py exports/inclusi_ft.csv docs/m2
+```
 
-Il file exports/inclusi_ft.csv contiene gli abstract e non è su GitHub.
+Il file `exports/inclusi_ft.csv` contiene gli abstract e non è su GitHub.
 
 ## Struttura delle cartelle
 
@@ -175,20 +226,25 @@ sapd_review/
   selection/
     states.py            ScreeningState, ToEvaluate, Included, Excluded (State)
     decision.py          Decision (contesto dello State), Stage
-    selection.py         Selection: consenso, disaccordi, fasi
+    selection.py         Selection: consenso, disaccordi, fasi, fase divisa tra le revisori
   kappa.py               KappaCalculator
   counts.py              PrismaCounter, PrismaCounts
   exporters.py           Exporter e sottoclassi (Template Method)
   store.py               ProjectStore: lettura e scrittura dei file JSON
+  xlsx.py                lettura dei fogli Excel (.xlsx) con la sola libreria standard
   settings.py            Settings: lettura e controllo di settings.json
   default_settings.json  impostazioni predefinite
   record.py              Record, il modello comune
   errors.py              gli errori dello strumento
 tests/                   test pytest e file di esempio
 queries/                 le quattro stringhe di ricerca, gli URL dell'API di arXiv e il registro delle ricerche
-docs/                    guida allo screening, risoluzioni dei disaccordi (risoluzioni_ta.csv) ed elenchi provvisori della M2 (docs/m2/)
-review/                  file del progetto di revisione: settings.json, imports.json, duplicates.json, decisions.json
-scripts/                 censimento_m2.py: elenchi provvisori dell'Allegato B
+docs/                    guida allo screening, risoluzioni dei disaccordi (risoluzioni_ta.csv), elenchi provvisori
+                         della M2 (docs/m2/) e divisione della lettura del testo integrale (docs/m3/)
+review/                  file del progetto di revisione: settings.json, imports.json, duplicates.json,
+                         decisions.json, assignments.json
+scripts/                 censimento_m2.py (elenchi provvisori dell'Allegato B), assegna_ft.py (divisione del
+                         testo integrale), fogli_lettura_ft.py (fogli Excel di lettura) e requirements.txt
+results/                 file finali: conteggi PRISMA, foglio di estrazione, bibliografia (passo 7)
 ```
 
 ## Note e limiti

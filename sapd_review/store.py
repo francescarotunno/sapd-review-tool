@@ -7,6 +7,7 @@ project/
   records.json      the unique records after deduplication
   duplicates.json   every removed record, with the kept record and the criterion
   decisions.json    every screening decision, with its history
+  assignments.json  for a stage divided between the reviewers, who reads each record
 """
 
 from __future__ import annotations
@@ -14,12 +15,36 @@ from __future__ import annotations
 import json
 import os
 import tempfile
+import time
 from pathlib import Path
 
 from .errors import ReviewError
 from .record import Record
 from .dedup import Duplicate
 from .selection import Decision
+
+
+REPLACE_ATTEMPTS = 6
+
+
+def _replace(tmp: str, path: Path) -> None:
+    """os.replace, tried again for a few seconds when Windows refuses it.
+
+    In a folder synchronised by OneDrive (or scanned by an antivirus) the
+    target file can be held open for a moment, and the rename then fails with
+    PermissionError (WinError 5). Waiting a little is usually enough.
+    """
+    for attempt in range(1, REPLACE_ATTEMPTS + 1):
+        try:
+            os.replace(tmp, path)
+            return
+        except PermissionError as exc:
+            if attempt == REPLACE_ATTEMPTS:
+                raise ReviewError(
+                    f"cannot write {path}: the file is in use by another program. "
+                    f"If the folder is synchronised by OneDrive, pause the "
+                    f"synchronisation and run the command again") from exc
+            time.sleep(0.2 * attempt)
 
 
 def write_text_atomic(path: Path, text: str) -> None:
@@ -30,7 +55,7 @@ def write_text_atomic(path: Path, text: str) -> None:
     try:
         with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as handle:
             handle.write(text)
-        os.replace(tmp, path)
+        _replace(tmp, path)
     except BaseException:
         if os.path.exists(tmp):
             os.remove(tmp)
@@ -38,7 +63,7 @@ def write_text_atomic(path: Path, text: str) -> None:
 
 
 class ProjectStore:
-    FILES = ("imports", "imported", "records", "duplicates", "decisions")
+    FILES = ("imports", "imported", "records", "duplicates", "decisions", "assignments")
 
     def __init__(self, folder: Path):
         self.folder = Path(folder)
@@ -104,3 +129,9 @@ class ProjectStore:
 
     def save_decisions(self, decisions: list[Decision]) -> None:
         self._save("decisions", [d.to_dict() for d in decisions])
+
+    def load_assignments(self) -> dict[str, dict[str, list[str]]]:
+        return self._load("assignments", {})
+
+    def save_assignments(self, assignments: dict[str, dict[str, list[str]]]) -> None:
+        self._save("assignments", assignments)

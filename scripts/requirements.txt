@@ -1,0 +1,2 @@
+# Only for scripts/fogli_lettura_ft.py (the tool itself uses only the standard library)
+openpyxl==3.1.5

@@ -104,6 +104,8 @@ class ScreeningSheetExporter(Exporter):
             raise ExportError(f"unknown reviewer '{self.reviewer}'")
         rows = []
         for rid in data.selection.in_scope(self.stage):
+            if self.reviewer not in data.selection.reviewers_for(rid, self.stage):
+                continue  # a divided stage: this record is read by the other reviewer
             record = data.record(rid)
             state = data.selection.state_of(rid, self.reviewer, self.stage)
             decision = {"included": "include", "excluded": "exclude"}.get(state.name, "")
@@ -121,12 +123,18 @@ class ScreeningSheetExporter(Exporter):
 class ExtractionSheetExporter(Exporter):
     """CSV with one row per included study and the fields of the extraction form.
 
-    The bibliographic fields are filled in; the others are left for the
-    reviewers, who write 'not stated' when the paper does not give a value.
+    The bibliographic fields are filled in from the records. The others come
+    from the values given (taken from the reviewers' reading sheets) or are
+    left empty for the reviewers, who write 'not stated' when the paper does
+    not give a value.
     """
 
-    def __init__(self, fields: list[str]):
+    BIBLIOGRAPHIC = ("id", "authors_year", "venue", "doi", "type")
+
+    def __init__(self, fields: list[str], values: dict[str, dict[str, str]] | None = None):
         self.fields = fields
+        self.values = values or {}
+        self.empty_cells = 0
 
     def collect(self, data: ReviewData) -> list[dict]:
         rows = []
@@ -138,7 +146,11 @@ class ExtractionSheetExporter(Exporter):
                      "venue": record.venue or "not stated",
                      "doi": record.doi or "not stated",
                      "type": "preprint" if record.is_preprint else "peer-reviewed"}
-            rows.append({name: known.get(name, "") for name in self.fields})
+            filled = self.values.get(record.id, {})
+            rows.append({name: known[name] if name in known else filled.get(name, "")
+                         for name in self.fields})
+        self.empty_cells = sum(1 for row in rows for name in self.fields
+                               if name not in self.BIBLIOGRAPHIC and not row[name])
         return rows
 
     def format(self, rows: list[dict]) -> str:
