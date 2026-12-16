@@ -1,0 +1,33 @@
+﻿dataset;record;licenza;fonte_licenza;stato;record_id
+COCO;31;"annotazioni CC BY 4.0; immagini soggette ai termini d'uso di Flickr";https://cocodataset.org/#termsofuse;verificata (M2);R00114, R00191, R00210, R00218, R00225, R00287, R00404, R00438, R00459, R00466, R00475, R00483, R00495, R00613, R00618, R00644, R00654, R00673, R00705, R00707, R00731, R00758, R00780, R00807, R00854, R00874, R00879, R00880, R00889, R01398, R01422
+Cityscapes;12;licenza propria: solo uso non commerciale, registrazione obbligatoria;https://www.cityscapes-dataset.com/license/;verificata (M2);R00023, R00156, R00351, R00455, R00473, R00487, R00532, R00694, R00762, R00774, R00803, R00837
+PASCAL VOC;5;immagini soggette ai termini d'uso di Flickr;http://host.robots.ox.ac.uk/pascal/VOC/;verificata (M2);R00210, R00396, R00475, R00831, R01422
+Roboflow (raccolte pubbliche);5;da verificare nel testo integrale;;da verificare;R00071, R00183, R00354, R00777, R00879
+WOTR (Walking On The Road);5;da verificare nel testo integrale;;da verificare;R00123, R00277, R00716, R00771, R01041
+KITTI;4;CC BY-NC-SA 3.0;https://www.cvlibs.net/datasets/kitti/;verificata (M2);R00388, R00666, R00879, R01483
+GTA5 / SYNTHIA (sintetici);3;"SYNTHIA: CC BY-NC-SA 3.0; GTA5: licenza non dichiarata (immagini da videogioco)";"http://synthia-dataset.net; https://arxiv.org/abs/2109.04813 (appendice S4)";parziale;R00532, R00774, R00803
+IODR (oggetti al chiuso);3;da verificare nel testo integrale;;da verificare;R00043, R00163, R00673
+TrueSight;3;da verificare nel testo integrale;;da verificare;R00247, R00473, R00478
+CamVid;2;nessuna licenza dichiarata sul sito ufficiale;http://mi.eng.cam.ac.uk/research/projects/VideoRec/CamVid/;non dichiarata;R00532, R00694
+Kaggle (raccolte pubbliche);2;da verificare nel testo integrale;;da verificare;R00028, R00777
+NYU Depth v2;2;da verificare nel testo integrale;;da verificare;R00478, R00907
+Open Images;2;"annotazioni CC BY 4.0; immagini indicate come CC BY 2.0";https://github.com/openimages/dataset;verificata (M2);R00212, R00613
+SUN RGB-D;2;da verificare nel testo integrale;;da verificare;R00199, R00582
+TBRSD / TI-Cityscapes (termici);2;da verificare nel testo integrale;;da verificare;R00487, R00531
+VIDVIP;2;da verificare nel testo integrale;;da verificare;R00033, R00679
+BDD100K;1;BDD100K License: uso educativo, di ricerca e senza scopo di lucro (testo di tipo BSD);https://doc.bdd100k.com/license.html;verificata;R00644
+DIODE;1;da verificare nel testo integrale;;da verificare;R00907
+FLIR (termico);1;Teledyne FLIR Non-Commercial Image Dataset License: ricerca e sviluppo non commerciale, con registrazione;https://flir.ca/oem/adas/adas-dataset-agree;verificata;R00716
+IndoNav;1;da verificare nel testo integrale;;da verificare;R00941
+MSSP;1;da verificare nel testo integrale;;da verificare;R00852
+Mapillary;1;Mapillary Vistas: CC BY-NC-SA 4.0 (immagini della piattaforma Mapillary: CC BY-SA 4.0);"https://arxiv.org/abs/2302.02790 (sez. E, Vistas); https://wiki.openstreetmap.org/wiki/Mapillary (immagini)";verificata;R00690
+MicroVision;1;da verificare nel testo integrale;;da verificare;R01472
+NavAble;1;da verificare nel testo integrale;;da verificare;R01474
+PEDESTRIAN (egocentrico);1;da verificare nel testo integrale;;da verificare;R01423
+PMMA;1;da verificare nel testo integrale;;da verificare;R01444
+ROD (Real-time Obstacle Detection);1;da verificare nel testo integrale;;da verificare;R01421
+SETW (Easy-to-Walk);1;da verificare nel testo integrale;;da verificare;R00666
+SafeWalkBD;1;da verificare nel testo integrale;;da verificare;R00879
+SideGuide;1;da verificare nel testo integrale;;da verificare;R00754
+SurDis;1;da verificare nel testo integrale;;da verificare;R00786
+TPO-Dataset;1;da verificare nel testo integrale;;da verificare;R01051
