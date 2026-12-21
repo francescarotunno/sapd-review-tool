@@ -213,6 +213,23 @@ python scripts/censimento_m2.py exports/inclusi_ft.csv docs/m2
 
 Il file `exports/inclusi_ft.csv` contiene gli abstract e non è su GitHub.
 
+## Tabelle di sintesi della M3
+
+Lo script `scripts/sintesi_m3.py` legge il foglio di estrazione e le decisioni del progetto e scrive
+in `docs/m3/sintesi` le prime tabelle di sintesi per RQ1–RQ3, la matrice decisionale e l'elenco dei
+testi integrali esclusi. Le categorie (famiglie di reti, dispositivi, dataset, categorie di ostacolo,
+metriche, prove con utenti) sono assegnate con espressioni regolari fisse sui campi del foglio; i casi
+in cui sbagliano sono corretti a mano nello script, ciascuno con il motivo. Le licenze dei dataset
+verificate sulle pagine ufficiali sono in `docs/m3/licenze_dataset.csv`, i parametri e le licenze delle
+reti della matrice in `docs/m3/reti_candidate.csv`.
+
+```bash
+python scripts/sintesi_m3.py
+```
+
+Con il file `exports/inclusi_ft.csv` (che non è su GitHub) l'elenco degli esclusi contiene anche
+autore, anno, titolo e DOI; senza, solo l'id e il motivo. Lo script usa solo la libreria standard.
+
 ## Struttura delle cartelle
 
 ```
@@ -238,12 +255,15 @@ sapd_review/
   errors.py              gli errori dello strumento
 tests/                   test pytest e file di esempio
 queries/                 le quattro stringhe di ricerca, gli URL dell'API di arXiv e il registro delle ricerche
-docs/                    guida allo screening, risoluzioni dei disaccordi (risoluzioni_ta.csv), elenchi provvisori
-                         della M2 (docs/m2/) e divisione della lettura del testo integrale (docs/m3/)
+docs/                    protocollo (v3, v4, v5), guida allo screening, risoluzioni dei disaccordi
+                         (risoluzioni_ta.csv), elenchi provvisori della M2 (docs/m2/); per la M3 (docs/m3/):
+                         divisione della lettura, licenze dei dataset, reti candidate, tabelle di sintesi
+                         (docs/m3/sintesi/), stato di avanzamento e allegato B
 review/                  file del progetto di revisione: settings.json, imports.json, duplicates.json,
                          decisions.json, assignments.json
-scripts/                 censimento_m2.py (elenchi provvisori dell'Allegato B), assegna_ft.py (divisione del
-                         testo integrale), fogli_lettura_ft.py (fogli Excel di lettura) e requirements.txt
+scripts/                 censimento_m2.py (elenchi provvisori della M2), assegna_ft.py (divisione del
+                         testo integrale), fogli_lettura_ft.py (fogli Excel di lettura), sintesi_m3.py
+                         (tabelle di sintesi della M3) e requirements.txt
 results/                 file finali: conteggi PRISMA, foglio di estrazione, bibliografia (passo 7)
 ```
 

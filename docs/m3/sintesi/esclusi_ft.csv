@@ -1,0 +1,156 @@
+﻿record_id;motivo;lettura;nota;primo_autore;anno;titolo;doi
+R00002;TOPIC;R2;;Ferreira A.A.;2026;Modular Smart Glasses for Real-Time Obstacle Detection in Blind Navigation;10.1109/miot.2025.3643746
+R00004;TOPIC;R2;;Nutakki C.S.;2025;A Comparative Analysis of Object Detection Models for Assistive Navigation in Dynamic Environments;10.1049/icp.2025.2613
+R00007;NO_RESULTS;R2;;Dhivya P.;2026;Edge-AI and Multimodal Sensor Fusion-Based Smart Stick for Visually Impaired Individuals with Real-Time Obstacle Detection;10.1109/iciccs67901.2026.11502917
+R00008;TOPIC;R1;;Swathi A.;2026;Stepsense AI: A Self-Powered Haptic Navigation System for Enhanced Spatial Awareness;10.1109/icosec70158.2026.11735790
+R00010;NO_RESULTS;R2;;Maestre A.P.;2026;Off-line visual AI agent on NVIDIA Jetson Orin Nano;10.1049/icp.2026.1959
+R00013;NO_RESULTS;R2;;Kumar S.;2026;VirtualCane: Navigation Using Object Detection and Facial Identification for Visually Challenged;10.1109/iccisd69924.2026.11732023
+R00014;NO_RESULTS;R1;;Ashwin K.B.;2026;Enhanced Navigational & Operational Vision-Assistive Hardware with Raspberry Pi;10.1109/icauc68182.2026.11440969
+R00018;NOT_RETRIEVED;R1;;Mohod P.;2026;Vision-Based Embedded System for Visually Impaired Users;10.1007/978-981-95-3486-9_34
+R00020;TOPIC;R1;;Pedamallu U.G.;2025;Intelligent Assistive Stick for the Visually Impaired and Elderly;10.1109/iceteg66194.2025.11472986
+R00023;TOPIC;R2;;Wei Z.;2026;Progressive Optimization and Integration Methods for Semantic Segmentation of Small Targets in Urban Scenes;10.1109/cnml68938.2026.11452974
+R00026;NOT_RETRIEVED;R1;;Al Ali H.;2026;NavAssist: On-Device Voice-Guided Object Navigation for Visually Impaired Users;10.1007/978-3-032-29558-3_15
+R00033;NOT_RETRIEVED;R2;;Hernández Flores A.Y.;2025;Adaptation of Object Detection Models Using Transfer Learning for Navigation in Urban Environments;10.1007/978-3-032-08704-1_21
+R00035;TOPIC;R1;;Carranza H.S.;2026;Implementation of a Powered Visual Perception System for Real-Time Obstacle Classification and Spatial Navigation for People with Visual Impairments;10.1109/icecet65726.2026.11633058
+R00036;NO_RESULTS;R2;;Jebaranjani B.;2025;YOLOv7-Based Intelligent System for Real-Time Object Detection and Assistive Navigation in Smart Accessibility Solutions using NLP Feedback (YOLO-AI);10.1109/iccpct65132.2025.11176785
+R00039;NO_RESULTS;R2;;Yang C.-H.;2025;Guide Robot Based on Image Processing and Path Planning;10.3390/machines13070560
+R00042;NOT_RETRIEVED;R1;;Ampavathi A.;2025;Foresight-Empowering Vision and Security with CV using YOLOV8N Algorithm;
+R00043;NO_RESULTS;R1;;Talaat F.M.;2025;Intelligent wearable vision systems for the visually impaired in Saudi Arabia;10.1007/s00521-025-10987-z
+R00045;NO_RESULTS;R1;;Faisal M.;2025;SightNavigator: AI-Powered Smart Glasses to Enable Independent Shopping for Visually Impaired Individuals;10.1109/isas66241.2025.11101957
+R00046;NO_RESULTS;R2;;Wang Y.;2025;A Multi-Modal Portable Guide System Based on The Raspberry Pi Platform;10.1109/eeice65049.2025.11033700
+R00055;TOPIC;R1;;Shafique S.;2025;Enhancing Mobility for the Blind: An AI-Powered Bus Route Recognition System;10.3390/a18100616
+R00056;NOT_RETRIEVED;R1;;Choi H.;2026;VHCx Loss: Improving Bounding-Box Regression for Thin-Vertical Objects in YOLOv8s-based Autonomous Delivery Robots;10.1109/icras70064.2026.11717986
+R00060;NO_RESULTS;R1;;Sharma S.;2025;Smart Wearable for Real-Time Object Detection and Assistive Navigation;10.1109/csitss67709.2025.11295712
+R00062;NO_RESULTS;R2;;Zeineddin H.A.;2025;PERCEVO: AI-powered Smart Cane with Dynamic Object Recognition to Support People with Disabilities;10.1109/wids-psu64963.2025.00029
+R00065;TOPIC;R1;;Mata-Fuentes A.V.;2026;Development of an Intelligent Cane System for Obstacle Detection;10.1109/cce72160.2026.11735010
+R00068;NO_RESULTS;R1+R2;;Volkov K.D.;2026;Real-Time Semantic Modeling of Pedestrian Zones Using a Modified U-Net for Autonomous Navigation;10.1109/smartindustrycon68821.2026.11492869
+R00075;NO_RESULTS;R1;;Praveena R.;2026;A Deep Learning-Driven Assistive Vision Framework for the Visually Impaired using YOLOv5 and Pyttsx3;10.1109/i5cps67958.2026.11452622
+R00083;NO_RESULTS;R1;;Nasabeh S.;2026;Collective intelligence in adaptive IoT-based assistive technologies for visually impaired users in indoor environments;10.1016/j.iot.2026.102070
+R00104;NOT_RETRIEVED;R1+R2;;Chen Y.;2025;NavigateSense: A multi-modal smart blind cane system with deep learning for enhanced environmental perception and mobility assistance;10.1117/12.3082704
+R00106;TOPIC;R2;;Maheswaran D.;2026;Design and Development of an Integrated Wearable Navigation Device for Outdoor Mobility;10.1109/iccids69108.2026.11407723
+R00114;TOPIC;R2;;Rajeswari S.S.;2025;A Comparative Study on Machine Learning Models for Currency and Object Detection;10.1109/siscon66686.2025.11409237
+R00118;NOT_RETRIEVED;R2;;Channawar R.;2026;VisionGuide: Empowering Independence for the Visually Impaired;10.1007/978-3-032-02949-2_31
+R00119;NOT_RETRIEVED;R1;;Pinos E.;2025;Electronic Aid System for Detection f Obstacles at Head and Trunk Height Visually Impaired Individuals: Design and Implementation;10.1007/978-3-031-88064-3_15
+R00125;TOPIC;R2;;Navas J.;2026;Smart Object Detection Glove for Visually Impaired Users Using Ultrasonic Sensing and Embedded Machine Learning;10.1109/iciet70550.2026.11712752
+R00132;NOT_RETRIEVED;R2;;Gal O.;2026;Empowering Accessibility: Application for Individuals with Visual Impairment;10.1007/978-3-032-07109-5_6
+R00133;TOPIC;R2;;Chaudhary A.;2026;VAVI: Virtual Assistant for Visually Impaired;10.1109/ic2pct68894.2026.11584488
+R00146;NO_RESULTS;R1;;Sowmya;2026;Guiding Light Beyond sight: AI Powered Object Detection for Blind Navigation;10.1109/aide69088.2026.11544642
+R00147;NOT_RETRIEVED;R1;;Karthika D.;2026;An Intelligent Sequential Navigation Framework for Obstacle Progression Analysis and Risk-Aware Assistive Guidance for Visually Impaired Individuals;
+R00153;TOPIC;R2;;Shobiry A.K.F.;2026;Accuracy versus Calibration Trade-offs in Class Imbalance Handling for YOLO-Based Object Detection;10.1109/gtsd70918.2026.11722385
+R00155;NO_RESULTS;R1;;Das S.;2025;Integrating Deep Learning-Based Object Detection into Assistive Systems for Dynamic Accessibility Challenges;10.1109/sisimpact67725.2025.11439520
+R00156;TOPIC;R2;;Wang W.;2025;YOLO-Extreme: Obstacle Detection for Visually Impaired Navigation Under Foggy Weather;10.3390/s25144338
+R00157;NOT_RETRIEVED;R2;;Shirley C.P.;2026;Image Capturing for Visually Impaired People using Machine Learning;
+R00158;NOT_RETRIEVED;R1;;Kwon H.;2026;NPU-based Real-Time Obstacle Detection of Guide Dog Robots for the Visually Impaired;10.1109/icras70064.2026.11717980
+R00163;NOT_RETRIEVED;R1;;Afif M.;2025;Deep embedded lightweight CNN network for indoor objects detection on FPGA;10.1016/j.jpdc.2025.105085
+R00165;NOT_RETRIEVED;R1;;Kanchana K.;2025;Image Processing Smart Glasses for Visually Impaired;10.1201/9781003661917-37
+R00168;NO_RESULTS;R2;;Marquez-Carpintero L.;2026;AIDEN: Design and Pilot Study of an AI Assistant for the Visually Impaired;10.1109/access.2026.3695287
+R00171;NO_RESULTS;R2;;Lakshmi Raghupathy B.;2025;VisionAid: Enhancing Accessibility for the Visually Impaired with YOLO and gTTS;10.1109/icvadv63329.2025.10961199
+R00172;TOPIC;R1;;Sou S.-I.;2026;Multi-sensor fusion for user matching and continuous tracking leveraging camera handover in surveillance systems;10.1007/s00521-026-12119-7
+R00182;NO_RESULTS;R1;;Chmaisseni M.;2025;AI-Powered Navigation Assistance for the Visually Impaired;10.1109/actea66485.2025.11189900
+R00183;TOPIC;R2;;Roji A.;2026;CASPER-NAR: Context-Aware Object Detection with Smart Voice Narration;10.1109/icmlas67792.2026.11483700
+R00184;NO_RESULTS;R2;;Ishwarya S.;2026;AI-Powered Assistive System for Visually Impaired People;10.1109/ickecs70176.2026.11527560
+R00191;NO_RESULTS;R1;;Natarajan I.;2025;Enhanced Spatial Awareness Enhanced Through Smart AI Glasses;10.1109/iciss63372.2025.11076231
+R00193;TOPIC;R2;;Sarbout I.;2026;From synthetic navigation data to real-world mobility cues: Reinforcement learning for sensory substitution in visual impairment;10.1016/j.array.2026.100861
+R00194;NOT_RETRIEVED;R1;;Khaneja A.;2026;A Real-Time Assistive Vision System using YOLOv5;
+R00196;NO_RESULTS;R2;;Varsha C.S.;2025;Voice Enabled Reading Assistance for Visually Impaired;10.1109/iccies63851.2025.11032424
+R00198;NO_RESULTS;R2;;Narendra L.;2025;Smart Glasses with Voice Assistance and GPS for Independent Mobility of the Blind People;10.1109/iceccc65144.2025.11064275
+R00214;NO_RESULTS;R2;;Kothapalli D.;2025;Real-Time Obstacle Detection and Audio Navigation for the Visually Impaired Using YOLO;10.1109/icerect65215.2025.11376185
+R00215;NO_RESULTS;R1;;Reddy T.A.;2026;Hybrid Navigation Framework with Computer Vision and GPS for Visually Impaired Users;10.1109/icssit69151.2026.11656532
+R00218;NOT_RETRIEVED;R2;;Sanjay S.;2026;VisionAid: A Real-Time System for Object Detection, Text Reading, and Voice Alerts for Visually Impaired Individuals;10.1007/978-3-032-06253-6_6
+R00220;TOPIC;R1;;Gao J.;2026;Portable Amblyopia Assistance System Based on GRC-YOLO and Depth Camera;10.1109/access.2026.3656243
+R00230;NO_RESULTS;R1+R2;disaccordo in lettura: escluso secondo la regola concordata;Ashvitha S.;2026;Assistive System for Visually Impaired People using Artificial Intelligence;10.1109/icsedis68157.2026.11518134
+R00257;TOPIC;R2;;Gugulothu S.S.;2025;Smart Low-Light Outdoor Object Detection System based on YOLOv10 for Visual Aid;10.1109/icscds65426.2025.11167768
+R00280;TOPIC;R2;;Islam M.A.;2025;An AI-IoT Based Smart Wheelchair with Gesture-Controlled Mobility, Deep Learning-Based Obstacle Detection, Multi-Sensor Health Monitoring, and Emergency Alert System;10.1109/compas67506.2025.11381815
+R00287;NOT_RETRIEVED;R1;;Rahman M.M.;2026;IoT Based Navigation and Safety System for Visually Impaired Person;10.1007/978-3-032-15764-5_18
+R00288;NOT_RETRIEVED;R1;;Liu R.;2026;Improving outdoor navigation for people with blindness using an AI-driven smartphone application and personalized audio guidance;10.1038/s41551-026-01772-x
+R00291;TOPIC;R2;;Wen H.;2026;Small Object Detection in Non-Stationary Scenes for Visually Impaired Crossing Assistance;10.1109/icaace69793.2026.11508858
+R00292;NO_RESULTS;R1+R2;disaccordo in lettura: escluso secondo la regola concordata;Saroja V.;2025;YOLOv5-Driven Depth-Aware Obstacle Detection Framework for Visually Impaired Mobility Support;10.1109/icicis65613.2025.11371194
+R00298;NO_RESULTS;R1+R2;;Aggarwal S.;2025;Face Recognition and Navigation Aid for the Visually Impaired;10.1109/iceti4t63625.2025.11132205
+R00316;TOPIC;R2;;Gayitri H.M.;2025;ML-Based Multimodal Assistive Robotic Navigator: A Voice-Enabled Communication and Path-Adaptive Line Follower for Visually Impaired Mobility Support;10.1109/iceteg66194.2025.11473261
+R00319;NOT_RETRIEVED;R1+R2;;Natesh M.;2025;Free Space Detection in Medical Image Analysis for Visually Impaired Using Histogram Equalization and Adaptive Region Growing;10.1201/9781003617013-11
+R00320;NO_RESULTS;R2;;Gomathi K.;2025;Automatic Obstacle Detection Stick For Blind People;10.1109/iceamst67459.2025.11336083
+R00321;NO_RESULTS;R2;;Singh L.;2026;BUDDY: Blind-Assistive Utility for Object Detection, Distance Estimation, and Voice Feedback;10.1109/epdmc67535.2026.11496551
+R00328;NOT_RETRIEVED;R2;;Li W.;2026;TactPav: A Vision-Language Annotated Multi-modal Dataset for Tactile Paving Navigation;10.1007/978-981-95-5761-5_27
+R00330;NO_RESULTS;R1+R2;;Gnanesh Charlin A.;2026;A Real-Time Multi-Modal Assistive System for the Visually Impaired Using Computer Vision;10.1109/iciccs67901.2026.11502716
+R00335;NOT_RETRIEVED;R2;;Kumari N.;2026;Navhelp: A Navigation Help Model for Visually Impaired People Using Computer Vision;10.1007/978-3-032-08859-8_19
+R00336;NOT_RETRIEVED;R2;;Nasabeh S.S.;2025;Empowering Visual Navigation: A Deep-Learning Solution for Enhanced Accessibility and Safety Among the Visually Impaired;10.1007/978-981-96-0573-6_25
+R00337;NOT_RETRIEVED;R1;;Bougheloum L.;2026;Indoor Navigation System with Room-Aware Object Detection and Localization for Visually Impaired Assistance;10.1080/10447318.2026.2688494
+R00339;TOPIC;R2;;Durai Murugan A.;2026;Iot - Enabled Wearable Smart System to Support the Visually Challenged People;10.1109/icietsd68684.2026.11584638
+R00348;NO_RESULTS;R2;;Lian Y.;2026;LuminGuide: A Multi-Modal Wearable Assistive System for Bus Navigation and Boarding Assistance for Blind and Low-Vision Users;10.1145/3829918.3829946
+R00349;NOT_RETRIEVED;R2;;Sai K.M.;2026;DRISHTI: A Low-Cost Wearable Visual Navigation Assistant Using ESP32-CAM and BLE-Based Smartphone TTS;10.1007/978-3-032-26905-8_34
+R00351;NO_RESULTS;R1+R2;disaccordo in lettura: escluso secondo la regola concordata;Kondaveti R.;2026;Context-Aware Real-Time Assistive Navigation using Deep Learning and Voice Feedback for Complex Environments;10.1109/icesc70182.2026.11687149
+R00354;NO_RESULTS;R2;;Nanda P.;2026;AloT Smart Eyewear with Real-time Object and Audio Recognition for Visually Impaired Users;10.13052/jmm1550-4646.2212
+R00368;NO_RESULTS;R2;;Sathvig S.K.;2025;Assistance for Visually Impaired individuals using Artificial Intelligence and Natural Language Processing;10.1109/sceecs64059.2025.10941456
+R00376;NO_RESULTS;R2;;Mohamed M.S.;2026;An Integrated IoT-Enabled Smart Stick for Visually Impaired Navigation;10.14569/ijacsa.2026.0171083
+R00377;TOPIC;R2;;Padaki S.;2026;QML-Assisted Third Eye for the Visually Impaired: Real-Time Object Detection and Risk-Aware Audio Navigation;10.1109/icwite70404.2026.11764705
+R00381;NO_RESULTS;R2;;Chibambararaj N.;2026;An Embedded Vision and Ultrasonic Sensor Fusion Approach for Real-Time Assistive Navigation using Smart Glasses;10.1109/icima68728.2026.11564139
+R00392;NO_RESULTS;R2;;Huang M.;2025;Design and Implementation of an Intelligent Navigation System for the Visually Impaired Based on Multimodal Perception Fusion;10.1109/aeeca65693.2025.00084
+R00396;NOT_RETRIEVED;R2;;Duan Z.;2025;MSMD-YOLO: An Object Detection Network for Visually Impaired People with FPGA Acceleration;10.1007/978-981-96-9952-0_15
+R00402;NO_RESULTS;R1+R2;disaccordo in lettura: escluso secondo la regola concordata;Kiruthika D.;2026;Wearable AI Vision System for Object Detection and Voice Feedback Assistance;10.1109/icstem68144.2026.11735547
+R00405;TOPIC;R2;;Palogiannidis D.;2025;Real-Time Object Avoidance Algorithm Using Computer Vision for the Visually Impaired Through Audio Feedback;10.1109/stdh66836.2025.11227465
+R00417;NO_RESULTS;R1+R2;;Kral R.;2025;Low-Cost Multifunctional Assistive Device for Visually Impaired Individuals;10.1109/access.2025.3554366
+R00431;NO_RESULTS;R2;;Sivasundaram M.;2025;Voice-activated Chatbot for Visually Impaired Users to Detect Objects and Navigate in Real-Time;10.1109/iccies63851.2025.11032581
+R00437;NOT_RETRIEVED;R1;;Ciutacu T.-S.;2026;AI-Powered Virtual White Cane;10.1007/978-3-032-26214-1_4
+R00438;TOPIC;R2;;Nugraha G.F.;2026;TIA: Technology of Intelligent Assistant for Visually Impaired People;10.1109/icwt71445.2026.11751577
+R00449;NO_RESULTS;R2;;Priyadharshini A.;2025;Face and Obstacle Detection based Smart Glasses for Blind and Visually Impaired;10.1109/icacrs67045.2025.11324332
+R00454;NOT_RETRIEVED;R2;;Tui N.N.;2025;Road Object Detection for Visually Impaired People in Bangladesh;10.1007/978-981-97-3937-0_13
+R00476;NOT_RETRIEVED;R2;;Casado R.S.;2025;A new methodology for monocular depth estimation with attention mechanisms;10.1177/10692509241301587
+R00483;NOT_RETRIEVED;R1;;Cao K.;2025;Improved YOLOv8n obstacle detection algorithm for blind areas;10.1117/12.3092848
+R00487;TOPIC;R2;;Chen J.;2025;TherNet: Thermal Segmentation Network Harnessing Physical Properties;10.1109/tpami.2025.3598949
+R00495;NO_RESULTS;R2;;Kalpavi C.Y.;2025;Edge-Aware Vision Assistance: A Real-Time Transformer-Based Object Detection and Reading System for Visually Impaired Users;10.1109/ictct69201.2025.00046
+R00514;NOT_RETRIEVED;R1;;Wang W.;2024;YOLO-OD: Obstacle Detection for Visually Impaired Navigation Assistance;10.3390/s24237621
+R00515;NO_RESULTS;R2;;Rokhade K.S.;2024;Object Detection for Visually Impaired Using MobileNetV2 and YOLOv3 Models;10.1109/nmitcon62075.2024.10699012
+R00532;NOT_RETRIEVED;R2;;Olvera C.;2020;Multi-objective Evaluation of Deep Learning Based Semantic Segmentation for Autonomous Driving Systems;10.1007/978-3-030-35445-9_23
+R00563;NOT_RETRIEVED;R2;;Takefuji H.;2020;A proposal of walking support system for visually impaired people using stereo camera;10.24507/icicelb.11.07.691
+R00564;NOT_RETRIEVED;R2;;Chen Z.;2024;An Obstacle Detection Method for Visually Impaired People Based on Semantic Segmentation;10.1007/978-981-97-0885-7_3
+R00569;NOT_RETRIEVED;R1;;Rúbio T.R.P.M.;2020;A Semi-automatic Object Identification Technique Combining Computer Vision and Deep Learning for the Crosswalk Detection Problem;10.1007/978-3-030-62365-4_59
+R00582;NOT_RETRIEVED;R2;;Masal K.M.;2024;An integrated region proposal and spatial information guided convolution network based object recognition for visually impaired persons’ indoor assistive navigation;10.1080/13682199.2023.2230419
+R00585;NO_RESULTS;R1;;Savale V.;2025;VisionAid: A Smart Assistive Device for Both Navigation and Medication;10.1109/icoici65217.2025.11254430
+R00589;NO_RESULTS;R1;;Joshi S.;2023;A Machine Learning Approached Model to Identify the Object for Visually Impaired Person;10.1109/icpcsn58827.2023.00105
+R00598;NO_RESULTS;R2;;Thejaswi A.R.;2025;Smart Wearable Device for Enhanced Mobility and Safety of the Visually Impaired Person;10.1109/cosmic67569.2025.11380932
+R00618;NO_RESULTS;R1;;Khandewale A.H.;2020;Real time object detection for visually impaired person using tensor flow lite;10.18178/wcse.2020.06.025
+R00636;NOT_RETRIEVED;R2;;Gundewar P.P.;2020;Development of prototype for obstacle detection for visually impaired using defocus measure;
+R00638;NO_RESULTS;R2;;Mohanraj E.;2024;Vision Assist: Real-Time Guidance System;10.1109/icuis64676.2024.10866444
+R00644;TOPIC;R2;;Kambham S.P.;2024;Voice assistance to blind people by detection of surrounding objects, activities, and humans;10.1109/iccirt59484.2024.10921776
+R00651;NO_RESULTS;R2;;Arun M.R.;2025;AI Based Smart System to Empower and Assist Persons with Visual Impairment;10.1109/icecst66106.2025.11307518
+R00654;NO_RESULTS;R2;;Atiba S.T.;2020;Machine Vision Intelligent Travel Aid for the Visually Impaired (ITAVI) in Developing Countries*;10.1109/dese51703.2020.9450744
+R00657;NO_RESULTS;R2;;Murugaiyan B.;2025;Hands-Free Smart Glass for the Visually Impaired with Real-Time Obstacle Detection and Traffic Light Recognition;10.1109/icsadl65848.2025.10933450
+R00673;NOT_RETRIEVED;R1;;Said Y.;2023;Obstacle Detection System for Navigation Assistance of Visually Impaired People Based on Deep Learning Techniques;10.3390/s23115262
+R00690;TOPIC;R1;;Venkatesh G.M.;2021;Urban footpath image dataset to assess pedestrian mobility;10.1145/3475721.3484313
+R00699;NO_RESULTS;R2;;Singh A.;2024;Cultivating Navigational Autonomy in the Visually Impaired: A Novel Approach with VirtualEYE;10.1109/cai59869.2024.00081
+R00707;TOPIC;R2;;Bougheloum L.;2023;Real-time obstacle detection for visually impaired people using deep learning;10.1109/icspis60075.2023.10344272
+R00710;NO_RESULTS;R2;;Saroja V.;2025;An Optimized Deep Learning Approach for Obstacle Detection and Navigation Aid Using Enhanced YOLOv5;10.1109/icriset64803.2025.11252518
+R00730;NOT_RETRIEVED;R2;;Boussihmed A.;2024;An Intelligent Model for Detecting Obstacles on Sidewalks for Visually Impaired People;10.1007/978-3-031-48573-2_57
+R00731;NO_RESULTS;R2;;Chaudhary D.;2023;Assistive Object Recognition and Obstacle Detection System for the Visually Impaired Using YOLO;10.1109/confluence56041.2023.10048808
+R00757;NO_RESULTS;R2;;Li J.;2023;An AIoT-Based Assistance System for Visually Impaired People;10.3390/electronics12183760
+R00758;NOT_RETRIEVED;R1;;Lakshmi Kumari P.D.S.S.;2025;Empowering the Visually Impaired: YOLO V4 Object Detection with Distance Based Voice Guidance;10.1007/978-981-96-3372-2_46
+R00761;NO_RESULTS;R1+R2;disaccordo in lettura: escluso secondo la regola concordata;Ayush K.;2025;SafeRoute: A Survey on GPS-Guided Assistive Sticks for Enhanced Mobility and Safety;10.1109/icacrs67045.2025.11324314
+R00762;NOT_RETRIEVED;R2;;Huang X.;2022;LA-U2Net: Location-Aware U2Net for Salient Object Detection;10.1117/12.2623043
+R00765;TOPIC;R1+R2;;Zafar S.;2024;Advancement in Smart Cane Technology: Enhancing Mobility for the Visually Impaired Using ROS and LiDAR;10.1109/icrai62391.2024.10893984
+R00771;SOURCE_TYPE;R2;;Ali H.;2024;Street Navigation for Visual Impairment using CNN and Transformer Models;
+R00774;TOPIC;R2;;Khandelwal A.;2023;SegDA: Maximum Separable Segment Mask with Pseudo Labels for Domain Adaptive Semantic Segmentation;10.1109/iccvw60793.2023.00230
+R00775;NO_RESULTS;R2;;Saleem T.;2024;Reimagining Accessibility: Leveraging Deep Learning in Smartphone Applications to Assist Visually Impaired People Indoor Object Distance Estimation;10.4108/eetiot.6501
+R00779;NOT_RETRIEVED;R1;;Ramalingam D.;2020;Vision connect: A smartphone based object detection for visually impaired people;10.1007/978-3-030-37218-7_92
+R00786;NOT_RETRIEVED;R2;;Leong K.Y.;2022;SurDis: A Surface Discontinuity Dataset for Wearable Technology to Assist Blind Navigation in Urban Environments;
+R00793;TOPIC;R2;;Messiou C.;2022;Real-Time Free Space Semantic Segmentation for Detection of Traversable Space for an Intelligent Wheelchair;10.1109/icorr55369.2022.9896524
+R00798;TOPIC;R2;;Devika R.;2025;Smart Vision: Enhancing Blind Mobility with Real-Time Object Detection, Proximity and Position Estimation;10.1109/icpcsn65854.2025.11034853
+R00803;TOPIC;R2;;Kim Y.-E.;2024;LC-MSM: Language-Conditioned Masked Segmentation Model for unsupervised domain adaptation;10.1016/j.patcog.2023.110201
+R00812;NO_RESULTS;R1+R2;;Padma K.;2024;Advancing Assistive Technology for the Blind: A CNN and IoT-Based Approach for Real-Time Navigation;10.1109/sustained63638.2024.11073986
+R00818;NOT_RETRIEVED;R2;;Ben Atitallah A.;2023;Embedded implementation of an obstacle detection system for blind and visually impaired persons’ assistance navigation;10.1016/j.compeleceng.2023.108714
+R00821;NOT_RETRIEVED;R1;;Kuriakose B.;2022;LiDAR-Based Obstacle Detection and Distance Estimation in Navigation Assistance for Visually Impaired;10.1007/978-3-031-05039-8_35
+R00823;NO_RESULTS;R2;;Mohamed E.;2022;Real-time Powered Wheelchair Assistive Navigation System Based on Intelligent Semantic Segmentation for Visually Impaired Users;10.1109/ipas55744.2022.10053051
+R00831;NOT_RETRIEVED;R1;;Gupta P.;2022;Let the Blind See: An AIIoT-Based Device for Real-Time Object Recognition with the Voice Conversion;10.1007/978-3-030-80928-7_8
+R00837;TOPIC;R1+R2;disaccordo in lettura: escluso secondo la regola concordata;Zhao Y.;2020;P-LPN: Towards real time pedestrian location perception in complex driving scenes;10.1109/access.2020.2981821
+R00861;TOPIC;R2;;Xu P.;2024;Genetic Programming Empowered Feature Construction towards Energy Efficient BVI Wearables;10.1145/3638529.3654002
+R00880;TOPIC;R2;;Alahmadi T.J.;2023;Enhancing Object Detection for VIPs Using YOLOv4_Resnet101 and Text-to-Speech Conversion Model;10.3390/mti7080077
+R00902;NO_RESULTS;R2;;Shilaskar S.;2024;Enhanced Mobility for Visually Impaired: A Smart Walker with Object Detection;10.1109/icrito61523.2024.10522161
+R00928;NO_RESULTS;R1;;C. S. Silva;2022;Walkable Space Estimation for Visually Impaired Persons in 3D Simulated Environment;10.1109/icitr57877.2022.9993132
+R01019;NO_RESULTS;R2;;M. Mezher;2026;AI-Powered Smart Glasses for Visually Impaired Assistance: An Embedded Multi-Functional Wearable System;10.1109/iconet71383.2026.11794848
+R01211;NO_RESULTS;R2;;A. Sokolov;2026;Benchmarking Mobile Object Detection Models in Assistive Navigation Systems for the Visually Impaired;10.1109/khpiweek61439.2026.11815581
+R01422;TOPIC;R2;;Chenhao He;2023;Investigating YOLO Models Towards Outdoor Obstacle Detection For Visually Impaired People;10.48550/arxiv.2312.07571
+R01423;TOPIC;R2;;Marios Thoma;2025;PEDESTRIAN: An Egocentric Vision Dataset for Obstacle Detection on Pavements;10.48550/arxiv.2512.19190
+R01444;TOPIC;R1+R2;;Qingwu Liu;2026;PMMA: The Polytechnique Montreal Mobility Aids Dataset;10.48550/arxiv.2602.10259
+R01468;TOPIC;R1+R2;disaccordo in lettura: escluso secondo la regola concordata;Piero Simonetto;2026;A Multi-Layer Navigation System for Smart Wheelchairs with a Limited Input Interface;10.48550/arxiv.2610.38569
+R01472;TOPIC;R2;;Alexander Rasch;2026;MicroVision: An Open Dataset and Benchmark Models for Detecting Vulnerable Road Users and Micromobility Vehicles;10.1016/j.ssci.2026.107371
+R01473;TOPIC;R2;;Chang Liu;2025;LangDA: Building Context-Awareness via Language for Domain Adaptive Semantic Segmentation;10.48550/arxiv.2503.12780
+R01483;TOPIC;R1+R2;disaccordo in lettura: escluso secondo la regola concordata;Anurag Kulkarni;2025;LiDAR-based Object Detection with Real-time Voice Specifications;10.48550/arxiv.2504.02920

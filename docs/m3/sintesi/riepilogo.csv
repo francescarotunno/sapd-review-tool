@@ -1,0 +1,59 @@
+﻿voce;valore
+studi_inclusi;189
+studi_preprint;12
+studi_revisione_paritaria;177
+anno_2020;6
+anno_2021;9
+anno_2022;15
+anno_2023;16
+anno_2024;21
+anno_2025;57
+anno_2026;65
+compito_rilevamento;158
+compito_segmentazione;44
+compito_profondità;36
+compito_vocabolario aperto;6
+studi_con_piu_compiti;49
+punto_di_vista_pedone;92
+punto_di_vista_not stated;75
+punto_di_vista_interni;18
+punto_di_vista_veicolo;4
+studi_senza_rete_neurale;3
+studi_con_dispositivo_dichiarato;129
+studi_con_velocita_misurata_su_dispositivo_dichiarato;105
+studi_con_velocita_su_edge;70
+studi_con_velocita_su_edge_modello_indicato;62
+studi_con_velocita_misurata_modello_indicato;92
+studi_con_velocita_su_edge_con_acceleratore;13
+studi_con_velocita_solo_su_pc_o_server;35
+potenza_potenza o consumo misurati;20
+potenza_solo durata della batteria;10
+potenza_nessun dato misurato;159
+potenza_potenza o consumo misurati_tra_gli_studi_edge;16
+potenza_solo durata della batteria_tra_gli_studi_edge;8
+potenza_nessun dato misurato_tra_gli_studi_edge;46
+studi_con_dataset_proprio;88
+studi_senza_dataset_di_immagini;9
+studi_con_dataset_dal_punto_di_vista_del_pedone;40
+dataset_nominati;58
+dataset_nominati_dal_punto_di_vista_del_pedone;35
+studi_con_sole_classi_coco;13
+prove_utenti_con persone con disabilità visiva;24
+prove_utenti_solo partecipanti vedenti o bendati;7
+prove_utenti_partecipanti non descritti;9
+prove_utenti_altro (questionari, valutazione della voce, raccolta di dati);3
+prove_utenti_nessuna;146
+qualita_q_hardware_declared_si;105
+qualita_q_baseline_si;105
+qualita_q_public_dataset_si;87
+qualita_q_code_available_si;7
+qualita_voci_si_0;30
+qualita_voci_si_1;52
+qualita_voci_si_2;71
+qualita_voci_si_3;34
+qualita_voci_si_4;2
+testi_integrali_esclusi;155
+esclusi_NO_RESULTS;64
+esclusi_NOT_RETRIEVED;45
+esclusi_TOPIC;45
+esclusi_SOURCE_TYPE;1

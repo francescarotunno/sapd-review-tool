@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\IfFileExists{italian.ldf}{\usepackage[italian]{babel}}{}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\renewcommand{\tablename}{Tabella}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=true}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\title{Stato di avanzamento -- Milestone M3\\[4pt]\large Progetto SAPD -- Gruppo 10}
+\author{Francesca Rotunno \and Annalaura Ascatigno}
+\date{21 dicembre 2026}
+
+\begin{document}
+\maketitle
+
+Repository: \url{https://github.com/francescarotunno/sapd-review-tool}, tag \code{m3}. Allegati: A -- protocollo della revisione, versione 5; B -- prime tabelle di sintesi; C -- bozza della relazione della revisione.
+
+\section{Attività svolte rispetto al piano}
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}L l L@{}}
+\toprule
+Obiettivo della M3 & Stato & Riferimento \\
+\midrule
+Valutazione del testo integrale dei 344 record, divisa tra le revisori con un campione comune del 10\% & completata, 21/12 & \code{review/decisions.json}, protocollo v5 §5 e §7 \\
+Accordo sul campione comune e risoluzione dei disaccordi & completati, 21/12 & protocollo v5 §7 \\
+Estrazione dei dati e checklist di qualità dei 189 studi inclusi & completate, 21/12 & \code{results/extraction\_sheet.csv} \\
+Conteggi e diagramma PRISMA & completati & \code{results/prisma\_counts.csv}; Allegato C, figura 1 \\
+Prime tabelle di sintesi per RQ1--RQ3 e matrice decisionale & completate (prima versione) & \code{docs/m3/sintesi/}, Allegato B \\
+Censimento dei dataset con licenze & completato, licenze in parte & \code{docs/m3/licenze\_dataset.csv}, Allegato B \\
+Bozza della relazione della revisione & completata & Allegato C \\
+Strumento: fase divisa, lettura dei fogli \code{.xlsx}, campo \code{pretrained\_models} & completato & \code{sapd\_review/}, 91 test superati \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Risultati e misure}
+
+\textbf{Testo integrale.} I 344 record ammessi sono stati divisi con lo script \code{scripts/assegna\_ft.py} (seme fisso, bilanciamento per editore): 155 a ciascuna revisora e 34 a entrambe. Dei 344 testi cercati, 45 non sono stati reperiti con l'accesso istituzionale; dei 299 valutati, 110 sono stati esclusi (\code{NO\_RESULTS} 64, \code{TOPIC} 45, \code{SOURCE\_TYPE} 1) e 189 sono stati inclusi. Sul campione comune l'accordo osservato è 0,765, con un kappa di Cohen di 0,529; gli 8 disaccordi, tutti di record inclusi da R1 ed esclusi da R2 (5 \code{NO\_RESULTS}, 3 \code{TOPIC}), sono stati risolti escludendo il record, secondo la regola già adottata su titolo e abstract.
+
+\textbf{Estrazione.} Il foglio di estrazione contiene 189 righe e 22 colonne senza celle vuote (127 righe compilate da R1 e 62 da R2), con il rimando alla pagina dello studio per ogni valore numerico. Gli studi sono molto recenti (122 del 2025 o 2026); 177 sono sottoposti a revisione paritaria e 12 sono preprint. Della checklist di qualità, 105 studi dichiarano l'hardware delle misure, 105 confrontano la rete con una baseline, 87 usano un dataset pubblico e 7 rilasciano il codice.
+
+\textbf{Prime sintesi.} Le tabelle sono prodotte dal foglio di estrazione con lo script \code{scripts/sintesi\_m3.py} e sono rigenerabili. Settanta studi riportano una velocità misurata su un dispositivo edge (Raspberry Pi 30, NVIDIA Jetson 25, smartphone 18, altre schede 13), 20 misurano la potenza. Le famiglie con più misure su edge sono YOLOv8 (19 studi), SSD con MobileNet (12), YOLO11 (11), YOLOv5 (9) e, per la profondità, MiDaS (7); nove famiglie entrano nella matrice decisionale. Gli studi nominano 35 dataset dal punto di vista del pedone: 15 hanno licenza o condizioni d'accesso verificate sulla pagina ufficiale, 4 una licenza aperta. Le metriche più usate sono precisione (93 studi), richiamo (88) e mAP con soglia 0,5 (65); nessuno studio misura la calibrazione della confidenza e 24 conducono prove con persone con disabilità visiva.
+
+\textbf{Strumento.} Lo strumento gestisce la divisione di una fase tra le revisori (\code{assign}), legge direttamente i fogli Excel compilati e produce il foglio di estrazione dai fogli di lettura; il modulo di estrazione comprende il nuovo campo \code{pretrained\_models}. I 91 test unitari e di integrazione sono superati.
+
+\section{Problemi e rischi}
+
+\begin{itemize}\setlength\itemsep{2pt}
+  \item \textbf{Concordanza ancora sotto la soglia.} Il kappa sul campione comune (0,529) è migliore di quello su titolo e abstract ma inferiore a 0,6; i disaccordi riguardano ancora il criterio di evidenza e, in tre casi, il tema.
+  \item \textbf{Lettura ed estrazione da una sola revisora.} Il 90\% dei testi è stato letto ed estratto da una sola revisora; l'accordo sull'estrazione non è stato misurato.
+  \item \textbf{Testi non reperiti.} 45 testi (13\%) non sono accessibili con l'abbonamento dell'ateneo e sono stati esclusi.
+  \item \textbf{Licenze non verificate.} Per 10 dataset pedonali e per alcune reti della matrice la licenza non è stata ancora verificata sulla pagina ufficiale (pagine Kaggle e repository GitHub non consultabili durante la verifica).
+  \item \textbf{Confrontabilità delle misure.} Latenze e metriche sono riportate in condizioni molto diverse; la sintesi resta descrittiva e la matrice decisionale non assegna punteggi.
+  \item \textbf{Uniformità della checklist.} La voce sull'hardware è stata compilata in modo non del tutto uniforme dalle due revisori; per RQ1 si usa la classificazione documentata dello script di sintesi.
+\end{itemize}
+
+\section{Scostamenti dal piano}
+
+\begin{itemize}\setlength\itemsep{2pt}
+  \item La valutazione del testo integrale è stata divisa tra le revisori con un campione comune del 10\%, anziché condotta interamente in doppio, per rispettare la consegna del 31 dicembre; lo strumento è stato esteso di conseguenza (requisiti RF7 ed RF8).
+  \item I disaccordi sul testo integrale sono stati risolti con la regola fissa già adottata su titolo e abstract, anziché con la discussione caso per caso.
+  \item Il campo \code{pretrained\_models} è stato aggiunto al modulo di estrazione durante la lettura; le impostazioni dello strumento e il protocollo (versione 5) sono stati aggiornati il 21 dicembre.
+\end{itemize}
+
+\section{Piano fino alla consegna finale}
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}l L@{}}
+\toprule
+Periodo & Attività \\
+\midrule
+22--24 dicembre & Verifica delle licenze mancanti; revisione delle tabelle di sintesi e della matrice decisionale; completamento della discussione nella relazione della revisione \\
+25--28 dicembre & Relazione SAPD (stato dell'arte, risultati, limiti), aggiornamento del README, controllo finale di tutti i numeri sui file del repository, tag \code{final} \\
+Entro il 31 dicembre & Consegna finale \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}

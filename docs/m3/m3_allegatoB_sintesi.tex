@@ -1,0 +1,314 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\IfFileExists{italian.ldf}{\usepackage[italian]{babel}}{}
+\usepackage{lmodern}\usepackage[margin=2cm]{geometry}\usepackage{booktabs}\usepackage{tabularx}\usepackage{xltabular}\usepackage{array}
+\usepackage{float}\usepackage{caption}\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\emergencystretch}{3em}\renewcommand{\tablename}{Tabella}
+\captionsetup{font=small,labelfont=bf,justification=raggedright,singlelinecheck=true}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}\newcommand{\code}[1]{\texttt{#1}}
+\title{Allegato B -- Prime tabelle di sintesi della milestone M3\\[4pt]\large Progetto SAPD -- Gruppo 10}
+\author{Francesca Rotunno \and Annalaura Ascatigno}\date{21 dicembre 2026}
+\begin{document}\maketitle
+Le tabelle sono ricavate dal foglio di estrazione dei 189 studi inclusi (\code{results/extraction\_sheet.csv}) con lo script \code{scripts/sintesi\_m3.py} del repository, che assegna le categorie con espressioni regolari fisse sui campi del foglio e corregge a mano, con il motivo, i casi in cui le espressioni sbagliano. I file CSV completi, con l'elenco degli studi per ogni voce, sono nella cartella \code{docs/m3/sintesi/}. I valori numerici non sono ricalcolati né convertiti; le velocità misurate su dispositivi edge, con rete, dispositivo, condizioni di misura e potenza, sono nel file \code{rq1\_misure\_edge.csv}. Le tabelle sostituiscono gli elenchi provvisori della M2, ricavati dagli abstract.
+
+\section*{B.1 Caratteristiche e qualità degli studi}
+\begin{table}[H]
+\centering\small
+\caption{Caratteristiche dei 189 studi inclusi (fonte: \code{docs/m3/sintesi/riepilogo.csv}). Uno studio può avere più compiti.}
+\label{tab:caratteristiche}
+\begin{tabular}{@{}lr@{\hspace{2.5em}}lr@{}}
+\toprule
+Anno di pubblicazione & Studi & Compito & Studi \\
+\midrule
+2020 & 6 & Rilevamento di oggetti & 158 \\
+2021 & 9 & Segmentazione & 44 \\
+2022 & 15 & Stima della profondità & 36 \\
+2023 & 16 & Vocabolario aperto & 6 \\
+2024 & 21 & Più di un compito & 49 \\
+2025 & 57 &  &  \\
+2026 & 65 &  &  \\
+\midrule
+Tipo di fonte & Studi & Punto di vista & Studi \\
+\midrule
+Revisione paritaria & 177 & Pedone & 92 \\
+Preprint & 12 & Interni & 18 \\
+ & & Veicolo & 4 \\
+ & & Non dichiarato & 75 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Esito della checklist di qualità sui 189 studi inclusi, come compilata dalle revisori (fonte: \code{docs/m3/sintesi/qualita.csv}). Studi per numero di voci con esito sì: 0 voci: 30; 1 voci: 52; 2 voci: 71; 3 voci: 34; 4 voci: 2.}
+\label{tab:qualita}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Voce & Sì & No \\
+\midrule
+Hardware delle misure dichiarato & 105 & 84 \\
+Confronto con una baseline & 105 & 84 \\
+Dataset pubblico & 87 & 102 \\
+Codice disponibile & 7 & 182 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{B.2 RQ1 -- Reti e velocità su dispositivi edge}
+Un dispositivo è considerato edge se è una scheda o un dispositivo indossabile o mobile; una velocità è attribuita a una famiglia solo se riguarda quella rete o la catena che la contiene.
+\begin{table}[H]
+\centering\small
+\caption{Dispositivi su cui gli studi misurano la velocità delle reti (105 studi con velocità misurata su un dispositivo indicato; uno studio può usarne più di uno). Fonte: \code{docs/m3/sintesi/rq1\_dispositivi.csv}.}
+\label{tab:rq1_dispositivi}
+\begin{tabularx}{\textwidth}{@{}L l r@{}}
+\toprule
+Categoria di dispositivo & Edge & Studi \\
+\midrule
+Raspberry Pi & sì & 30 \\
+NVIDIA Jetson & sì & 25 \\
+Smartphone & sì & 18 \\
+Altro dispositivo embedded (NPU, FPGA, microcontrollore, occhiali) & sì & 13 \\
+PC, portatile o workstation & no & 52 \\
+Server remoto o cloud & no & 7 \\
+\midrule
+Studi con velocità su almeno un dispositivo edge & & 70 \\
+\quad di cui con il modello del dispositivo indicato & & 62 \\
+\quad di cui con un acceleratore (Coral, Hailo, NCS2, NPU, OAK-D) & & 13 \\
+Studi con velocità solo su PC, portatile o server & & 35 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{xltabular}{\textwidth}{@{}l L r r@{}}
+\caption{Famiglie di reti negli studi inclusi: studi che le usano o le confrontano e studi che ne riportano una velocità misurata su un dispositivo edge (fonte: \code{docs/m3/sintesi/rq1\_reti.csv}). Sono elencate le famiglie con almeno due studi.}\label{tab:rq1_reti}\\
+\toprule
+Compito & Famiglia & Studi & Con velocità su edge \\
+\midrule
+\endfirsthead
+\toprule
+Compito & Famiglia & Studi & Con velocità su edge \\
+\midrule
+\endhead
+Rilevamento & YOLOv8 & 53 & 19 \\
+ & SSD (anche MobileNet-SSD) & 31 & 12 \\
+ & YOLO11 & 22 & 11 \\
+ & YOLOv5 & 25 & 9 \\
+ & YOLO (versione non indicata) & 10 & 4 \\
+ & YOLOv3 & 13 & 3 \\
+ & EfficientDet & 8 & 3 \\
+ & YOLOv4 & 6 & 2 \\
+ & DETR & 4 & 2 \\
+ & YOLOv2 & 4 & 2 \\
+ & Faster R-CNN & 9 & 1 \\
+ & RT-DETR & 3 & 1 \\
+ & Rilevamento 3D su nuvole di punti (3DETR, H3DNet, PointPillars) & 2 & 1 \\
+ & YOLO26 & 2 & 1 \\
+ & RetinaNet & 7 & 0 \\
+ & YOLOv10 & 6 & 0 \\
+ & YOLOv9 & 4 & 0 \\
+ & YOLOv7 & 3 & 0 \\
+\midrule
+Segmentazione & SegFormer (encoder MiT) & 9 & 3 \\
+ & DeepLab & 8 & 3 \\
+ & SAM (Segment Anything) e varianti & 4 & 2 \\
+ & U-Net & 8 & 1 \\
+ & PSPNet & 5 & 1 \\
+ & Altre reti di segmentazione in tempo reale (DDRNet, PP-LiteSeg, STDC, ICNet, RTFormer, TopFormer) & 4 & 1 \\
+ & BiSeNet & 2 & 1 \\
+ & UPerNet & 2 & 1 \\
+ & HRNet / OCRNet & 3 & 0 \\
+ & Mask R-CNN & 2 & 0 \\
+ & Mask2Former & 2 & 0 \\
+ & PIDNet & 2 & 0 \\
+ & SegNeXt & 2 & 0 \\
+\midrule
+Profondità & MiDaS / DPT & 17 & 7 \\
+ & Stereo classico, non neurale (SGBM, Block Matching) & 3 & 1 \\
+ & Reti stereo (LightStereo, PSMNet, HSMNet, GwcNet) & 2 & 1 \\
+ & FastDepth & 2 & 0 \\
+\midrule
+Vocabolario aperto & CLIP e varianti & 3 & 1 \\
+ & YOLO-World & 4 & 0 \\
+\midrule
+Altro & Modelli linguistici o linguistico-visivi (descrizioni, dialogo) & 12 & 3 \\
+\bottomrule
+\end{xltabular}
+
+\section*{B.3 Matrice decisionale}
+Entrano nella matrice le famiglie con almeno tre studi che ne riportano una velocità su un dispositivo edge. Parametri e licenze provengono dalla documentazione ufficiale; la fonte di ogni valore è nel file \code{reti\_candidate.csv} della cartella \code{docs/m3/}. La matrice non assegna punteggi.
+\begin{table}[H]
+\centering\footnotesize
+\caption{Matrice decisionale: famiglie con almeno tre studi che ne riportano una velocità su un dispositivo edge (fonti: \code{docs/m3/sintesi/matrice\_decisionale.csv}, \code{docs/m3/reti\_candidate.csv}). Accuratezza: studi con punto di vista del pedone sul totale; i valori non sono confrontati tra dataset diversi. Latenza: studi con velocità su edge e dispositivi (RPi = Raspberry Pi). Memoria: parametri della variante più leggera, in milioni.}
+\label{tab:matrice}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.1cm} c L >{\raggedright\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{2.5cm} >{\raggedright\arraybackslash}p{2.2cm}@{}}
+\toprule
+Famiglia & Accuratezza & Latenza su edge & Memoria & Licenza & Maturità \\
+\midrule
+YOLOv8 & 20/53 & 19 (RPi 9, smartphone 6, Jetson 4, altro 3) & YOLOv8n: 3,2 & AGPL-3.0 (licenza commerciale a parte) & 2023; 53 studi \\
+SSD (anche MobileNet-SSD) & 15/31 & 12 (RPi 10, Jetson 4, altro 3, smartphone 1) & SSDLite-MobileNetV2: 4,5 & Apache 2.0 & 2016 (SSD); 2018 (MobileNetV2); 31 studi \\
+YOLO11 & 11/22 & 11 (smartphone 5, RPi 4, altro 2, Jetson 1) & YOLO11n: 2,6 & AGPL-3.0 (licenza commerciale a parte) & 2024; 22 studi \\
+YOLOv5 & 12/25 & 9 (Jetson 5, RPi 5, smartphone 1) & YOLOv5n: 1,9 & AGPL-3.0 (licenza commerciale a parte) & 2020; 25 studi \\
+EfficientDet & 4/8 & 3 (RPi 3, altro 2, Jetson 2, smartphone 1) & EfficientDet-D0: 3,9 & Apache 2.0 & 2019; 8 studi \\
+YOLOv3 & 6/13 & 3 (RPi 3, altro 1, Jetson 1) & YOLOv3-tiny: da verificare & da verificare & 2018; 13 studi \\
+\midrule
+DeepLab & 8/8 & 3 (smartphone 2, altro 1) & DeepLabV3 / V3+ con encoder MobileNet: dipende dall'encoder & da verificare & 2017 (V3); 2018 (V3+); 8 studi \\
+SegFormer (encoder MiT) & 7/9 & 3 (Jetson 2, smartphone 1) & SegFormer-B0: 3,7 & solo uso non commerciale (NVIDIA) & 2021; 9 studi \\
+\midrule
+MiDaS / DPT & 8/17 & 7 (Jetson 3, smartphone 3, altro 2, RPi 1) & MiDaS v2.1 small: da verificare & MIT & 2020 (v2.1); 17 studi \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section*{B.4 RQ2 -- Dataset e categorie di ostacolo}
+Le licenze dei dataset sono state verificate sulle pagine ufficiali tra il 19 e il 21 dicembre 2026; ``da verificare'' indica una pagina non consultabile durante la verifica, ``dallo studio'' quanto dichiarato nello studio.
+\begin{xltabular}{\textwidth}{@{}l r L l@{}}
+\caption{Dataset dal punto di vista del pedone nominati negli studi inclusi, con licenza o condizioni d'accesso (fonti: \code{docs/m3/sintesi/rq2\_dataset.csv}, \code{docs/m3/licenze\_dataset.csv}, verifiche del 19--21 dicembre 2026).}\label{tab:rq2}\\
+\toprule
+Dataset & Studi & Licenza o accesso & Stato \\
+\midrule
+\endfirsthead
+\toprule
+Dataset & Studi & Licenza o accesso & Stato \\
+\midrule
+\endhead
+WOTR (Walk On The Road) & 4 & MIT (licenza del repository) & verificata \\
+TP-Dataset & 3 & non indicata nello studio; download da Google Drive e Baidu indicato dagli autori & da verificare \\
+TrueSight & 3 & nessuna licenza indicata; download dopo l'invio di un Release Agreement via email & verificata \\
+Blind Roads and Crosswalks & 2 & nessuna licenza indicata nel repository & verificata \\
+BlindData & 1 & dati su richiesta & dallo studio \\
+Detectra (Kaggle) & 1 & non indicata nello studio & da verificare \\
+Dist-YOLO Public-Space Obstacle & 1 & nessun collegamento nello studio & non reperibile \\
+FPVI-VI & 1 & nessun collegamento nello studio & non reperibile \\
+Footpath Image Dataset (Kaggle) & 1 & non indicata nello studio & da verificare \\
+Foresight (video egocentrici) & 1 & annunciato come pubblico, senza collegamento né licenza & non reperibile \\
+Freiburg Pedestrian Scenes & 1 & annunciato dagli autori, licenza non indicata & da verificare \\
+GuideDog-Dyn & 1 & nessun collegamento nello studio & non reperibile \\
+INDRA & 1 & scaricabile, nessuna licenza indicata & verificata \\
+MSSP & 1 & non indicata nello studio & da verificare \\
+NAVABLE & 1 & CC BY 4.0 (etichetta della scheda Hugging Face) & verificata \\
+Near-Collision & 1 & scaricabile da Google Drive, nessuna licenza indicata & verificata \\
+Object for Blind (Kaggle) & 1 & non indicata nello studio & da verificare \\
+Obstacle Dataset (OD) & 1 & nessuna licenza nel repository; gli autori lo dichiarano di libero uso; download da Google Drive e Baidu & verificata \\
+Oggetti pubblici di Macao (Zenodo) & 1 & CC BY 4.0 & verificata \\
+Outdoor Object Detection Dataset & 1 & nessun collegamento nello studio & non reperibile \\
+PLVP3 & 1 & nessuna licenza indicata; download dopo l'invio di un Release Agreement via email & verificata \\
+ROD-Dataset & 1 & MIT; le raccolte di Roboflow integrate mantengono le proprie licenze & verificata \\
+SENSATION-DS & 1 & immagini grezze solo su richiesta, per la privacy & dallo studio \\
+SETW (Easy-to-Walk) & 1 & dichiarato pubblicato, senza collegamento né licenza & non reperibile \\
+SafeWalkBD & 1 & pubblico solo un sottoinsieme rappresentativo, senza licenza indicata & verificata \\
+SideGuide & 1 & termini d'uso propri: ricerca non commerciale, modulo di richiesta, ridistribuzione vietata & verificata \\
+Sidewalk Obstacle Detection (SOD) & 1 & pubblicato secondo gli autori (rif. [37] dello studio), licenza non indicata & da verificare \\
+TBRSD (termico) & 1 & nessuna licenza indicata nel repository; download da un sito esterno dell'università (xzbai.buaa.edu.cn) & verificata \\
+TPO-Dataset & 1 & non indicata nello studio & da verificare \\
+Tactile Footpath Dataset of Dhaka & 1 & dati su richiesta & dallo studio \\
+VIDVIP & 1 & non pubblico per motivi di privacy; disponibili solo i modelli addestrati & non pubblico \\
+ViTAD & 1 & non indicata nello studio & da verificare \\
+WalkScapes & 1 & CC BY-NC 4.0, con divieto di re-identificazione e sorveglianza & verificata \\
+Walking on the Sidewalk (AI Hub) & 1 & download dal portale AI Hub dopo la registrazione; licenza non indicata nello studio & da verificare \\
+sidewalk-semantic (Hugging Face) & 1 & CC BY-NC 4.0 (etichetta della scheda); accesso dopo l'accettazione delle condizioni & verificata \\
+\bottomrule
+\end{xltabular}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Altri dataset nominati in almeno due studi inclusi (fonte: \code{docs/m3/sintesi/rq2\_dataset.csv}).}
+\label{tab:rq2_altri}
+\begin{tabularx}{\textwidth}{@{}l l r L@{}}
+\toprule
+Dataset & Punto di vista & Studi & Licenza \\
+\midrule
+Mapillary Vistas & strada, punti di vista misti & 4 & CC BY-NC-SA 4.0 (immagini della piattaforma Mapillary: CC BY-SA 4.0) \\
+Cityscapes & veicolo & 12 & licenza propria: solo uso non commerciale, registrazione obbligatoria \\
+KITTI & veicolo & 7 & CC BY-NC-SA 3.0 \\
+CamVid & veicolo & 4 & nessuna licenza dichiarata sul sito ufficiale \\
+India Driving Dataset (IDD) & veicolo & 2 & non indicata negli studi \\
+SUN RGB-D & interni & 3 & non indicata negli studi \\
+IODR & interni & 2 & dataset degli autori, non pubblicato \\
+Indoor Objects Detection (Kaggle) & interni & 2 & non indicata negli studi \\
+NYU Depth v2 & interni & 2 & non indicata negli studi \\
+DIODE & interni ed esterni & 2 & non indicata nello studio \\
+COCO & generico & 48 & annotazioni CC BY 4.0; immagini soggette ai termini d'uso di Flickr \\
+PASCAL VOC & generico & 7 & immagini soggette ai termini d'uso di Flickr \\
+Open Images & generico & 5 & annotazioni CC BY 4.0; immagini indicate come CC BY 2.0 \\
+ImageNet & generico & 2 & non indicata negli studi \\
+Raccolte di Roboflow Universe & vario & 15 & ogni raccolta ha la propria licenza, indicata sulla sua pagina \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Categorie di ostacolo annotate o valutate negli studi inclusi, contate solo quando lo studio le elenca (fonte: \code{docs/m3/sintesi/rq2\_categorie.csv}). In grassetto le categorie indicate in RQ2.}
+\label{tab:rq2_categorie}
+\begin{tabular}{@{}lr@{\hspace{2.5em}}lr@{}}
+\toprule
+Categoria & Studi & Categoria & Studi \\
+\midrule
+\textbf{Gradini e scale} & 52 & Veicoli & 95 \\
+\textbf{Cordoli, rampe e dislivelli} & 11 & Porte & 31 \\
+\textbf{Buche, tombini e pozzanghere} & 23 & Mobili e oggetti degli interni & 64 \\
+\textbf{Pali e dissuasori} & 30 & Semafori e attraversamenti & 39 \\
+\textbf{Ostacoli sospesi o all'altezza della testa} & 4 & Percorsi e pavimentazione tattile & 16 \\
+\textbf{Monopattini} & 3 & Animali & 25 \\
+\textbf{Biciclette} & 43 & Coni e barriere & 16 \\
+Persone & 115 & Area percorribile o tipo di superficie & 36 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{B.5 RQ3 -- Metriche e protocolli di valutazione}
+\begin{table}[H]
+\centering\small
+\caption{Metriche e protocolli di valutazione negli studi inclusi (fonte: \code{docs/m3/sintesi/rq3\_metriche.csv}). Le metriche sono contate per denominazione, senza conversioni.}
+\label{tab:rq3}
+\begin{tabularx}{\textwidth}{@{}l L r@{}}
+\toprule
+Gruppo & Metrica o protocollo & Studi \\
+\midrule
+Rilevamento & mAP o AP con soglia IoU 0,5 & 65 \\
+ & mAP media sulle soglie 0,5-0,95 & 37 \\
+ & mAP o AP senza soglia dichiarata & 33 \\
+ & Precisione & 93 \\
+ & Richiamo (recall) & 88 \\
+ & F1 & 46 \\
+ & Accuratezza & 70 \\
+\midrule
+Segmentazione & IoU o mIoU & 43 \\
+ & Dice & 4 \\
+ & Accuratezza dei pixel & 3 \\
+\midrule
+Profondità e distanza & Errore di profondità (AbsRel, RMSE, $\delta$) & 10 \\
+ & Errore nella stima della distanza & 25 \\
+\midrule
+Oltre la mAP & Risultati riportati per distanza dell'ostacolo & 5 \\
+ & Robustezza a condizioni difficili (notte, pioggia, poca luce, sfocatura) & 8 \\
+ & Falsi allarmi o falsi positivi & 5 \\
+ & Calibrazione della confidenza & 0 \\
+ & Tempo alla collisione o tempestività degli avvisi & 1 \\
+ & Metriche di navigazione o d'uso (successo, collisioni, SUS, NASA-TLX, tempi) & 8 \\
+ & Metriche di tracciamento (MOTA, IDF1) & 0 \\
+\midrule
+Altro & Metriche linguistiche (BLEU, CIDEr, WER, MOS) & 4 \\
+\midrule
+Efficienza & Dimensione del modello (parametri, MB, GFLOPs) & 9 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Prove con utenti negli studi inclusi (fonte: \code{docs/m3/sintesi/rq3\_prove\_utenti.csv}).}
+\label{tab:rq3_utenti}
+\begin{tabularx}{\textwidth}{@{}L r@{}}
+\toprule
+Tipologia & Studi \\
+\midrule
+Con persone con disabilità visiva & 24 \\
+Solo partecipanti vedenti o bendati & 7 \\
+Partecipanti non descritti & 9 \\
+Altro (questionari, valutazione della voce, raccolta di dati) & 3 \\
+Nessuna & 146 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}

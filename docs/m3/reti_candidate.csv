@@ -1,0 +1,10 @@
+﻿famiglia;variante_leggera;parametri_milioni;fonte_parametri;licenza_codice_e_pesi;fonte_licenza;anno_di_rilascio
+YOLOv8;YOLOv8n;3,2;https://docs.ultralytics.com/compare/yolov8-vs-yolo11;"AGPL-3.0; per l'uso in prodotti a codice chiuso serve la licenza Enterprise di Ultralytics";https://www.ultralytics.com/license;2023
+YOLO11;YOLO11n;2,6;https://docs.ultralytics.com/models/yolo11/;"AGPL-3.0; per l'uso in prodotti a codice chiuso serve la licenza Enterprise di Ultralytics";https://www.ultralytics.com/license;2024
+YOLOv5;YOLOv5n;1,9;https://pytorch.org/hub/ultralytics_yolov5/;"AGPL-3.0; per l'uso in prodotti a codice chiuso serve la licenza Enterprise di Ultralytics";https://www.ultralytics.com/license;2020
+SSD (anche MobileNet-SSD);SSDLite-MobileNetV2;4,5;https://docs.openvino.ai/2024/omz_models_model_ssdlite_mobilenet_v2.html;Apache 2.0 (TensorFlow Object Detection API);https://docs.openvino.ai/2024/omz_models_model_ssdlite_mobilenet_v2.html;"2016 (SSD); 2018 (MobileNetV2)"
+EfficientDet;EfficientDet-D0;3,9;https://github.com/google/automl/blob/master/efficientdet/README.md;Apache 2.0;https://docs.openvino.ai/2024/omz_models_model_efficientdet_d0_tf.html;2019
+YOLOv3;YOLOv3-tiny;;;da verificare;;2018
+SegFormer (encoder MiT);SegFormer-B0;3,7;studio R01418;NVIDIA Source Code License: solo uso non commerciale (ricerca o valutazione);https://github.com/NVlabs/SegFormer;2021
+DeepLab;DeepLabV3 / V3+ con encoder MobileNet;dipende dall'encoder;;da verificare;;"2017 (V3); 2018 (V3+)"
+MiDaS / DPT;MiDaS v2.1 small;;;MIT (licenza del repository isl-org/MiDaS);https://github.com/isl-org/MiDaS;2020 (v2.1)

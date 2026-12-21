@@ -1,0 +1,59 @@
+﻿dataset;punto_di_vista;studi;licenza;fonte_licenza;stato_verifica;record_id
+WOTR (Walk On The Road);pedone;4;MIT (licenza del repository);https://github.com/kxzr/WOTR;verificata in estrazione;R00123, R00277, R00716, R01041
+TP-Dataset;pedone;3;"non indicata nello studio; download da Google Drive e Baidu indicato dagli autori";GRFB-UNet, Expert Systems with Applications 238 (2024) 122109;da verificare;R00152, R00363, R01051
+TrueSight;pedone;3;"nessuna licenza indicata; download dopo l'invio di un Release Agreement via email";https://documents.uow.edu.au/~phung/TrueSight.html;verificata;R00247, R00473, R00478
+Blind Roads and Crosswalks;pedone;2;nessuna licenza indicata nel repository;https://github.com/qweawq/Blind-road-and-crosswalk-dataset;verificata;R00750, R01239
+BlindData;pedone;1;dati su richiesta;studio R00363 (p. 11);dichiarata nello studio;R00363
+Detectra (Kaggle);pedone;1;non indicata nello studio;https://www.kaggle.com/datasets/jhontroya/dectectra-dataset;da verificare sulla pagina Kaggle;R00028
+Dist-YOLO Public-Space Obstacle;pedone;1;nessun collegamento nello studio;studio R00057;non reperibile;R00057
+FPVI-VI;pedone;1;nessun collegamento nello studio;studio R00293;non reperibile;R00293
+Footpath Image Dataset (Kaggle);pedone;1;non indicata nello studio;https://www.kaggle.com/datasets/afifaniks/footpath-image-dataset;da verificare sulla pagina Kaggle;R00267
+Foresight (video egocentrici);pedone;1;annunciato come pubblico, senza collegamento né licenza;studio R00067 (p. 188);non reperibile;R00067
+Freiburg Pedestrian Scenes;pedone;1;annunciato dagli autori, licenza non indicata;http://trackletmapper.cs.uni-freiburg.de (pagina non raggiungibile il 21/12/2026);da verificare;R00738
+GuideDog-Dyn;pedone;1;nessun collegamento nello studio;studio R00143;non reperibile;R00143
+INDRA;pedone;1;scaricabile, nessuna licenza indicata;https://roadcross-assistant.github.io/Website/dataset.html;verificata;R00682
+MSSP;pedone;1;non indicata nello studio;https://github.com/yangdi-cv/MSSP;da verificare;R00852
+NAVABLE;pedone;1;CC BY 4.0 (etichetta della scheda Hugging Face);https://huggingface.co/datasets/NavAble/NeurIPS_2026_BLV;verificata;R01474
+Near-Collision;pedone;1;scaricabile da Google Drive, nessuna licenza indicata;https://aashi7.github.io/NearCollision.html;verificata;R00816
+Object for Blind (Kaggle);pedone;1;non indicata nello studio;https://www.kaggle.com/datasets/utkarshmittal9/object-for-blind-person-10-objects;da verificare sulla pagina Kaggle;R00662
+Obstacle Dataset (OD);pedone;1;"nessuna licenza nel repository; gli autori lo dichiarano di libero uso; download da Google Drive e Baidu";https://github.com/TW0521/Obstacle-Dataset;verificata;R00553
+Oggetti pubblici di Macao (Zenodo);pedone;1;CC BY 4.0;https://zenodo.org/records/7542910;verificata;R00538
+Outdoor Object Detection Dataset;pedone;1;nessun collegamento nello studio;studio R00192;non reperibile;R00192
+PLVP3;pedone;1;"nessuna licenza indicata; download dopo l'invio di un Release Agreement via email";https://documents.uow.edu.au/~phung/plvp3.html;verificata;R00559
+ROD-Dataset;pedone;1;"MIT; le raccolte di Roboflow integrate mantengono le proprie licenze";https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO;verificata;R01421
+SENSATION-DS;pedone;1;immagini grezze solo su richiesta, per la privacy;studio R01419 (p. 14);dichiarata nello studio;R01419
+SETW (Easy-to-Walk);pedone;1;dichiarato pubblicato, senza collegamento né licenza;studio R00666 (pp. 1-2);non reperibile;R00666
+SafeWalkBD;pedone;1;pubblico solo un sottoinsieme rappresentativo, senza licenza indicata;https://huggingface.co/datasets/svet016/SafeWalkBD-representative-dataset;verificata;R00879
+SideGuide;pedone;1;termini d'uso propri: ricerca non commerciale, modulo di richiesta, ridistribuzione vietata;https://ytaek-oh.github.io/sideguide;verificata;R00754
+Sidewalk Obstacle Detection (SOD);pedone;1;pubblicato secondo gli autori (rif. [37] dello studio), licenza non indicata;studio R00429;da verificare;R00429
+TBRSD (termico);pedone;1;"nessuna licenza indicata nel repository; download da un sito esterno dell'università (xzbai.buaa.edu.cn)";https://github.com/chenjzBUAA/TBRSD;verificata;R00531
+TPO-Dataset;pedone;1;non indicata nello studio;https://github.com/You7Song/TPO-Dataset;da verificare;R01051
+Tactile Footpath Dataset of Dhaka;pedone;1;dati su richiesta;studio R00614;dichiarata nello studio;R00614
+VIDVIP;pedone;1;"non pubblico per motivi di privacy; disponibili solo i modelli addestrati";studio R00679 (p. 1142);non pubblico;R00679
+ViTAD;pedone;1;non indicata nello studio;https://www.kaggle.com/datasets/dzw1129/visual-assistance-traffic-accessibility-dataset;da verificare sulla pagina Kaggle;R00229
+WalkScapes;pedone;1;CC BY-NC 4.0, con divieto di re-identificazione e sorveglianza;https://github.com/KNSyNAPS-org/walkscapes-dataset;verificata;R00455
+Walking on the Sidewalk (AI Hub);pedone;1;"download dal portale AI Hub dopo la registrazione; licenza non indicata nello studio";https://aihub.or.kr (dataSetSn=189);da verificare;R00103
+sidewalk-semantic (Hugging Face);pedone;1;"CC BY-NC 4.0 (etichetta della scheda); accesso dopo l'accettazione delle condizioni";https://huggingface.co/datasets/segments/sidewalk-semantic;verificata;R01419
+Mapillary Vistas;strada, punti di vista misti;4;CC BY-NC-SA 4.0 (immagini della piattaforma Mapillary: CC BY-SA 4.0);"https://arxiv.org/abs/2302.02790 (sez. E); https://wiki.openstreetmap.org/wiki/Mapillary";verificata (M2);R00501, R00637, R00738, R01419
+Cityscapes;veicolo;12;licenza propria: solo uso non commerciale, registrazione obbligatoria;https://www.cityscapes-dataset.com/license/;verificata (M2);R00143, R00247, R00455, R00473, R00492, R00501, R00611, R00637, R00694, R00750, R01239, R01418
+KITTI;veicolo;7;CC BY-NC-SA 3.0;https://www.cvlibs.net/datasets/kitti/;verificata (M2);R00277, R00388, R00466, R00492, R00666, R00734, R01440
+CamVid;veicolo;4;nessuna licenza dichiarata sul sito ufficiale;http://mi.eng.cam.ac.uk/research/projects/VideoRec/CamVid/;verificata (M2);R00501, R00611, R00694, R01239
+India Driving Dataset (IDD);veicolo;2;non indicata negli studi;;da verificare;R00404, R00682
+FLIR (termico);veicolo;1;Teledyne FLIR Non-Commercial Image Dataset License: ricerca e sviluppo non commerciale, con registrazione;https://flir.ca/oem/adas/adas-dataset-agree;verificata (M2);R00716
+R2D (sintetico, CARLA);veicolo;1;non indicata nello studio;;da verificare;R00666
+RSUD20K;veicolo;1;non indicata nello studio;;da verificare;R01440
+SUN RGB-D;interni;3;non indicata negli studi;;da verificare;R00199, R00492, R00816
+IODR;interni;2;dataset degli autori, non pubblicato;studi R00726, R00766;non pubblico;R00726, R00766
+Indoor Objects Detection (Kaggle);interni;2;non indicata negli studi;https://www.kaggle.com/datasets/thepbordin/indoor-object-detection;da verificare sulla pagina Kaggle;R00260, R00726
+NYU Depth v2;interni;2;non indicata negli studi;https://cs.nyu.edu/silberman/datasets/nyudepthv2.html;da verificare;R00478, R00907
+IndoNav;interni;1;non pubblicato: il collegamento dello studio porta solo allo strumento di annotazione;studio R00941;non pubblico;R00941
+SceneNN;interni;1;non indicata nello studio;;da verificare;R00199
+DIODE;interni ed esterni;2;non indicata nello studio;https://diode-dataset.org/;da verificare;R00185, R00907
+COCO;generico;48;"annotazioni CC BY 4.0; immagini soggette ai termini d'uso di Flickr";https://cocodataset.org/#termsofuse;verificata (M2);R00030, R00052, R00063, R00086, R00115, R00143, R00154, R00160, R00202, R00204, R00210, R00212, R00213, R00225, R00244, R00249, R00250, R00278, R00285, R00293, R00303, R00326, R00363, R00404, R00441, R00457, R00459, R00475, R00496, R00550, R00553, R00613, R00633, R00650, R00674, R00695, R00705, R00728, R00785, R00807, R00816, R00854, R00873, R00874, R00889, R00904, R01398, R01430
+PASCAL VOC;generico;7;immagini soggette ai termini d'uso di Flickr;http://host.robots.ox.ac.uk/pascal/VOC/;verificata (M2);R00063, R00210, R00294, R00475, R00538, R00550, R00553
+Open Images;generico;5;"annotazioni CC BY 4.0; immagini indicate come CC BY 2.0";https://github.com/openimages/dataset;verificata (M2);R00212, R00293, R00429, R00613, R00632
+ImageNet;generico;2;non indicata negli studi;;da verificare;R00541, R00698
+ADE20K;generico;1;non indicata nello studio;;da verificare;R00702
+COCO-Stuff;generico;1;non indicata nello studio;;da verificare;R00501
+Dollar Street;generico;1;non indicata nello studio;;da verificare;R00366
+Raccolte di Roboflow Universe;vario;15;ogni raccolta ha la propria licenza, indicata sulla sua pagina;https://universe.roboflow.com;vario;R00059, R00063, R00152, R00227, R00231, R00326, R00375, R00422, R00441, R00493, R00777, R00807, R01173, R01421, R01436
