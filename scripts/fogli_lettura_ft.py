@@ -34,6 +34,7 @@ COLUMNS = [
     ("reason", 17, "Codice di esclusione, solo con exclude.", True),
     ("task", 20, "Compito: rilevamento, segmentazione, profondità, vocabolario aperto (più di uno separati da virgola).", True),
     ("network", 22, "Nome esatto della rete, con la variante (es. YOLOv8n).", True),
+    ("pretrained_models", 26, "Modelli preaddestrati usati e dataset di preaddestramento (es. YOLOv8n preaddestrato su COCO), none se la rete è addestrata da zero, not stated se lo studio non lo dice.", True),
     ("device", 22, "Dispositivo su cui è misurata la latenza.", True),
     ("speed", 18, "Latenza o FPS come riportati nello studio, con pagina o tabella.", True),
     ("speed_conditions", 28, "Condizioni di misura: risoluzione di ingresso, precisione (FP32/FP16/INT8), runtime (TensorRT, TFLite, ONNX…), operazioni incluse.", True),
@@ -250,6 +251,7 @@ def build_instructions(ws, code, name, n_rows, n_sample):
     put(None, "Riga inventata, solo per mostrare il formato.", font=Font(name=ARIAL, size=9, italic=True))
     example = {
         "decision": "include", "reason": "", "task": "rilevamento", "network": "YOLOv8n",
+        "pretrained_models": "YOLOv8n preaddestrato su COCO (p. 4)",
         "device": "NVIDIA Jetson Nano 4 GB", "speed": "22 FPS (Tab. 5)",
         "speed_conditions": "640×640; FP16; TensorRT; solo inferenza",
         "power_or_battery": "10 W (p. 7)", "dataset_name_version": "COCO 2017; dataset proprio (1.200 immagini)",

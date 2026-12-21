@@ -171,7 +171,7 @@ def test_divided_full_text_from_assignment_to_extraction(tmp_path, data_dir):
     assert rows["R00001"]["network"] == "YOLOv8n"
     assert rows["R00002"]["network"] == "SegFormer-B0"   # read by both: the first reviewer's values
     assert rows["R00002"]["type"] in ("peer-reviewed", "preprint")
-    assert message.endswith("(2 rows, 28 empty cells)")  # 16 form fields, 2 filled: 2 x 14
+    assert message.endswith("(2 rows, 30 empty cells)")  # 17 form fields, 2 filled: 2 x 15
 
     with pytest.raises(ReviewError, match="has started"):
         cli.assign(plan, FT)

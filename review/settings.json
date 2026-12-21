@@ -37,6 +37,7 @@
     "type",
     "task",
     "network",
+    "pretrained_models",
     "device",
     "speed",
     "speed_conditions",
