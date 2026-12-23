@@ -1,10 +1,10 @@
-﻿dataset;punto_di_vista;licenza;fonte_licenza;stato;verificata_il
+dataset;punto_di_vista;licenza;fonte_licenza;stato;verificata_il
 WOTR (Walk On The Road);pedone;MIT (licenza del repository);https://github.com/kxzr/WOTR;verificata in estrazione;dicembre 2026
 TrueSight;pedone;"nessuna licenza indicata; download dopo l'invio di un Release Agreement via email";https://documents.uow.edu.au/~phung/TrueSight.html;verificata;19/12/2026
 SideGuide;pedone;termini d'uso propri: ricerca non commerciale, modulo di richiesta, ridistribuzione vietata;https://ytaek-oh.github.io/sideguide;verificata;20/12/2026
-TP-Dataset;pedone;"non indicata nello studio; download da Google Drive e Baidu indicato dagli autori";GRFB-UNet, Expert Systems with Applications 238 (2024) 122109;da verificare;
-TPO-Dataset;pedone;non indicata nello studio;https://github.com/You7Song/TPO-Dataset;da verificare;
-MSSP;pedone;non indicata nello studio;https://github.com/yangdi-cv/MSSP;da verificare;
+TP-Dataset;pedone;"GPL-3.0 (licenza del repository); download da Google Drive e Baidu indicato dagli autori";GRFB-UNet, Expert Systems with Applications 238 (2024) 122109;verificata;23/12/2026
+TPO-Dataset;pedone;nessuna licenza indicata nel repository (solo README);https://github.com/You7Song/TPO-Dataset;verificata;23/12/2026
+MSSP;pedone;collegamento al repository non funzionante (pagina non trovata);https://github.com/yangdi-cv/MSSP;non reperibile;23/12/2026
 SafeWalkBD;pedone;pubblico solo un sottoinsieme rappresentativo, senza licenza indicata;https://huggingface.co/datasets/svet016/SafeWalkBD-representative-dataset;verificata;21/12/2026
 ROD-Dataset;pedone;"MIT; le raccolte di Roboflow integrate mantengono le proprie licenze";https://huggingface.co/datasets/Abtinzandi/Obstacle-Detection-Dataset-YOLO;verificata;21/12/2026
 SENSATION-DS;pedone;immagini grezze solo su richiesta, per la privacy;studio R01419 (p. 14);dichiarata nello studio;
@@ -12,9 +12,9 @@ sidewalk-semantic (Hugging Face);pedone;"CC BY-NC 4.0 (etichetta della scheda); 
 WalkScapes;pedone;CC BY-NC 4.0, con divieto di re-identificazione e sorveglianza;https://github.com/KNSyNAPS-org/walkscapes-dataset;verificata;21/12/2026
 TBRSD (termico);pedone;"nessuna licenza indicata nel repository; download da un sito esterno dell'università (xzbai.buaa.edu.cn)";https://github.com/chenjzBUAA/TBRSD;verificata;21/12/2026
 INDRA;pedone;scaricabile, nessuna licenza indicata;https://roadcross-assistant.github.io/Website/dataset.html;verificata;20/12/2026
-Walking on the Sidewalk (AI Hub);pedone;"download dal portale AI Hub dopo la registrazione; licenza non indicata nello studio";https://aihub.or.kr (dataSetSn=189);da verificare;
-ViTAD;pedone;non indicata nello studio;https://www.kaggle.com/datasets/dzw1129/visual-assistance-traffic-accessibility-dataset;da verificare sulla pagina Kaggle;
-Footpath Image Dataset (Kaggle);pedone;non indicata nello studio;https://www.kaggle.com/datasets/afifaniks/footpath-image-dataset;da verificare sulla pagina Kaggle;
+Walking on the Sidewalk (AI Hub);pedone;"download dal portale AI Hub dopo la registrazione; nessuna licenza visibile prima della registrazione";https://aihub.or.kr (dataSetSn=189);verificata;23/12/2026
+ViTAD;pedone;Apache 2.0 (pagina Kaggle);https://www.kaggle.com/datasets/dzw1129/visual-assistance-traffic-accessibility-dataset;verificata;23/12/2026
+Footpath Image Dataset (Kaggle);pedone;Attribution-NonCommercial 4.0 International (pagina Kaggle);https://www.kaggle.com/datasets/afifaniks/footpath-image-dataset;verificata;23/12/2026
 Tactile Footpath Dataset of Dhaka;pedone;dati su richiesta;studio R00614;dichiarata nello studio;
 SETW (Easy-to-Walk);pedone;dichiarato pubblicato, senza collegamento né licenza;studio R00666 (pp. 1-2);non reperibile;
 Freiburg Pedestrian Scenes;pedone;annunciato dagli autori, licenza non indicata;http://trackletmapper.cs.uni-freiburg.de (pagina non raggiungibile il 21/12/2026);da verificare;
@@ -23,8 +23,8 @@ Blind Roads and Crosswalks;pedone;nessuna licenza indicata nel repository;https:
 Obstacle Dataset (OD);pedone;"nessuna licenza nel repository; gli autori lo dichiarano di libero uso; download da Google Drive e Baidu";https://github.com/TW0521/Obstacle-Dataset;verificata;21/12/2026
 Sidewalk Obstacle Detection (SOD);pedone;pubblicato secondo gli autori (rif. [37] dello studio), licenza non indicata;studio R00429;da verificare;
 VIDVIP;pedone;"non pubblico per motivi di privacy; disponibili solo i modelli addestrati";studio R00679 (p. 1142);non pubblico;
-Detectra (Kaggle);pedone;non indicata nello studio;https://www.kaggle.com/datasets/jhontroya/dectectra-dataset;da verificare sulla pagina Kaggle;
-Object for Blind (Kaggle);pedone;non indicata nello studio;https://www.kaggle.com/datasets/utkarshmittal9/object-for-blind-person-10-objects;da verificare sulla pagina Kaggle;
+Detectra (Kaggle);pedone;Database Contents License (DbCL) v1.0 (pagina Kaggle);https://www.kaggle.com/datasets/jhontroya/dectectra-dataset;verificata;23/12/2026
+Object for Blind (Kaggle);pedone;licenza sconosciuta (pagina Kaggle);https://www.kaggle.com/datasets/utkarshmittal9/object-for-blind-person-10-objects;da verificare;23/12/2026
 Dist-YOLO Public-Space Obstacle;pedone;nessun collegamento nello studio;studio R00057;non reperibile;
 Foresight (video egocentrici);pedone;annunciato come pubblico, senza collegamento né licenza;studio R00067 (p. 188);non reperibile;
 Near-Collision;pedone;scaricabile da Google Drive, nessuna licenza indicata;https://aashi7.github.io/NearCollision.html;verificata;21/12/2026
