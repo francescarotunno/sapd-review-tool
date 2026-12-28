@@ -196,6 +196,7 @@ Un altro test aggiunge un file XML di arXiv (`tests/data/arxiv.xml`): 12 identif
 I test della fase divisa (`tests/test_divided_stage.py`) seguono la stessa catena con un foglio `.xlsx`
 e un CSV di lettura fino al foglio di estrazione; `tests/test_xlsx_store.py` prova la lettura dei file
 `.xlsx` e i nuovi tentativi di scrittura quando un file è bloccato.
+In tutto ci sono 91 test.
 
 ## Elenchi provvisori della M2
 
@@ -229,6 +230,26 @@ python scripts/sintesi_m3.py
 
 Con il file `exports/inclusi_ft.csv` (che non è su GitHub) l'elenco degli esclusi contiene anche
 autore, anno, titolo e DOI; senza, solo l'id e il motivo. Lo script usa solo la libreria standard.
+
+## Risultati della revisione
+
+I file finali sono nella cartella `results/` e si rigenerano con il passo 7.
+
+| File | Contenuto |
+|---|---|
+| `results/prisma_counts.csv` | conteggi PRISMA 2020 |
+| `results/extraction_sheet.csv` | foglio di estrazione dei 189 studi inclusi |
+| `results/included.bib` | bibliografia BibTeX dei 189 studi inclusi |
+
+Conteggi della revisione, come li calcola `counts`: 1.489 record identificati (Scopus 912,
+IEEE Xplore 441, arXiv 73, ACM 63), 466 duplicati rimossi, 1.023 record selezionati su titolo e
+abstract, 679 esclusi (NO_RESULTS 362, TOPIC 317), 344 testi integrali cercati, 45 non reperiti,
+299 valutati, 110 esclusi (NO_RESULTS 64, TOPIC 45, SOURCE_TYPE 1) e 189 studi inclusi.
+Il kappa di Cohen è 0,394 su titolo e abstract e 0,529 sui 34 testi integrali letti da entrambe.
+
+`results/included.bib` è prodotto con `python -m sapd_review export bibliography results/included.bib`.
+Lo studio R00738 (TrackletMapper, atti PMLR 205) non ha un DOI editoriale: in `review/records.json`,
+che non è pubblicato, è stato aggiunto a mano il DOI della versione arXiv, `10.48550/arXiv.2209.05247`.
 
 ## Struttura delle cartelle
 
