@@ -1,21 +1,21 @@
 ﻿dataset;punto_di_vista;studi;licenza;fonte_licenza;stato_verifica;record_id
 WOTR (Walk On The Road);pedone;4;MIT (licenza del repository);https://github.com/kxzr/WOTR;verificata in estrazione;R00123, R00277, R00716, R01041
-TP-Dataset;pedone;3;"non indicata nello studio; download da Google Drive e Baidu indicato dagli autori";GRFB-UNet, Expert Systems with Applications 238 (2024) 122109;da verificare;R00152, R00363, R01051
+TP-Dataset;pedone;3;"GPL-3.0 (licenza del repository); download da Google Drive e Baidu indicato dagli autori";GRFB-UNet, Expert Systems with Applications 238 (2024) 122109;verificata;R00152, R00363, R01051
 TrueSight;pedone;3;"nessuna licenza indicata; download dopo l'invio di un Release Agreement via email";https://documents.uow.edu.au/~phung/TrueSight.html;verificata;R00247, R00473, R00478
 Blind Roads and Crosswalks;pedone;2;nessuna licenza indicata nel repository;https://github.com/qweawq/Blind-road-and-crosswalk-dataset;verificata;R00750, R01239
 BlindData;pedone;1;dati su richiesta;studio R00363 (p. 11);dichiarata nello studio;R00363
-Detectra (Kaggle);pedone;1;non indicata nello studio;https://www.kaggle.com/datasets/jhontroya/dectectra-dataset;da verificare sulla pagina Kaggle;R00028
+Detectra (Kaggle);pedone;1;Database Contents License (DbCL) v1.0 (pagina Kaggle);https://www.kaggle.com/datasets/jhontroya/dectectra-dataset;verificata;R00028
 Dist-YOLO Public-Space Obstacle;pedone;1;nessun collegamento nello studio;studio R00057;non reperibile;R00057
 FPVI-VI;pedone;1;nessun collegamento nello studio;studio R00293;non reperibile;R00293
-Footpath Image Dataset (Kaggle);pedone;1;non indicata nello studio;https://www.kaggle.com/datasets/afifaniks/footpath-image-dataset;da verificare sulla pagina Kaggle;R00267
+Footpath Image Dataset (Kaggle);pedone;1;Attribution-NonCommercial 4.0 International (pagina Kaggle);https://www.kaggle.com/datasets/afifaniks/footpath-image-dataset;verificata;R00267
 Foresight (video egocentrici);pedone;1;annunciato come pubblico, senza collegamento né licenza;studio R00067 (p. 188);non reperibile;R00067
 Freiburg Pedestrian Scenes;pedone;1;annunciato dagli autori, licenza non indicata;http://trackletmapper.cs.uni-freiburg.de (pagina non raggiungibile il 21/12/2026);da verificare;R00738
 GuideDog-Dyn;pedone;1;nessun collegamento nello studio;studio R00143;non reperibile;R00143
 INDRA;pedone;1;scaricabile, nessuna licenza indicata;https://roadcross-assistant.github.io/Website/dataset.html;verificata;R00682
-MSSP;pedone;1;non indicata nello studio;https://github.com/yangdi-cv/MSSP;da verificare;R00852
+MSSP;pedone;1;collegamento al repository non funzionante (pagina non trovata);https://github.com/yangdi-cv/MSSP;non reperibile;R00852
 NAVABLE;pedone;1;CC BY 4.0 (etichetta della scheda Hugging Face);https://huggingface.co/datasets/NavAble/NeurIPS_2026_BLV;verificata;R01474
 Near-Collision;pedone;1;scaricabile da Google Drive, nessuna licenza indicata;https://aashi7.github.io/NearCollision.html;verificata;R00816
-Object for Blind (Kaggle);pedone;1;non indicata nello studio;https://www.kaggle.com/datasets/utkarshmittal9/object-for-blind-person-10-objects;da verificare sulla pagina Kaggle;R00662
+Object for Blind (Kaggle);pedone;1;licenza sconosciuta (pagina Kaggle);https://www.kaggle.com/datasets/utkarshmittal9/object-for-blind-person-10-objects;da verificare;R00662
 Obstacle Dataset (OD);pedone;1;"nessuna licenza nel repository; gli autori lo dichiarano di libero uso; download da Google Drive e Baidu";https://github.com/TW0521/Obstacle-Dataset;verificata;R00553
 Oggetti pubblici di Macao (Zenodo);pedone;1;CC BY 4.0;https://zenodo.org/records/7542910;verificata;R00538
 Outdoor Object Detection Dataset;pedone;1;nessun collegamento nello studio;studio R00192;non reperibile;R00192
@@ -27,12 +27,12 @@ SafeWalkBD;pedone;1;pubblico solo un sottoinsieme rappresentativo, senza licenza
 SideGuide;pedone;1;termini d'uso propri: ricerca non commerciale, modulo di richiesta, ridistribuzione vietata;https://ytaek-oh.github.io/sideguide;verificata;R00754
 Sidewalk Obstacle Detection (SOD);pedone;1;pubblicato secondo gli autori (rif. [37] dello studio), licenza non indicata;studio R00429;da verificare;R00429
 TBRSD (termico);pedone;1;"nessuna licenza indicata nel repository; download da un sito esterno dell'università (xzbai.buaa.edu.cn)";https://github.com/chenjzBUAA/TBRSD;verificata;R00531
-TPO-Dataset;pedone;1;non indicata nello studio;https://github.com/You7Song/TPO-Dataset;da verificare;R01051
+TPO-Dataset;pedone;1;nessuna licenza indicata nel repository (solo README);https://github.com/You7Song/TPO-Dataset;verificata;R01051
 Tactile Footpath Dataset of Dhaka;pedone;1;dati su richiesta;studio R00614;dichiarata nello studio;R00614
 VIDVIP;pedone;1;"non pubblico per motivi di privacy; disponibili solo i modelli addestrati";studio R00679 (p. 1142);non pubblico;R00679
-ViTAD;pedone;1;non indicata nello studio;https://www.kaggle.com/datasets/dzw1129/visual-assistance-traffic-accessibility-dataset;da verificare sulla pagina Kaggle;R00229
+ViTAD;pedone;1;Apache 2.0 (pagina Kaggle);https://www.kaggle.com/datasets/dzw1129/visual-assistance-traffic-accessibility-dataset;verificata;R00229
 WalkScapes;pedone;1;CC BY-NC 4.0, con divieto di re-identificazione e sorveglianza;https://github.com/KNSyNAPS-org/walkscapes-dataset;verificata;R00455
-Walking on the Sidewalk (AI Hub);pedone;1;"download dal portale AI Hub dopo la registrazione; licenza non indicata nello studio";https://aihub.or.kr (dataSetSn=189);da verificare;R00103
+Walking on the Sidewalk (AI Hub);pedone;1;"download dal portale AI Hub dopo la registrazione; nessuna licenza visibile prima della registrazione";https://aihub.or.kr (dataSetSn=189);verificata;R00103
 sidewalk-semantic (Hugging Face);pedone;1;"CC BY-NC 4.0 (etichetta della scheda); accesso dopo l'accettazione delle condizioni";https://huggingface.co/datasets/segments/sidewalk-semantic;verificata;R01419
 Mapillary Vistas;strada, punti di vista misti;4;CC BY-NC-SA 4.0 (immagini della piattaforma Mapillary: CC BY-SA 4.0);"https://arxiv.org/abs/2302.02790 (sez. E); https://wiki.openstreetmap.org/wiki/Mapillary";verificata (M2);R00501, R00637, R00738, R01419
 Cityscapes;veicolo;12;licenza propria: solo uso non commerciale, registrazione obbligatoria;https://www.cityscapes-dataset.com/license/;verificata (M2);R00143, R00247, R00455, R00473, R00492, R00501, R00611, R00637, R00694, R00750, R01239, R01418
